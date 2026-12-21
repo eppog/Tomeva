@@ -1,5 +1,10 @@
 # Changelog
 
+## v1.1.1 — Faster Companion Opus Conversion & Live Progress
+
+- **Live PC Conversion Progress:** Added a non-blocking Companion Sync Opus prepare/status endpoint so **Tomeva for Android** displays smooth live conversion percentages (`0% → 100%`) instead of waiting silently on long audiobooks, preventing timeouts even on 50–100+ hour books.
+- **3–4× Faster On-the-Fly Opus Encoding:** Tuned Companion Sync speech transcoding (`-compression_level 2`) with unlimited stream request timeout so downloads start much faster while keeping chapters and crisp narration intact.
+
 ## v1.1.0 — Seamless 2-Way Android Sync, Status Hub & 1-Click Send
 
 - **Streamlined Devices & Sync Hub:** Once your phone is paired, the IP/PIN and USB sections tuck cleanly behind **Show Pairing PIN** and **USB & Folders** toggles, highlighting your connected phone and a searchable **Send Books to `<Phone Name>` (Wi-Fi)** picker.
