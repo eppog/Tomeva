@@ -4,7 +4,7 @@
   <p><strong>A fast, modern, 100% local &amp; non-destructive desktop audiobook library manager, player, and Android companion sync hub for Windows.</strong></p>
 
   <p>
-    <a href="https://github.com/eppog/Tomeva/releases"><img src="https://img.shields.io/badge/release-v1.0.0-f0a830?style=flat-square" alt="Release v1.0.0" /></a>
+    <a href="https://github.com/eppog/Tomeva/releases"><img src="https://img.shields.io/badge/release-v1.1.0-f0a830?style=flat-square" alt="Release v1.1.0" /></a>
     <img src="https://img.shields.io/badge/platform-Windows%20x64-0078d4?style=flat-square" alt="Windows x64" />
     <img src="https://img.shields.io/badge/languages-6%20bundled-34d399?style=flat-square" alt="6 Languages" />
     <img src="https://img.shields.io/badge/privacy-100%25%20local-a78bfa?style=flat-square" alt="100% Local" />
@@ -43,8 +43,8 @@ Download the latest Windows build from the [**GitHub Releases**](https://github.
 
 | Installer | Size | Best For |
 |---|---|---|
-| **`Tomeva-Setup-1.0.0.exe`** | ~85 MB | Standard Windows installation wizard with custom install path, Start Menu &amp; Desktop shortcuts, and clean uninstaller. |
-| **`Tomeva-Portable-1.0.0.exe`** | ~85 MB | Standalone portable `.exe` — run directly from any folder or USB drive with zero installation. |
+| **`Tomeva-Setup-1.1.0.exe`** | ~106 MB | Standard Windows installation wizard with custom install path, Start Menu &amp; Desktop shortcuts, and clean uninstaller. |
+| **`Tomeva-Portable-1.1.0.exe`** | ~106 MB | Standalone portable `.exe` — run directly from any folder or USB drive with zero installation. |
 
 > **Windows SmartScreen note:** Tomeva is an independent app distributed without a paid code-signing certificate. If Windows Defender SmartScreen displays *"Windows protected your PC"* on first launch, click **More info → Run anyway**.
 
@@ -75,7 +75,8 @@ Download the latest Windows build from the [**GitHub Releases**](https://github.
 - **Essential Controls:** Per-book playback speed (`0.75x–2.5x`), configurable skip back/forward intervals, sleep timer (`15 / 30 / 45 / 60 min` or **End of Chapter**), quick bookmarks, volume/mute, and `Space` play/pause.
 
 ### Android Companion Sync &amp; USB Device Manager
-- **Fast Local Wi-Fi Sync:** Auto-starts a local LAN sync server with mDNS auto-discovery, persistent 6-digit Pairing PIN, saved paired devices, live app status, and 2-way progress sync with **Tomeva for Android**.
+- **Streamlined Status Hub &amp; 1-Click Send to Phone:** Once paired with **Tomeva for Android**, IP/PIN and USB panels stay tucked away cleanly behind quick toggles, putting your paired phone and a searchable **Send Books to `<Phone>` (Wi-Fi)** picker front and center.
+- **Full 2-Way Local Wi-Fi Sync:** Conflict-safe 2-way sync automatically merges playback progress, status (`New` / `Started` / `Finished`), playback speed, **Notes** (`Characters`, `Locations`, `General`), bookmarks, ratings, favorites, metadata edits, **cover art**, and collections — plus Phone-to-PC uploads and fast on-the-fly Opus transfer support when requested by Tomeva for Android Premium.
 - **USB (ADB / MTP) &amp; Mounted Folders:** Browse audiobooks on a plugged-in phone, SD card, or custom folder, free up space, and copy books with cover art and metadata manifests.
 
 ### Themes, Languages &amp; Backups

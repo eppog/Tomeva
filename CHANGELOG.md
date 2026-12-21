@@ -1,5 +1,12 @@
 # Changelog
 
+## v1.1.0 — Seamless 2-Way Android Sync, Status Hub & 1-Click Send
+
+- **Streamlined Devices & Sync Hub:** Once your phone is paired, the IP/PIN and USB sections tuck cleanly behind **Show Pairing PIN** and **USB & Folders** toggles, highlighting your connected phone and a searchable **Send Books to `<Phone Name>` (Wi-Fi)** picker.
+- **Full Conflict-Safe 2-Way Wi-Fi Sync:** Bidirectionally syncs playback position, reading status (`New` / `Started` / `Finished`), playback speed, **Notes** (`Characters`, `Locations`, `General` — blank fields never overwrite existing notes), **Bookmarks** (including deletions), **Ratings**, **Favorites**, **Collections**, **Metadata & Chapters**, and **Cover Art** with **Tomeva for Android**.
+- **1-Click Send to Phone & Phone-to-PC Uploads:** Send individual or multi-selected audiobooks straight to your paired phone over local Wi-Fi with live transfer progress, and receive audiobooks sent from your phone.
+- **On-the-Fly Companion Opus Support:** Transparently transcodes tracks to compact `.opus` during Wi-Fi downloads when requested by Tomeva for Android Premium.
+
 ## v1.0.0 — Initial Release
 
 - **Library & Scanner:** Fast incremental folder scanning for `.m4b`, `.m4a`, `.mp3`, `.opus`, `.ogg`, `.flac`, `.wav`, `.aax`, and `.aaxc`, smart multi-file/multi-disc/multi-part grouping, and binary DRM detection.
