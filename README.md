@@ -54,8 +54,7 @@ Download the latest Windows build from the [**GitHub Releases**](https://github.
 
 ### Library &amp; Smart Scanning
 - **Automatic Book Grouping:** Collapses multi-file folders (`01.mp3`, `02.mp3`, …), multi-disc sets (`CD1/`, `Disc 2/`), and multi-part `.m4b` files into **one clean entry per audiobook** with ordered chapters.
-- **Binary DRM Inspection:** Parses MP4/M4B/AAX/AAXC and ID3 headers to clearly identify DRM-free files vs. Audible AAX/AAXC, Apple FairPlay, CENC, and OverDrive Watermarks.
-- **`ID3 | File` Toggle:** Switch instantaneously between embedded metadata titles and raw file/folder names right in the library header.
+- **Binary DRM Inspection:** Parses MP4/M4B/AAX/AAXC headers to clearly identify DRM-free files vs. Audible AAX/AAXC, Apple FairPlay, and CENC.
 - **Search, Sort &amp; Filter:** Filter by All Audiobooks, Continue Listening, Missing Info, DRM Protected, Favorites, Finished, Collection, Watched Folder, or Audio Format, and switch between Grid and Table views.
 
 ### Center-Stage Book View &amp; Resizable Inspector
@@ -91,7 +90,7 @@ Download the latest Windows build from the [**GitHub Releases**](https://github.
 | Format | Extension(s) | Metadata &amp; Chapters | Native Playback | DRM Detection |
 |---|---|:---:|:---:|:---:|
 | **MPEG-4 Audiobook** | `.m4b`, `.m4a` | Embedded Nero &amp; QuickTime chapters + tags | Yes (DRM-free) | FairPlay / CENC |
-| **MP3** | `.mp3` | ID3v2 tags + `CHAP` chapters + multi-file folders | Yes | — |
+| **MP3** | `.mp3` | Basic tags + multi-file chapter folders | Yes | — |
 | **Opus / Ogg** | `.opus`, `.ogg` | Vorbis comments + multi-file folders | Yes | — |
 | **FLAC / WAV** | `.flac`, `.wav` | Tags + multi-file chapter folders | Yes | — |
 | **Audible** | `.aax`, `.aaxc` | Title, author, narrator, cover, chapters | Locked (DRM) | Audible AES-128 / Voucher |

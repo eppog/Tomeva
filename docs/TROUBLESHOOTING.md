@@ -11,7 +11,7 @@ Use this guide to resolve common scanning, playback, Android sync, and Windows i
 - **Fix:** Place each multi-file audiobook in its own subfolder (e.g., `Audiobooks/Author/Book Title/01.mp3`, `02.mp3`, …) and click **Rescan**.
 - **Alternative (without moving files):** If split parts are flagged in **Duplicates**, open **Duplicates** and choose **Merge Tracks** to join them into a single multi-part audiobook entry.
 
-### I edited ID3 tags in another app, but Rescan didn't refresh them
+### I edited audio tags in another app, but Rescan didn't refresh them
 - **Cause:** Tomeva's incremental scanner skips files whose size and modified timestamp haven't changed (some taggers preserve original file timestamps).
 - **Fix:** Edit the book directly inside Tomeva via **`⋯` → Edit Book Details**, or remove and re-add that watched folder in the sidebar to force a full re-parse.
 

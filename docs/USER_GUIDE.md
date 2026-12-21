@@ -56,7 +56,6 @@ Audiobooks/
 - **Library Header Controls:**
   - **Format Filter:** Filter to `M4B`, `MP3`, `OPUS`, `AAX`, etc.
   - **Sort:** Title, Author, Reader, Rating, Length, Recently Played, or Recently Added.
-  - **`ID3 | File` Toggle:** Switch between embedded metadata titles and raw file/folder names.
   - **Grid / Table View:** Toggle between cover art cards and a dense sortable table.
 - **Resizable Layout:** Drag the vertical divider between the sidebar and library (or between the book view and right inspector) to customize widths; double-click any divider to reset to default.
 
@@ -141,6 +140,6 @@ Open **Device Manager** in the sidebar:
 ## 10. Settings, Themes, Languages &amp; Backups
 
 Click the gear icon in the top-right bar:
-- **General:** Switch **Language** (System Default, English, Português, Español, Français, Deutsch, Italiano), **Appearance** (Dark / Light), **Title Source** (`ID3 Tags` / `File Names`), skip back/forward durations, default playback speed, and startup splash screen toggle.
+- **General:** Switch **Language** (System Default, English, Português, Español, Français, Deutsch, Italiano), **Appearance** (Dark / Light), skip back/forward durations, default playback speed, and startup splash screen toggle.
 - **Library:** View library stats &amp; database path, **Open Folder** (`%APPDATA%\tomeva\`), **Export / Restore** JSON backups, **Rescan All**, or check **Duplicate Audiobooks**.
 - **About:** View app version, platform, storage info, and credits (**Created by eppog**).
