@@ -1,5 +1,12 @@
 # Changelog
 
+## v1.2.0 — Expanded Format Support, Sidecar Import & UI Fixes
+
+- **More Audio Formats:** Added native scanning & playback support for `.mp4`, `.aac`, `.oga`, `.webm`, and `.mka` audiobooks.
+- **Legacy Audible `.aa` DRM Detection:** Clearly detects and flags legacy Audible `.aa` files alongside `.aax` and `.aaxc` instead of silently skipping them.
+- **Audiobookshelf `metadata.json` Sidecar Import:** Automatically fills missing book metadata (title, author, narrator, series, year, publisher, ISBN/ASIN, genres, description, and chapters) from sidecar `metadata.json` files without overwriting existing tags.
+- **Bug Fixes:** Fixed bottom clipping in the Edit Book Details modal so all fields and chapters scroll cleanly; removed the duplicate **Send to Android** button in the Inspector's **Transfer & File** section when a phone is already paired.
+
 ## v1.1.1 — Faster Companion Opus Conversion & Live Progress
 
 - **Live PC Conversion Progress:** Added a non-blocking Companion Sync Opus prepare/status endpoint so **Tomeva for Android** displays smooth live conversion percentages (`0% → 100%`) instead of waiting silently on long audiobooks, preventing timeouts even on 50–100+ hour books.

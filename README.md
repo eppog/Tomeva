@@ -4,7 +4,7 @@
   <p><strong>A fast, modern, 100% local &amp; non-destructive desktop audiobook library manager, player, and Android companion sync hub for Windows.</strong></p>
 
   <p>
-    <a href="https://github.com/eppog/Tomeva/releases"><img src="https://img.shields.io/badge/release-v1.1.1-f0a830?style=flat-square" alt="Release v1.1.1" /></a>
+    <a href="https://github.com/eppog/Tomeva/releases"><img src="https://img.shields.io/badge/release-v1.2.0-f0a830?style=flat-square" alt="Release v1.2.0" /></a>
     <img src="https://img.shields.io/badge/platform-Windows%20x64-0078d4?style=flat-square" alt="Windows x64" />
     <img src="https://img.shields.io/badge/languages-6%20bundled-34d399?style=flat-square" alt="6 Languages" />
     <img src="https://img.shields.io/badge/privacy-100%25%20local-a78bfa?style=flat-square" alt="100% Local" />
@@ -43,8 +43,8 @@ Download the latest Windows build from the [**GitHub Releases**](https://github.
 
 | Installer | Size | Best For |
 |---|---|---|
-| **`Tomeva-Setup-1.1.1.exe`** | ~106 MB | Standard Windows installation wizard with custom install path, Start Menu &amp; Desktop shortcuts, and clean uninstaller. |
-| **`Tomeva-Portable-1.1.1.exe`** | ~106 MB | Standalone portable `.exe` — run directly from any folder or USB drive with zero installation. |
+| **`Tomeva-Setup-1.2.0.exe`** | ~106.8 MB | Standard Windows installation wizard with custom install path, Start Menu &amp; Desktop shortcuts, and clean uninstaller. |
+| **`Tomeva-Portable-1.2.0.exe`** | ~106.4 MB | Standalone portable `.exe` — run directly from any folder or USB drive with zero installation. |
 
 > **Windows SmartScreen note:** Tomeva is an independent app distributed without a paid code-signing certificate. If Windows Defender SmartScreen displays *"Windows protected your PC"* on first launch, click **More info → Run anyway**.
 
