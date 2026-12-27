@@ -16,8 +16,8 @@ Use this guide to resolve common scanning, playback, Android sync, and Windows i
 - **Fix:** Edit the book directly inside Tomeva via **`⋯` → Edit Book Details**, or remove and re-add that watched folder in the sidebar to force a full re-parse.
 
 ### A book shows "DRM Locked" and the Play button is disabled
-- **Cause:** The file is encrypted with Audible AAX/AAXC DRM or Apple FairPlay DRM.
-- **Fix:** Tomeva inspects and catalogs DRM files, but only DRM-free files (`.m4b`, `.m4a`, `.mp3`, `.opus`, `.ogg`, `.flac`, `.wav`) can be played natively.
+- **Cause:** The file is encrypted with Audible AAX/AAXC/AA DRM or Apple FairPlay/CENC DRM.
+- **Fix:** Tomeva inspects and catalogs DRM files, but only DRM-free files (`.m4b`, `.m4a`, `.mp4`, `.aac`, `.mp3`, `.opus`, `.ogg`, `.oga`, `.webm`, `.mka`, `.flac`, `.wav`) can be played natively.
 
 ### Wrong cover art appeared for a book
 - **Fix:** Open the book, hover over the cover art, and click **Change Cover** (or click **`⋯` → Change Cover**) to pick any `.jpg`, `.png`, or `.webp` image.
