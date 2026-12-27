@@ -21,9 +21,10 @@ A complete guide to organizing, listening, and syncing your local audiobook libr
 1. Click **+ Import → Add Folder** in the top bar (or click `+` next to **Folders** in the left sidebar) to watch an audiobook root folder.
 2. Or click **+ Import → Import Files** to import individual files. Selecting multiple chapter files at once automatically groups them into a single audiobook entry.
 3. Tomeva automatically groups chapters into **one entry per audiobook**:
-   - Single-file containers (`Book.m4b`, `Book.opus`, `Book.aax`, `Book.mp3`) appear as one book with embedded chapters.
+   - Single-file containers (`Book.m4b`, `Book.mp4`, `Book.aac`, `Book.opus`, `Book.webm`, `Book.mka`, `Book.aax`, `Book.aa`, `Book.mp3`) appear as one book with embedded chapters.
    - Multi-file folders (`Author/Book/01.mp3`, `02.mp3`, …) and multi-disc folders (`CD1/`, `Disc 1/`) collapse into one book with ordered chapters.
    - Multi-part `.m4b` files (`Part 1.m4b`, `Part 2.m4b`) with matching album tags combine their embedded chapters into one book.
+   - Sidecar Audiobookshelf **`metadata.json`** files automatically fill missing title, author, narrator, series, year, publisher, ISBN/ASIN, genres, description, and chapters without overwriting existing tags.
 4. Click the gold **Rescan** button in the top bar anytime you add or remove files on disk.
    - Rescans are **incremental**: unchanged folders skip audio re-parsing and finish in milliseconds.
    - Rescans are **non-destructive**: they never overwrite your personal edits, ratings, notes, bookmarks, collections, covers, or playback progress.
@@ -74,7 +75,7 @@ Hover over the right pane to reveal the collapse chevron (`›`) on the left and
 - **Overview:** Synopsis, personal 5-star rating, technical details (format, bitrate, sample rate, channels, size, DRM status, ASIN/ISBN), unique color-coded genre pills, and expandable track/file-path list.
 - **Notes:** Dedicated **Characters**, **Locations**, and **General Notes** text areas that auto-save non-destructively when you leave a field.
 - **Bookmarks:** Add timestamped notes at your current listening position and click any bookmark to jump straight back.
-- **Transfer &amp; File:** Send to Android/Device, Show in Explorer, **Uncombine** (shown on merged entries), or Remove from Library (removes from Tomeva's database only — never deletes your files).
+- **Transfer &amp; File:** **Send to `<Connected Device>`** (when paired, or **Send to Android** when unpaired), Show in Explorer, **Uncombine** (shown on merged entries), or Remove from Library (removes from Tomeva's database only — never deletes your files).
 
 ---
 

@@ -36,10 +36,10 @@ Tomeva uses an **incremental scanner**. If a folder's audio files still have the
 ## Audio Formats &amp; DRM
 
 ### Which audiobook formats are supported?
-Tomeva scans and plays **`.m4b`, `.m4a`, `.mp3`, `.opus`, `.ogg`, `.flac`, and `.wav`** natively, including multi-file chapter folders and multi-part `.m4b` books.
+Tomeva scans and plays **`.m4b`, `.m4a`, `.mp4`, `.aac`, `.mp3`, `.opus`, `.ogg`, `.oga`, `.webm`, `.mka`, `.flac`, and `.wav`** natively, including multi-file chapter folders and multi-part `.m4b` books. Tomeva also imports missing metadata and chapters automatically from sidecar Audiobookshelf **`metadata.json`** files without modifying your audio files.
 
-### Why can't I play `.aax` or `.aaxc` Audible files directly?
-Audible `.aax` and `.aaxc` files (and Apple FairPlay `.m4b` files) are encrypted with DRM. Tomeva reads their binary headers to display their **title, author, reader, chapters, cover art, duration, and DRM status** in your library, but cannot play encrypted audio streams directly.
+### Why can't I play `.aax`, `.aaxc`, or `.aa` Audible files directly?
+Audible `.aax`, `.aaxc`, and legacy `.aa` files (and Apple FairPlay `.m4b` files) are encrypted with DRM. Tomeva detects them and displays their **DRM status** (and metadata/chapters where readable) in your library, but cannot play encrypted audio streams directly.
 
 ---
 
@@ -64,8 +64,8 @@ Yes! Click **Select** in the library header, check the books you want, and eithe
 ## Installation, Languages &amp; Migration
 
 ### What is the difference between `Tomeva-Setup` and `Tomeva-Portable`?
-- **`Tomeva-Setup-1.0.0.exe`** — Standard Windows installer with custom install path, Start Menu &amp; Desktop shortcuts, and a clean entry in Windows Apps &amp; Features.
-- **`Tomeva-Portable-1.0.0.exe`** — Standalone portable executable you can run from any folder or USB drive without installing.
+- **`Tomeva-Setup-1.2.0.exe`** — Standard Windows installer with custom install path, Start Menu &amp; Desktop shortcuts, and a clean entry in Windows Apps &amp; Features.
+- **`Tomeva-Portable-1.2.0.exe`** — Standalone portable executable you can run from any folder or USB drive without installing.
 
 Both use `%APPDATA%\tomeva\` for your library database.
 
