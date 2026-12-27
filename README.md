@@ -19,6 +19,7 @@
     <a href="docs/USER_GUIDE.md">User Guide</a> ·
     <a href="docs/FAQ.md">FAQ</a> ·
     <a href="docs/TROUBLESHOOTING.md">Troubleshooting</a> ·
+    <a href="docs/PRIVACY_POLICY.md">Privacy Policy</a> ·
     <a href="https://github.com/eppog/Tomeva/issues">Report an Issue</a>
   </p>
 </div>

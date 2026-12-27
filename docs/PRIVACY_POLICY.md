@@ -1,0 +1,28 @@
+# Privacy Policy for Tomeva
+
+*Effective Date: December 27, 2026*
+
+Tomeva ("Tomeva for Android" and "Tomeva for Windows") is built as a local-first audiobook player and library organizer. We do not operate user accounts, telemetry servers, behavioral analytics, or advertising SDKs, and we never sell or share your personal data.
+
+## 1. Data Stored Locally on Your Device
+All library information—such as audiobook metadata, cover artwork, reading progress, bookmarks, chapter markers, notes, listening statistics, equalizer profiles, and app preferences—is stored locally in your device's storage and/or the user-selected Audiobooks folder. Removing the app or clearing app storage deletes Tomeva's internal database; files in your external Audiobooks folder remain under your control.
+
+## 2. Permissions & Local Storage Access
+- **Storage / Folder Access (SAF):** Used strictly to read and organize your audiobooks, cover art, sidecar metadata (`metadata.json`, `.cue`, `.srt`, `openbook.json`), and saved offline downloads inside the folder you choose.
+- **Local Network / Wi-Fi Permissions:** Used when pairing directly with Tomeva for Windows over your local Wi-Fi network, casting to Chromecast devices, or connecting to a self-hosted Audiobookshelf server you explicitly configure.
+- **Foreground Playback / Media Notification & Motion Sensors:** Used for background audio playback, headset button controls, and optional Shake-to-Extend Sleep Timer / Flip-to-Pause features. Motion sensor events are processed strictly on-device in memory and are never recorded or transmitted.
+
+## 3. Optional Network Features
+Network connections occur only when you actively initiate them or configure an optional server connection:
+- **Local Wi-Fi Sync with Tomeva for Windows:** Transfers audiobooks, artwork, progress, bookmarks, and notes directly over your local network using a pairing PIN you enter. No data passes through third-party cloud relays.
+- **Self-Hosted Audiobookshelf Server (Optional, Pro):** When you enter your own Audiobookshelf server URL and login credentials or API key, Tomeva stores that server address and authentication token locally on your device solely to communicate directly with your chosen server for library browsing, streaming, offline saving, and progress synchronization. Tomeva recommends using `https://` for remote connections. Credentials and tokens are never sent to Tomeva developers or any third party.
+- **Online Metadata & Cover Lookup (Optional, Pro):** When you trigger an online metadata search, Tomeva sends only your search query (book title, author, or ASIN/ISBN) to public metadata endpoints (such as Audible/Audnexus, Apple iTunes Search, Open Library, and Google Books) to retrieve book details and cover art.
+
+## 4. Children's Privacy
+Tomeva does not knowingly collect personal information from children or any other users.
+
+## 5. Changes to This Policy
+Updates to this Privacy Policy will be published in the Tomeva repository alongside app releases.
+
+## 6. Contact
+For privacy questions or support, please open an issue in the public Tomeva repository on GitHub (`https://github.com/eppog/Tomeva`).
