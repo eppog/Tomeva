@@ -143,4 +143,4 @@ Open **Device Manager** in the sidebar:
 Click the gear icon in the top-right bar:
 - **General:** Switch **Language** (System Default, English, Português, Español, Français, Deutsch, Italiano), **Appearance** (Dark / Light), skip back/forward durations, default playback speed, and startup splash screen toggle.
 - **Library:** View library stats &amp; database path, **Open Folder** (`%APPDATA%\tomeva\`), **Export / Restore** JSON backups, **Rescan All**, or check **Duplicate Audiobooks**.
-- **About:** View app version, platform, storage info, and credits (**Created by eppog**).
+- **About:** View app version, platform, Supported Formats, quick links (**User Guide**, **Privacy Policy**, **Report Issue**), **Copy Diagnostics**, and credits (**Created by eppog**).

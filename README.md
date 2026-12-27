@@ -91,11 +91,11 @@ Download the latest Windows build from the [**GitHub Releases**](https://github.
 
 | Format | Extension(s) | Metadata &amp; Chapters | Native Playback | DRM Detection |
 |---|---|:---:|:---:|:---:|
-| **MPEG-4 Audiobook** | `.m4b`, `.m4a` | Embedded Nero &amp; QuickTime chapters + tags | Yes (DRM-free) | FairPlay / CENC |
+| **MPEG-4 & AAC Audiobook** | `.m4b`, `.m4a`, `.mp4`, `.aac` | Embedded Nero &amp; QuickTime chapters + tags | Yes (DRM-free) | FairPlay / CENC |
 | **MP3** | `.mp3` | Basic tags + multi-file chapter folders | Yes | — |
-| **Opus / Ogg** | `.opus`, `.ogg` | Vorbis comments + multi-file folders | Yes | — |
+| **Opus / Ogg / WebM / MKA** | `.opus`, `.ogg`, `.oga`, `.webm`, `.mka` | Vorbis/Matroska tags + `metadata.json` sidecars | Yes | — |
 | **FLAC / WAV** | `.flac`, `.wav` | Tags + multi-file chapter folders | Yes | — |
-| **Audible** | `.aax`, `.aaxc` | Title, author, narrator, cover, chapters | Locked (DRM) | Audible AES-128 / Voucher |
+| **Audible** | `.aax`, `.aaxc`, `.aa` | Title, author, narrator, cover, chapters | Locked (DRM) | Audible AES-128 / Voucher / Legacy |
 
 ---
 
@@ -130,6 +130,7 @@ Audiobooks/
 - [**User Guide &amp; How-Tos**](docs/USER_GUIDE.md) — Walkthrough of every feature and workflow
 - [**Frequently Asked Questions (FAQ)**](docs/FAQ.md) — Privacy, folder layout, DRM, duplicates, migration
 - [**Troubleshooting Guide**](docs/TROUBLESHOOTING.md) — Fixes for scanning, playback, Wi-Fi sync, and USB
+- [**Privacy Policy**](docs/PRIVACY_POLICY.md) — Local-only storage, permissions, Wi-Fi sync &amp; optional lookups
 - [**Changelog**](CHANGELOG.md) — Version history
 - [**Report a Bug / Request a Feature**](https://github.com/eppog/Tomeva/issues)
 
