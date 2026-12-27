@@ -4,7 +4,8 @@
 
 - **Updated About Tab:** Added Supported Formats card, quick links (**Releases**, **Tomeva for Android**, **User Guide**, **Privacy Policy**, **Report Issue**), one-click **Copy Diagnostics**, and 6-language parity.
 - **Direct Android Companion Link:** Added a **Tomeva for Android** link inside both **Settings → About** and **Devices & Sync** to help pair or install the Android companion app.
-- **Documentation & Privacy Policy:** Published the Play-Store-aligned [Privacy Policy](docs/PRIVACY_POLICY.md) and refreshed User Guide, FAQ, and Troubleshooting format lists.
+- **Sanitized Diagnostic Logs & Pre-filled Bug Reports:** Records recent errors/warnings safely into `%APPDATA%\tomeva\tomeva.log` (scrubbing paths, PINs, and tokens) and updates **Settings → About → Report Issue** with pre-filled GitHub Issue / Email links plus `.log` export and Explorer reveal.
+- **Documentation & Privacy Policy:** Published the Play-Store-aligned [Privacy Policy](docs/PRIVACY_POLICY.md) and refreshed User Guide, FAQ, Issue Template, and Troubleshooting docs.
 
 ## v1.2.0 — Expanded Format Support, Sidecar Import & UI Fixes
 

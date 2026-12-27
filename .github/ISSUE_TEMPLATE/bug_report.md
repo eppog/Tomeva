@@ -17,9 +17,9 @@ A clear and concise description of what happened.
 What you expected to happen instead.
 
 ### Environment
-- **Tomeva version:** (e.g. v1.0.0 Setup / Portable)
-- **Windows version:** (e.g. Windows 11 24H2)
+- **App & Version:** (e.g. Tomeva Windows v1.2.1 Setup / Portable, or Tomeva for Android v1.2.1 Free / Pro)
+- **OS / Device:** (e.g. Windows 11 24H2, or Pixel 10 Pro · Android 16)
 - **Audio format involved (if applicable):** (e.g. M4B, MP3, Opus, AAX)
 
-### Screenshots / Logs
-If applicable, attach screenshots to help explain the issue.
+### Screenshots / Diagnostic Logs (`tomeva.log`)
+Tip: In Tomeva, go to **Settings → About → Report Issue** (or **Copy Diagnostics**) to pre-fill system diagnostics and recent sanitized logs automatically, or attach `tomeva-diagnostics.log`.

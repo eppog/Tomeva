@@ -68,6 +68,7 @@ Use this guide to resolve common scanning, playback, Android sync, and Windows i
 ### The app opens slowly or I want to skip the splash screen
 - Open **Settings → General** and toggle **Startup Splash Screen** off.
 
-### How do I back up or reset Tomeva completely?
+### How do I back up, report a bug, or reset Tomeva completely?
 - **Backup:** Go to **Settings → Library → Export** to save a JSON backup.
+- **Diagnostic Logs & Bug Reports:** Open **Settings → About → Report Issue** to open a pre-filled GitHub Issue or email with system diagnostics and recent sanitized lines from `%APPDATA%\tomeva\tomeva.log` (no book titles, local paths, or PINs included), or export/reveal the `.log` file directly.
 - **Data folder:** Go to **Settings → Library → Open Folder** (`%APPDATA%\tomeva\`). Closing Tomeva and renaming `library.json` gives you a fresh library without touching any of your audiobook files.
