@@ -1,5 +1,11 @@
 # Changelog
 
+## v1.2.1 — Refreshed About Card, Android Companion Link & Privacy Policy
+
+- **Updated About Tab:** Added Supported Formats card, quick links (**Releases**, **Tomeva for Android**, **User Guide**, **Privacy Policy**, **Report Issue**), one-click **Copy Diagnostics**, and 6-language parity.
+- **Direct Android Companion Link:** Added a **Tomeva for Android** link inside both **Settings → About** and **Devices & Sync** to help pair or install the Android companion app.
+- **Documentation & Privacy Policy:** Published the Play-Store-aligned [Privacy Policy](docs/PRIVACY_POLICY.md) and refreshed User Guide, FAQ, and Troubleshooting format lists.
+
 ## v1.2.0 — Expanded Format Support, Sidecar Import & UI Fixes
 
 - **More Audio Formats:** Added native scanning & playback support for `.mp4`, `.aac`, `.oga`, `.webm`, and `.mka` audiobooks.

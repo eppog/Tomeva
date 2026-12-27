@@ -4,7 +4,7 @@
   <p><strong>A fast, modern, 100% local &amp; non-destructive desktop audiobook library manager, player, and Android companion sync hub for Windows.</strong></p>
 
   <p>
-    <a href="https://github.com/eppog/Tomeva/releases"><img src="https://img.shields.io/badge/release-v1.2.0-f0a830?style=flat-square" alt="Release v1.2.0" /></a>
+    <a href="https://github.com/eppog/Tomeva/releases"><img src="https://img.shields.io/badge/release-v1.2.1-f0a830?style=flat-square" alt="Release v1.2.1" /></a>
     <img src="https://img.shields.io/badge/platform-Windows%20x64-0078d4?style=flat-square" alt="Windows x64" />
     <img src="https://img.shields.io/badge/languages-6%20bundled-34d399?style=flat-square" alt="6 Languages" />
     <img src="https://img.shields.io/badge/privacy-100%25%20local-a78bfa?style=flat-square" alt="100% Local" />
@@ -44,8 +44,8 @@ Download the latest Windows build from the [**GitHub Releases**](https://github.
 
 | Installer | Size | Best For |
 |---|---|---|
-| **`Tomeva-Setup-1.2.0.exe`** | ~106.8 MB | Standard Windows installation wizard with custom install path, Start Menu &amp; Desktop shortcuts, and clean uninstaller. |
-| **`Tomeva-Portable-1.2.0.exe`** | ~106.4 MB | Standalone portable `.exe` — run directly from any folder or USB drive with zero installation. |
+| **`Tomeva-Setup-1.2.1.exe`** | ~106.8 MB | Standard Windows installation wizard with custom install path, Start Menu &amp; Desktop shortcuts, and clean uninstaller. |
+| **`Tomeva-Portable-1.2.1.exe`** | ~106.4 MB | Standalone portable `.exe` — run directly from any folder or USB drive with zero installation. |
 
 > **Windows SmartScreen note:** Tomeva is an independent app distributed without a paid code-signing certificate. If Windows Defender SmartScreen displays *"Windows protected your PC"* on first launch, click **More info → Run anyway**.
 
@@ -83,6 +83,7 @@ Download the latest Windows build from the [**GitHub Releases**](https://github.
 ### Themes, Languages &amp; Backups
 - **Dark &amp; Light Mode:** Instant one-click theme switcher in the top bar.
 - **6 Bundled Offline Languages:** English, Português, Español, Français, Deutsch, and Italiano (with System Default auto-detection).
+- **Documentation &amp; Companion Access:** Direct links in **Settings → About** (`Releases`, `Tomeva for Android`, `User Guide`, `Privacy Policy`, `Report Issue`), **Devices &amp; Sync** (`Tomeva for Android`), and one-click `Copy Diagnostics`.
 - **Backup &amp; Restore:** Export or restore your full library metadata, collections, notes, ratings, and progress as a portable JSON file (with automatic pre-restore safety copies).
 
 ---
@@ -127,6 +128,7 @@ Audiobooks/
 
 ## Documentation &amp; Support
 
+- [**Tomeva for Android (Google Play)**](https://play.google.com/store/apps/details?id=com.tomeva.android) — Android mobile companion app
 - [**User Guide &amp; How-Tos**](docs/USER_GUIDE.md) — Walkthrough of every feature and workflow
 - [**Frequently Asked Questions (FAQ)**](docs/FAQ.md) — Privacy, folder layout, DRM, duplicates, migration
 - [**Troubleshooting Guide**](docs/TROUBLESHOOTING.md) — Fixes for scanning, playback, Wi-Fi sync, and USB
