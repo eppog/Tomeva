@@ -1,0 +1,62 @@
+TOMEVA - THIRD-PARTY SOFTWARE NOTICES AND LICENSES
+===================================================
+
+This distribution of Tomeva bundles or dynamically invokes the following
+third-party software components, each governed by its own license terms.
+Nothing in Tomeva's end-user license restricts your rights under these
+applicable open-source licenses.
+
+------------------------------------------------------------------------
+1. FFmpeg (bundled executable: ffmpeg.exe via ffmpeg-static)
+   License: GNU General Public License, Version 3 or later (GPL-3.0-or-later)
+   Upstream FFmpeg Source: https://ffmpeg.org / https://github.com/FFmpeg/FFmpeg
+   Pinned Static Build: FFmpeg 6.1.1-essentials (https://www.gyan.dev/ffmpeg/builds/)
+   Source Revision Referenced by Static Build:
+   https://github.com/FFmpeg/FFmpeg/commit/e38092ef93
+
+   FFmpeg is distributed as an external standalone command-line binary
+   executed via child process spawn, not linked into Tomeva. The full
+   GPLv3 license text (ffmpeg.exe.LICENSE) and build notes
+   (ffmpeg.exe.README) accompany the unpacked binary. Under GPLv3 §§4-7,
+   you may copy, modify, and redistribute ffmpeg.exe under GPLv3 terms.
+   If you require the corresponding source code for this exact static
+   FFmpeg build, visit https://www.gyan.dev/ffmpeg/builds/ or open a
+   request via https://github.com/eppog/Tomeva/issues.
+
+------------------------------------------------------------------------
+2. Inter Font Family (@fontsource/inter)
+   Copyright 2016 The Inter Project Authors (https://github.com/rsms/inter)
+   License: SIL Open Font License, Version 1.1 (OFL-1.1)
+
+   This Font Software is licensed under the SIL Open Font License, Version 1.1.
+   Permission is hereby granted, free of charge, to any person obtaining a
+   copy of the Font Software, to use, study, copy, merge, embed, modify,
+   redistribute, and sell modified and unmodified copies of the Font
+   Software, subject to the following conditions:
+   1) Neither the Font Software nor any of its individual components,
+      in Original or Modified Versions, may be sold by itself.
+   2) Original or Modified Versions of the Font Software may be bundled,
+      redistributed and/or sold with any software, provided that each copy
+      contains the above copyright notice and this license.
+   3) No Modified Version of the Font Software may use the Reserved Font
+      Name(s) unless explicit written permission is granted by the
+      corresponding Copyright Holder.
+   4) The name(s) of the Copyright Holder(s) or the Author(s) of the Font
+      Software shall not be used to promote, endorse or advertise any
+      Modified Version without explicit written permission.
+   5) The Font Software, modified or unmodified, in part or in whole, must
+      be distributed entirely under this license.
+
+   THE FONT SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND.
+   Full text: https://openfontlicense.org
+
+------------------------------------------------------------------------
+3. MIT / Permissive Open-Source Libraries
+   - Electron (https://github.com/electron/electron) — MIT
+   - React & ReactDOM (https://github.com/facebook/react) — MIT
+   - i18next & react-i18next (https://github.com/i18next/i18next) — MIT
+   - Iconoir Icons (iconoir-react, https://github.com/iconoir-icons/iconoir) — MIT
+   - music-metadata (https://github.com/Borewit/music-metadata) — MIT
+   - castv2-client (https://github.com/thibauts/node-castv2-client) — MIT
+   - multicast-dns (https://github.com/mafintosh/multicast-dns) — MIT
+   - JSZip (https://github.com/Stuk/jszip) — MIT / GPL-3.0-or-later (used under MIT)

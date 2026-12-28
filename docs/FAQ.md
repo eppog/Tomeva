@@ -10,7 +10,7 @@ The only operations that write or remove files on disk are explicit user actions
 - **Device Transfer** copies or deletes files on the connected USB device or mounted folder you explicitly choose.
 
 ### Does Tomeva send any data to cloud servers or require an account?
-**No.** There are no accounts, no analytics, no telemetry, and no external cloud servers. All library data stays locally on your PC. The only network traffic is local Wi-Fi communication when you sync with **Tomeva for Android**.
+**No.** There are no accounts, no analytics, no telemetry, and no cloud servers operated by us. All library data stays locally on your PC, and Desktop ↔ Android Wi-Fi sync transfers only across your own local Wi-Fi network. (Optional Android Pro online features such as Online Metadata Lookup, Google Cast SDK loading, user-configured Audiobookshelf servers, or user-initiated bug reports connect only when you trigger them.)
 
 ### Where is my library database stored?
 On Windows, Tomeva stores its database (`library.json`), cached cover images (`covers/`), and automatic safety backups in:

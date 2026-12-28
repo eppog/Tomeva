@@ -45,8 +45,8 @@ Download the latest Windows build from the [**GitHub Releases**](https://github.
 
 | Installer | Size | Best For |
 |---|---|---|
-| **`Tomeva-Setup-1.2.1.exe`** | ~106.8 MB | Standard Windows installation wizard with custom install path, Start Menu &amp; Desktop shortcuts, and clean uninstaller. |
-| **`Tomeva-Portable-1.2.1.exe`** | ~106.4 MB | Standalone portable `.exe` — run directly from any folder or USB drive with zero installation. |
+| **`Tomeva-Setup-1.2.1.exe`** | ~106.9 MB | Standard Windows installation wizard with custom install path, Start Menu &amp; Desktop shortcuts, and clean uninstaller. |
+| **`Tomeva-Portable-1.2.1.exe`** | ~96.5 MB | Standalone portable `.exe` — run directly from any folder or USB drive with zero installation. |
 
 > **Windows SmartScreen note:** Tomeva is an independent app distributed without a paid code-signing certificate. If Windows Defender SmartScreen displays *"Windows protected your PC"* on first launch, click **More info → Run anyway**.
 

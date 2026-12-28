@@ -10,6 +10,13 @@ Not Permitted without prior written permission from the copyright holder:
 - Modifying, reverse-engineering, decompiling, or creating derivative works of Tomeva.
 - Redistributing, repacking, reselling, or hosting modified copies of Tomeva.
 
+Third-Party Open-Source Components:
+Nothing in this license limits your rights under any applicable open-source
+licenses for third-party components bundled alongside Tomeva (including the
+standalone FFmpeg binary licensed under GPL-3.0-or-later, the Inter font
+family licensed under SIL OFL-1.1, and MIT-licensed libraries). See
+THIRD_PARTY_LICENSES.txt for complete notices, source links, and license text.
+
 THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
 IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
 FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
