@@ -70,5 +70,6 @@ Use this guide to resolve common scanning, playback, Android sync, and Windows i
 
 ### How do I back up, report a bug, or reset Tomeva completely?
 - **Backup:** Go to **Settings → Library → Export** to save a JSON backup.
-- **Diagnostic Logs & Bug Reports:** Open **Settings → About → Report Issue** to open a pre-filled GitHub Issue or email with system diagnostics and recent sanitized lines from `%APPDATA%\tomeva\tomeva.log` (no book titles, local paths, or PINs included), or export/reveal the `.log` file directly.
-- **Data folder:** Go to **Settings → Library → Open Folder** (`%APPDATA%\tomeva\`). Closing Tomeva and renaming `library.json` gives you a fresh library without touching any of your audiobook files.
+- **Reset / Purge:** Go to **Settings → Library → Reset / Clear Library** to choose **Clear Library Only** or **Full Reset** (protected by a two-step **Danger** confirmation dialog; never modifies or deletes your audio files on disk).
+- **Diagnostic Logs &amp; Bug Reports:** Open **Settings → About → Report Issue** to open a pre-filled GitHub Issue or email with system diagnostics and recent sanitized lines from `%APPDATA%\tomeva\tomeva.log` (no book titles, local paths, or PINs included), or export/reveal the `.log` file directly.
+- **Data folder:** Go to **Settings → Library → Open Folder** (`%APPDATA%\tomeva\`).

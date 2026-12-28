@@ -1,11 +1,11 @@
 # Privacy Policy for Tomeva
 
-*Effective Date: December 27, 2026*
+*Effective Date: December 28, 2026*
 
 Tomeva ("Tomeva for Android" and "Tomeva for Windows") is built as a local-first audiobook player and library organizer. We do not operate user accounts, telemetry servers, behavioral analytics, or advertising SDKs, and we never sell or share your personal data.
 
 ## 1. Data Stored Locally on Your Device
-All library information—such as audiobook metadata, cover artwork, reading progress, bookmarks, chapter markers, notes, listening statistics, equalizer profiles, and app preferences—is stored locally in your device's storage and/or the user-selected Audiobooks folder. Removing the app or clearing app storage deletes Tomeva's internal database; files in your external Audiobooks folder remain under your control.
+All library information—such as audiobook metadata, cover artwork, reading progress, bookmarks, chapter markers, notes, listening statistics, equalizer profiles, and app preferences—is stored locally in your device's storage and/or the user-selected Audiobooks folder. Removing the app, clearing app storage, or running **Reset / Clear Library** deletes Tomeva's internal database; files in your external Audiobooks folders remain under your control. Optional JSON library backups (`Export` / `Restore`) are written strictly to the folder or file you select.
 
 ## 2. Permissions & Local Storage Access
 - **Storage / Folder Access (SAF):** Used strictly to read and organize your audiobooks, cover art, sidecar metadata (`metadata.json`, `.cue`, `.srt`, `openbook.json`), and saved offline downloads inside the folder you choose.

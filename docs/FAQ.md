@@ -78,3 +78,6 @@ Open **Settings → General → Language** and choose **System Default** or any 
 ### How do I move my Tomeva library to another PC?
 1. On your first PC, open **Settings → Library → Export** to save a JSON backup.
 2. Copy your audiobook folders to the second PC, install Tomeva, and click **Settings → Library → Restore** to load the backup. A pre-restore safety backup is created automatically.
+
+### How do I clear or reset Tomeva cleanly without deleting my audiobooks?
+Open **Settings → Library → Reset / Clear Library** and choose **Clear Library Only** (removes folders, books, collections, and cached covers while keeping settings and paired devices) or **Full Reset** (also resets settings, theme, language, and paired devices). A two-step **Danger** confirmation prompt appears first, reminding you to back up via **Settings → Library → Export**. Your audiobook folders and files on disk are **never** touched.

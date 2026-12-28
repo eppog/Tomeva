@@ -13,7 +13,8 @@
   </p>
 
   <p>
-    <a href="#download-for-windows">Download</a> ·
+    <a href="https://eppog.github.io/Tomeva/">Website &amp; Downloads</a> ·
+    <a href="#download-for-windows">Windows</a> ·
     <a href="#features">Features</a> ·
     <a href="#supported-formats">Formats</a> ·
     <a href="docs/USER_GUIDE.md">User Guide</a> ·
@@ -56,16 +57,17 @@ Download the latest Windows build from the [**GitHub Releases**](https://github.
 ### Library &amp; Smart Scanning
 - **Automatic Book Grouping:** Collapses multi-file folders (`01.mp3`, `02.mp3`, …), multi-disc sets (`CD1/`, `Disc 2/`), and multi-part `.m4b` files into **one clean entry per audiobook** with ordered chapters.
 - **Binary DRM Inspection:** Parses MP4/M4B/AAX/AAXC headers to clearly identify DRM-free files vs. Audible AAX/AAXC, Apple FairPlay, and CENC.
-- **Search, Sort &amp; Filter:** Filter by All Audiobooks, Continue Listening, Missing Info, DRM Protected, Favorites, Finished, Collection, Watched Folder, or Audio Format, and switch between Grid and Table views.
+- **Library Badges &amp; Search/Filter:** Quick badges on covers &amp; rows show **Favorite** (heart), **Finished** (green check), and **Listening** (amber headphones). Filter by All Audiobooks, Continue Listening, Missing Info, DRM Protected, Favorites, Finished, Collection, Watched Folder, or Audio Format, and switch between Grid and Table views.
 
-### Center-Stage Book View &amp; Resizable Inspector
+### Center-Stage Book View, Inline Editor &amp; Resizable Inspector
 - **Clean Floating Workspace:** Drag-resizable left sidebar and hover-reveal collapsible right inspector pane.
 - **Overview &amp; Technical Details:** Synopsis, personal 5-star rating, color-coded genre pills, bitrate/codec/channel/file-size details, and expandable track/path viewer.
+- **Chapter Hierarchy &amp; Role Badges:** Highlights the active chapter with a **Play** icon, labels `Starts` and `Duration` columns clearly, and organizes chapters under **Book / Part** headers with role badges (`Intro`, `Prologue`, `Epilogue`, `Citation`, `Outro`).
 - **Structured Notes:** Dedicated **Characters**, **Locations**, and **General Notes** cards that auto-save as you listen.
-- **Manual Metadata &amp; Chapter Editor:** Edit title, subtitle, author, reader, series, book #, publisher, release year, language, genres, ISBN, ASIN, synopsis, cover image, and individual chapter titles — non-destructively.
+- **Inline Center-Stage Metadata &amp; Chapter Editor (`⋯`):** Click **`⋯`** to open the inline editor directly inside Center Stage (no popup overlay) to edit metadata, cover art, and manual chapters (**From–To** timestamps, `+ Insert Above/Below`, `.txt`/`.cue`/`.json` TOC upload, **Shift / Split**, timeline scrubber, **Book / Part** role tags, and `.txt`/`.cue` export) — 100% non-destructive.
 
 ### Collections &amp; Duplicate Management
-- **Color-Coded Collections:** Organize books into custom shelves with accent colors. Use **Select** mode to add multiple books to existing collections or create a new collection in one step.
+- **16-Color Collections with Card Outlines:** Organize books into custom shelves using 16 unique non-repeating colors; collection books display matching colored outlines on their library cards. Use **Select** mode to add multiple books to existing collections or create a new collection in one step.
 - **Duplicate Detection, Combine &amp; Uncombine:** Automatically spots duplicates by **ASIN/ISBN**, **normalized Title &amp; Author** (with ±15% runtime and narrator safeguards so Abridged vs. Unabridged or different narrators are never falsely merged), or **identical file size &amp; duration**.
   - **Keep Best Audio** combines metadata, cover, progress, notes, bookmarks, ratings, and collections into one unified entry and suppresses the duplicate on future rescans.
   - **Merge Tracks** joins split multi-part files into one continuous multi-part audiobook.
@@ -78,13 +80,13 @@ Download the latest Windows build from the [**GitHub Releases**](https://github.
 ### Android Companion Sync &amp; USB Device Manager
 - **Streamlined Status Hub &amp; 1-Click Send to Phone:** Once paired with **Tomeva for Android**, IP/PIN and USB panels stay tucked away cleanly behind quick toggles, putting your paired phone and a searchable **Send Books to `<Phone>` (Wi-Fi)** picker front and center.
 - **Full 2-Way Local Wi-Fi Sync:** Conflict-safe 2-way sync automatically merges playback progress, status (`New` / `Started` / `Finished`), playback speed, **Notes** (`Characters`, `Locations`, `General`), bookmarks, ratings, favorites, metadata edits, **cover art**, and collections — plus Phone-to-PC uploads and fast on-the-fly Opus transfer support when requested by Tomeva for Android Premium.
-- **USB (ADB / MTP) &amp; Mounted Folders:** Browse audiobooks on a plugged-in phone, SD card, or custom folder, free up space, and copy books with cover art and metadata manifests.
+- **USB (ADB / MTP), Wi-Fi (ADB) &amp; Mounted Folders:** Browse audiobooks on a plugged-in or Wireless-Debugging phone, SD card, or custom folder, free up space, and copy books with cover art and metadata manifests.
 
-### Themes, Languages &amp; Backups
+### Themes, Languages, Backups &amp; Reset
 - **Dark &amp; Light Mode:** Instant one-click theme switcher in the top bar.
 - **6 Bundled Offline Languages:** English, Português, Español, Français, Deutsch, and Italiano (with System Default auto-detection).
 - **Documentation &amp; Companion Access:** Direct links in **Settings → About** (`Releases`, `Tomeva for Android`, `User Guide`, `Privacy Policy`, `Report Issue`), **Devices &amp; Sync** (`Tomeva for Android`), and one-click `Copy Diagnostics`.
-- **Backup &amp; Restore:** Export or restore your full library metadata, collections, notes, ratings, and progress as a portable JSON file (with automatic pre-restore safety copies).
+- **Backup, Restore &amp; Clean Reset:** Export or restore your full library metadata, collections, notes, ratings, and progress as a portable JSON file (with automatic pre-restore safety copies), or use **Settings → Library → Reset / Clear Library** (with a two-step **Danger** confirmation prompt) to start fresh without ever touching your audio files on disk.
 
 ---
 

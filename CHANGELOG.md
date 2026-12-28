@@ -1,11 +1,14 @@
 # Changelog
 
-## v1.2.1 — Refreshed About Card, Android Companion Link & Privacy Policy
+## v1.2.1 — Center-Stage Editor, Card Badges, Chapter Hierarchy, Reset Flow & Public Docs
 
-- **Updated About Tab:** Added Supported Formats card, quick links (**Releases**, **Tomeva for Android**, **User Guide**, **Privacy Policy**, **Report Issue**), one-click **Copy Diagnostics**, and 6-language parity.
-- **Direct Android Companion Link:** Added a **Tomeva for Android** link inside both **Settings → About** and **Devices & Sync** to help pair or install the Android companion app.
-- **Sanitized Diagnostic Logs & Pre-filled Bug Reports:** Records recent errors/warnings safely into `%APPDATA%\tomeva\tomeva.log` (scrubbing paths, PINs, and tokens) and updates **Settings → About → Report Issue** with pre-filled GitHub Issue / Email links plus `.log` export and Explorer reveal.
-- **Documentation & Privacy Policy:** Published the Play-Store-aligned [Privacy Policy](docs/PRIVACY_POLICY.md) and refreshed User Guide, FAQ, Issue Template, and Troubleshooting docs.
+- **Center-Stage Inline Metadata &amp; Chapter Editor (`⋯`):** Replaced the metadata popup overlay with a clean Center-Stage inline editor supporting manual **Metadata** and **Chapter Builder** (**From–To** timestamps, inline `+ Insert Above/Below`, `.txt`/`.cue`/`.json` TOC import, **Shift / Split**, timeline scrubber, **Book / Part** &amp; section role tags, and `.txt`/`.cue` export).
+- **Book Card Status Badges &amp; 16-Color Collection Outlines:** Grid &amp; Table views now show **Favorite** hearts, **Finished** green checkmarks, and **Listening** amber headphones alongside 16 unique collection colors and matching colored card outlines.
+- **Active Chapter Play Indicator &amp; Hierarchy:** Highlights the currently playing chapter with a **Play** icon, explicit **Starts** / **Duration** headers, **Book / Part** nesting, and `Intro`, `Prologue`, `Epilogue`, `Citation`, and `Outro` role badges.
+- **Accurate Wi-Fi (ADB) Device Detection:** Properly labels Wireless Debugging phones as **Wi-Fi (ADB)** with dynamic Connected Devices labels instead of USB-only labels.
+- **Settings Layout, Reset / Clear Library &amp; Danger Confirmation:** Expanded Settings modal (zero vertical scrollbars), neutral icon styling until active, and added **Settings → Library → Reset / Clear Library** (`Clear Library Only` vs. `Full Reset`) with a two-step **Danger** confirmation prompt.
+- **Updated About Tab &amp; Bug Reporting:** Added Supported Formats card, quick links (**Releases**, **Tomeva for Android**, **User Guide**, **Privacy Policy**, **Report Issue**), one-click **Copy Diagnostics**, sanitized rolling `%APPDATA%\tomeva\tomeva.log` logs, and 6-language parity.
+- **Public Download Website (`docs/index.html`) &amp; Privacy Policy:** Published the GitHub Pages showcase & download hub alongside the updated [Privacy Policy](docs/PRIVACY_POLICY.md), User Guide, FAQ, and Troubleshooting docs.
 
 ## v1.2.0 — Expanded Format Support, Sidecar Import & UI Fixes
 

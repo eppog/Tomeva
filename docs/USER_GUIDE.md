@@ -68,7 +68,7 @@ Click any audiobook card or row to open it in the **Center-Stage View**:
 
 - **Top Bar:** Gold back chevron (`‹`, or press `Esc`), **Collections** icon (automatically tinted to match the collection's color), **Favorite** heart, **Finished** checkmark, and **`⋯`** to open **Edit Book Details**.
 - **Hero Stage:** Large centered uncropped cover (hover to click **Change Cover**), title, author/reader/series, progress bar with quick **Reset**, and a primary **Start / Resume Listening** button.
-- **Chapters List:** Click any chapter to jump playback directly to that timestamp.
+- **Chapters List:** Highlights the currently playing chapter with a **Play** icon, labels **Starts** and **Duration** clearly, nests chapters under **Book / Part** headers, and displays section badges (`Intro`, `Prologue`, `Epilogue`, `Citation`, `Outro`). Click any chapter to jump playback directly to that timestamp.
 
 ### Collapsible Hover-Reveal Right Inspector
 Hover over the right pane to reveal the collapse chevron (`›`) on the left and close button (`×`) on the right. When hidden, a compact vertical **INSPECTOR** rail lets you restore it anytime. Each section collapses independently:
@@ -81,17 +81,16 @@ Hover over the right pane to reveal the collapse chevron (`›`) on the left and
 
 ## 5. Editing Book Details &amp; Chapters
 
-Click **`⋯`** on any book (or on any card/row in the library) to open **Edit Book Details**:
-- Edit **Title, Subtitle, Author, Reader, Series, Book #, Publisher, Release Year, Language, Genres, ISBN, ASIN**, and **Synopsis**.
-- Click **Change Cover** to pick any `.jpg`, `.png`, or `.webp` image from your computer.
-- Rename individual chapter titles (use the built-in filter box for long chapter lists).
-- Click **Save Changes** — all edits are saved locally without altering your audio files.
+Click **`⋯`** on any book (or on any card/row in the library) to open the **Inline Center-Stage Editor** (`Metadata` and `Edit &amp; Build Chapters` tabs):
+- **Metadata:** Edit **Title, Subtitle, Author, Reader, Series, Book #, Publisher, Release Year, Language, Genres, ISBN, ASIN**, and **Synopsis**, or click **Change Cover** to pick any `.jpg`, `.png`, or `.webp` image from your computer.
+- **Edit &amp; Build Chapters:** Add or refine chapters non-destructively using **Add From–To**, inline **`+ Above` / `+ Below`** buttons, **Book / Part** grouping and section role selectors (`Intro`, `Prologue`, `Epilogue`, `Citation`, `Outro`, etc.), **Upload / Paste Text** (`.txt`, `.cue`, `.json`, `.csv`, `.tsv`), **Shift / Split**, an interactive audio scrub timeline, and **Export `.txt` / `.cue`**.
+- Click **`Save Changes` / `Save Chapters`** to persist locally without modifying your audio files, or use the top-left `‹` arrow / `Cancel` / `×` to return to the book view.
 
 ---
 
 ## 6. Collections &amp; Multi-Select
 
-- **Create a collection:** Click `+` next to **Collections** in the sidebar, choose a name, optional description, accent color, and optionally tick audiobooks to include.
+- **Create a collection:** Click `+` next to **Collections** in the sidebar, choose a name, optional description, one of 16 unique accent colors (books inside a collection display matching colored card outlines), and optionally tick audiobooks to include.
 - **Add single book:** Open a book and click the **Collections** icon next to Favorites to check/uncheck shelves.
 - **Add multiple books at once:** Click **Select** in the library header, check the audiobooks you want, and click **`+ New Collection`** (or use the quick dropdown). When books are selected, the modal lets you either **Add to Existing** (checking one or more existing collections) or **Create Collection**.
 - Deleting a collection only removes the shelf — your audiobooks stay untouched in your library and on disk.
@@ -142,5 +141,5 @@ Open **Device Manager** in the sidebar:
 
 Click the gear icon in the top-right bar:
 - **General:** Switch **Language** (System Default, English, Português, Español, Français, Deutsch, Italiano), **Appearance** (Dark / Light), skip back/forward durations, default playback speed, and startup splash screen toggle.
-- **Library:** View library stats &amp; database path, **Open Folder** (`%APPDATA%\tomeva\`), **Export / Restore** JSON backups, **Rescan All**, or check **Duplicate Audiobooks**.
+- **Library:** View library stats &amp; database path, **Open Folder** (`%APPDATA%\tomeva\`), **Export / Restore** JSON backups, **Rescan All**, check **Duplicate Audiobooks**, or **Reset / Clear Library** (`Clear Library Only` vs. `Full Reset` behind a two-step **Danger** confirmation prompt; never touches user audio files on disk).
 - **About:** View app version, platform, Supported Formats, quick links (**Releases**, **Tomeva for Android**, **User Guide**, **Privacy Policy**, **Report Issue** with pre-filled diagnostics & `.log` export), **Copy Diagnostics**, and credits (**Created by eppog**).

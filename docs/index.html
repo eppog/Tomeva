@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tomeva — Free Windows Audiobook Library Manager &amp; Android Companion Sync</title>
+  <meta name="description" content="Organize messy folders of M4B, MP3, Opus, FLAC &amp; Audible AAX audiobooks into one clean Windows library with manual chapter editing, DRM inspection, and wireless Wi-Fi sync with Tomeva for Android." />
+  <link rel="icon" type="image/svg+xml" href="./images/favicon.svg" />
+  <link rel="apple-touch-icon" href="./images/app-icon-512.png" />
+  <link rel="stylesheet" href="./site.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a class="brand" href="#top">
+        <img src="./images/app-icon-512.png" alt="Tomeva logo" />
+        <span>Tomeva</span>
+        <span class="brand-badge">v1.2.1 · Free</span>
+      </a>
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="#features">Features</a>
+        <a href="#sync">Android Sync</a>
+        <a href="#download">Download</a>
+        <a href="#formats">Formats</a>
+        <a href="https://github.com/eppog/Tomeva/blob/main/docs/USER_GUIDE.md">User Guide</a>
+        <a href="./PRIVACY_POLICY.html">Privacy</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <div class="pill">Windows 10/11 (x64) · 100% Non-Destructive Local Library</div>
+          <h1>Your audiobooks, <span>organized cleanly</span> across PC and Android.</h1>
+          <p class="lead">
+            Tomeva turns sprawling folders of M4B, MP3, Opus, FLAC, and Audible AAX files into a fast,
+            distraction-free audiobook library with single-entry grouping, binary DRM inspection, an inline
+            metadata &amp; chapter workshop, and high-speed wireless sync to your phone.
+          </p>
+          <div class="cta-row">
+            <a class="btn btn-primary" href="#download">Download Tomeva v1.2.1</a>
+            <a class="btn btn-secondary" href="https://github.com/eppog/Tomeva-Android/releases/latest">Tomeva for Android</a>
+            <a class="btn btn-ghost" href="https://github.com/eppog/Tomeva">GitHub Repo</a>
+          </div>
+          <div class="trust-row">
+            <span>Zero accounts or telemetry</span>
+            <span>·</span>
+            <span>Original audio files untouched</span>
+            <span>·</span>
+            <span>6 Languages built in (EN, PT, ES, FR, DE, IT)</span>
+          </div>
+        </div>
+        <div class="hero-media">
+          <div class="media-frame">
+            <img src="./images/hero-showcase.png" alt="Tomeva Windows desktop and Android companion audiobook showcase" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="download">
+      <div class="container">
+        <div class="section-head">
+          <h2>Download Tomeva v1.2.1</h2>
+          <p>Choose the standard Windows Setup wizard, the single-file Portable executable, or pair with the Android companion app.</p>
+        </div>
+
+        <div class="download-box">
+          <div class="dl-card featured">
+            <div>
+              <span class="card-tag">Recommended · Windows 10/11</span>
+              <h3>Windows Installer (.exe)</h3>
+              <p>Standard setup wizard with Start Menu shortcut, Desktop icon, and clean uninstaller.</p>
+              <div class="dl-meta"><code>Tomeva-Setup-1.2.1.exe</code> · Windows x64</div>
+            </div>
+            <a class="btn btn-primary" href="https://github.com/eppog/Tomeva/releases/latest/download/Tomeva-Setup-1.2.1.exe">
+              Download Setup (v1.2.1)
+            </a>
+          </div>
+
+          <div class="dl-card">
+            <div>
+              <span class="card-tag">Zero Install · USB / Portable</span>
+              <h3>Windows Portable (.exe)</h3>
+              <p>Standalone single-file executable you can launch immediately from any folder or external drive.</p>
+              <div class="dl-meta"><code>Tomeva-Portable-1.2.1.exe</code> · Windows x64</div>
+            </div>
+            <a class="btn btn-secondary" href="https://github.com/eppog/Tomeva/releases/latest/download/Tomeva-Portable-1.2.1.exe">
+              Download Portable (v1.2.1)
+            </a>
+          </div>
+
+          <div class="dl-card">
+            <div>
+              <span class="card-tag">Mobile Companion · Android 8+</span>
+              <h3>Tomeva for Android</h3>
+              <p>Play offline on your phone, connect in seconds via LAN discovery &amp; PIN, and keep progress &amp; bookmarks in sync.</p>
+              <div class="dl-meta"><code>eppog/Tomeva-Android</code> · Free &amp; Pro Editions</div>
+            </div>
+            <a class="btn btn-ghost" href="https://github.com/eppog/Tomeva-Android/releases/latest">
+              Get Android Releases
+            </a>
+          </div>
+        </div>
+
+        <div class="smartscreen-note">
+          <strong>Windows SmartScreen note:</strong> Tomeva is an indie open-source desktop app built without a paid commercial Authenticode certificate.
+          If Windows displays <em>"Windows protected your PC"</em> on first launch, click <strong>More info → Run anyway</strong>, or compare your downloaded file against the SHA-256 checksums published on the <a href="https://github.com/eppog/Tomeva/releases/latest">GitHub Release page</a>.
+        </div>
+      </div>
+    </section>
+
+    <section id="features">
+      <div class="container">
+        <div class="section-head">
+          <h2>Built for large local audiobook libraries</h2>
+          <p>Everything stays on your machine in an atomic local database without modifying or renaming your audio files.</p>
+        </div>
+
+        <div class="cards-grid">
+          <article class="card">
+            <span class="card-tag">Organization</span>
+            <h3>Single-Entry Grouping &amp; Badges</h3>
+            <p>Multi-file MP3/FLAC folders, multi-disc sets, and Audiobookshelf <code>metadata.json</code> sidecars collapse automatically into one book with Favorite hearts, Finished ticks, Listening badges, and 16-color Collection outlines.</p>
+          </article>
+
+          <article class="card">
+            <span class="card-tag">Editor Studio</span>
+            <h3>Center-Stage Inline Editor (<code>⋯</code>)</h3>
+            <p>Edit metadata fields, chapters, timestamps (<code>From</code>/<code>To</code>), <strong>Book / Part</strong> nesting, and section role badges (<code>Intro</code>, <code>Prologue</code>, <code>Epilogue</code>, <code>Citation</code>, <code>Outro</code>) cleanly inline — plus import <code>.txt</code>/<code>.cue</code>/<code>.json</code> tracklists.</p>
+          </article>
+
+          <article class="card">
+            <span class="card-tag">Playback</span>
+            <h3>Instant Scrubbing &amp; Chapter Player</h3>
+            <p>Custom HTTP 206 range streaming scrubs smoothly across 30-hour files with Book/Chapter zoom SeekBar, active-chapter Play highlights, <code>Starts / Duration</code> columns, sleep timer, bookmarks, and notes.</p>
+          </article>
+
+          <article class="card">
+            <span class="card-tag">Inspection</span>
+            <h3>Streaming Binary DRM Inspector</h3>
+            <p>Detects Audible AAX / AAXC / AA, Apple FairPlay, CENC, OverDrive Watermarks, Nero <code>chpl</code>, QuickTime text tracks, and ID3v2 <code>CHAP</code> chapters without loading huge files into RAM.</p>
+          </article>
+
+          <article class="card">
+            <span class="card-tag">Duplicate Care</span>
+            <h3>Smart Deduplication</h3>
+            <p>Matches duplicate editions by ASIN/ISBN, normalized title/author, or runtime, then merges covers, progress, notes, bookmarks, and collections cleanly into one entry.</p>
+          </article>
+
+          <article class="card">
+            <span class="card-tag">Safety &amp; i18n</span>
+            <h3>JSON Backups, 6 Languages &amp; Logs</h3>
+            <p>Switch instantly between EN, PT, ES, FR, DE, and IT; export portable JSON backups; clear your database safely behind a 2-step <strong>Danger</strong> prompt; and share scrubbed <code>tomeva.log</code> diagnostics.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="sync">
+      <div class="container split-grid">
+        <div class="media-frame">
+          <img src="./images/sync-ecosystem.png" alt="Wireless Wi-Fi and USB sync between Windows Desktop and Android" />
+        </div>
+        <div>
+          <span class="card-tag">Desktop ↔ Android Companion</span>
+          <h2>Fast Wi-Fi &amp; USB/Wireless ADB Sync</h2>
+          <p style="color: var(--text-muted);">
+            Pair once over local Wi-Fi using mDNS + UDP auto-discovery and a 6-digit PIN (or connect over USB / Android Wireless Debugging) to keep your desktop and phone effortlessly aligned.
+          </p>
+          <ul class="checklist">
+            <li>Live Status Hub detects connected phone via Wi-Fi, USB (ADB), or Wi-Fi (ADB) Wireless Debugging</li>
+            <li>1-click <strong>Send to Phone</strong> transfer at full LAN speed (30–70 MB/s) plus Phone-to-PC uploads</li>
+            <li>Automatic 2-way conflict-safe merge for playback progress, ratings, bookmarks, notes, metadata &amp; collections</li>
+            <li>Built-in companion Opus server transcoding ready for Tomeva Android Pro transfers</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="container" style="margin-top: 2.5rem;">
+        <div class="media-frame">
+          <img src="./images/playstore-feature-1024x500.png" alt="Tomeva for Android Play Store showcase graphic" />
+        </div>
+      </div>
+    </section>
+
+    <section id="formats">
+      <div class="container">
+        <div class="section-head">
+          <h2>Supported Audiobook Formats</h2>
+          <p>DRM-free audiobooks play natively with full chapter navigation and seek-bar precision.</p>
+        </div>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Format</th>
+                <th>Chapters &amp; Metadata</th>
+                <th>Cover Art</th>
+                <th>DRM Inspection</th>
+                <th>Built-In Playback</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>M4B / M4A / MP4 / AAC</strong></td>
+                <td>Nero <code>chpl</code>, QuickTime text tracks, <code>.cue</code> / Libby</td>
+                <td>Embedded + folder</td>
+                <td>FairPlay / CENC / DRM-Free</td>
+                <td>Yes (DRM-free)</td>
+              </tr>
+              <tr>
+                <td><strong>MP3</strong> (Single &amp; Folders)</td>
+                <td>ID3v2 <code>CHAP</code>, OverDrive XML, or ordered per-file</td>
+                <td>Embedded + folder</td>
+                <td>OverDrive / DRM-Free</td>
+                <td>Yes</td>
+              </tr>
+              <tr>
+                <td><strong>Opus / OGG / OGA / WebM / MKA / FLAC / WAV</strong></td>
+                <td>Per-file folder chapters &amp; <code>metadata.json</code></td>
+                <td>Embedded + folder</td>
+                <td>DRM-Free</td>
+                <td>Yes</td>
+              </tr>
+              <tr>
+                <td><strong>AAX / AAXC / AA</strong> (Audible)</td>
+                <td>Nero <code>chpl</code> &amp; QuickTime tracks</td>
+                <td>Embedded + folder</td>
+                <td>Audible DRM flagged clearly</td>
+                <td>Metadata &amp; inspection only</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>Created by <strong>eppog</strong> · Tomeva v1.2.1</div>
+      <div class="footer-links">
+        <a href="https://github.com/eppog/Tomeva/releases">Releases</a>
+        <a href="https://github.com/eppog/Tomeva/blob/main/CHANGELOG.md">Changelog</a>
+        <a href="https://github.com/eppog/Tomeva/blob/main/docs/FAQ.md">FAQ</a>
+        <a href="https://github.com/eppog/Tomeva/blob/main/docs/TROUBLESHOOTING.md">Troubleshooting</a>
+        <a href="./PRIVACY_POLICY.html">Privacy Policy</a>
+        <a href="https://github.com/eppog/Tomeva/issues">Report Issue</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
