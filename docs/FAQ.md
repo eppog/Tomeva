@@ -64,8 +64,8 @@ Yes! Click **Select** in the library header, check the books you want, and eithe
 ## Installation, Languages &amp; Migration
 
 ### What is the difference between `Tomeva-Setup` and `Tomeva-Portable`?
-- **`Tomeva-Setup-1.2.1.exe`** — Standard Windows installer with custom install path, Start Menu &amp; Desktop shortcuts, and a clean entry in Windows Apps &amp; Features.
-- **`Tomeva-Portable-1.2.1.exe`** — Standalone portable executable you can run from any folder or USB drive without installing.
+- **`Tomeva-Setup-1.3.0.exe`** — Standard Windows installer with custom install path, Start Menu &amp; Desktop shortcuts, and a clean entry in Windows Apps &amp; Features.
+- **`Tomeva-Portable-1.3.0.exe`** — Standalone portable executable you can run from any folder or USB drive without installing.
 
 Both use `%APPDATA%\tomeva\` for your library database.
 

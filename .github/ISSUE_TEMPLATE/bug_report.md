@@ -17,7 +17,7 @@ A clear and concise description of what happened.
 What you expected to happen instead.
 
 ### Environment
-- **App & Version:** (e.g. Tomeva Windows v1.2.1 Setup / Portable, or Tomeva for Android v1.2.1 Free / Pro)
+- **App & Version:** (e.g. Tomeva Windows v1.3.0 Setup / Portable, or Tomeva for Android v1.3.0 Free / Pro)
 - **OS / Device:** (e.g. Windows 11 24H2, or Pixel 10 Pro · Android 16)
 - **Audio format involved (if applicable):** (e.g. M4B, MP3, Opus, AAX)
 

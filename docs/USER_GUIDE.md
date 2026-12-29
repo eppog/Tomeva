@@ -25,7 +25,7 @@ A complete guide to organizing, listening, and syncing your local audiobook libr
    - Multi-file folders (`Author/Book/01.mp3`, `02.mp3`, …) and multi-disc folders (`CD1/`, `Disc 1/`) collapse into one book with ordered chapters.
    - Multi-part `.m4b` files (`Part 1.m4b`, `Part 2.m4b`) with matching album tags combine their embedded chapters into one book.
    - Sidecar Audiobookshelf **`metadata.json`** files automatically fill missing title, author, narrator, series, year, publisher, ISBN/ASIN, genres, description, and chapters without overwriting existing tags.
-4. Click the gold **Rescan** button in the top bar anytime you add or remove files on disk.
+4. Click the **Rescan** icon in the top bar anytime you add or remove files on disk.
    - Rescans are **incremental**: unchanged folders skip audio re-parsing and finish in milliseconds.
    - Rescans are **non-destructive**: they never overwrite your personal edits, ratings, notes, bookmarks, collections, covers, or playback progress.
 
@@ -66,7 +66,7 @@ Audiobooks/
 
 Click any audiobook card or row to open it in the **Center-Stage View**:
 
-- **Top Bar:** Gold back chevron (`‹`, or press `Esc`), **Collections** icon (automatically tinted to match the collection's color), **Favorite** heart, **Finished** checkmark, and **`⋯`** to open **Edit Book Details**.
+- **Top Bar:** Gold back chevron (`‹`, or press `Esc`), **Collections** icon (automatically tinted to match the collection's color), **Favorite** heart, **Finished** checkmark, and **`⋯`** to open the inline **Metadata &amp; Chapters** editor.
 - **Hero Stage:** Large centered uncropped cover (hover to click **Change Cover**), title, author/reader/series, progress bar with quick **Reset**, and a primary **Start / Resume Listening** button.
 - **Chapters List:** Highlights the currently playing chapter with a **Play** icon, labels **Starts** and **Duration** clearly, nests chapters under **Book / Part** headers, and displays section badges (`Intro`, `Prologue`, `Epilogue`, `Citation`, `Outro`). Click any chapter to jump playback directly to that timestamp.
 
@@ -131,7 +131,7 @@ Open **Device Manager** in the sidebar:
 - Paired phones appear under **Saved Paired Android Devices** with live **Tomeva Running / App Not Detected** status.
 
 ### USB (ADB / MTP) &amp; Mounted Folders
-- Plug in your Android phone via USB (set to **File Transfer** or **USB Debugging**) and click **Scan USB**, or click **Mount Folder** to target any SD card, flash drive, or sync folder.
+- Plug in your Android phone via USB (set to **File Transfer** or **USB Debugging**) or connect via Android Wireless Debugging and click **Scan Devices**, or click **Mount Folder** to target any SD card, flash drive, or sync folder.
 - **Left Pane:** Browse audiobooks already on the device, remove items to free space, or pull newer playback progress back to your PC.
 - **Right Pane:** Select books from your PC library (or click **Select Missing** to grab only books not yet on the device) and click **Transfer** with optional cover art and `audiobook-meta.json` manifests.
 

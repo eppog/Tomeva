@@ -1,14 +1,18 @@
 # Changelog
 
-## v1.2.1 — Center-Stage Editor, Card Badges, Chapter Hierarchy, Reset Flow & Public Docs
+## v1.3.0 — Center-Stage Inline Studio, Card Badges, Chapter Hierarchy, Security Hardening & GitHub Pages
 
 - **Center-Stage Inline Metadata &amp; Chapter Editor (`⋯`):** Replaced the metadata popup overlay with a clean Center-Stage inline editor supporting manual **Metadata** and **Chapter Builder** (**From–To** timestamps, inline `+ Insert Above/Below`, `.txt`/`.cue`/`.json` TOC import, **Shift / Split**, timeline scrubber, **Book / Part** &amp; section role tags, and `.txt`/`.cue` export).
 - **Book Card Status Badges &amp; 16-Color Collection Outlines:** Grid &amp; Table views now show **Favorite** hearts, **Finished** green checkmarks, and **Listening** amber headphones alongside 16 unique collection colors and matching colored card outlines.
 - **Active Chapter Play Indicator &amp; Hierarchy:** Highlights the currently playing chapter with a **Play** icon, explicit **Starts** / **Duration** headers, **Book / Part** nesting, and `Intro`, `Prologue`, `Epilogue`, `Citation`, and `Outro` role badges.
-- **Accurate Wi-Fi (ADB) Device Detection:** Properly labels Wireless Debugging phones as **Wi-Fi (ADB)** with dynamic Connected Devices labels instead of USB-only labels.
-- **Settings Layout, Reset / Clear Library &amp; Danger Confirmation:** Expanded Settings modal (zero vertical scrollbars), neutral icon styling until active, and added **Settings → Library → Reset / Clear Library** (`Clear Library Only` vs. `Full Reset`) with a two-step **Danger** confirmation prompt.
+- **Accurate Wi-Fi (ADB) Device Detection &amp; Reset Safety:** Properly labels Wireless Debugging phones as **Wi-Fi (ADB)** with dynamic Connected Devices labels, and adds **Settings → Library → Reset / Clear Library** (`Clear Library Only` vs. `Full Reset`) behind a two-step **Danger** confirmation prompt.
+- **Security, Stability &amp; Open-Source Licensing Hardening:** Added 5-attempt Windows file-lock retry &amp; queue recovery to `library.json` persistence, removed browser CORS `*` from the local Wi-Fi Companion server, added per-IP PIN brute-force rate limiting (`429`) + `timingSafeEqual` + `/api/upload` path traversal protection, narrowed Windows Firewall rules to `Private` networks, fixed Free-edition subtitle bar &amp; keyboard shortcut edge cases, and bundled `THIRD_PARTY_LICENSES.txt` (FFmpeg GPLv3, Inter OFL-1.1, and MIT notices).
+- **Public Download Website &amp; Privacy Policy:** Published the static GitHub Pages hub (`https://eppog.github.io/Tomeva/`) and synced [Privacy Policy](docs/PRIVACY_POLICY.md) / HTML mirror.
+
+## v1.2.1 — Diagnostics, Bug Reporting & About Refresh
+
 - **Updated About Tab &amp; Bug Reporting:** Added Supported Formats card, quick links (**Releases**, **Tomeva for Android**, **User Guide**, **Privacy Policy**, **Report Issue**), one-click **Copy Diagnostics**, sanitized rolling `%APPDATA%\tomeva\tomeva.log` logs, and 6-language parity.
-- **Public Download Website (`docs/index.html`) &amp; Privacy Policy:** Published the GitHub Pages showcase & download hub alongside the updated [Privacy Policy](docs/PRIVACY_POLICY.md), User Guide, FAQ, and Troubleshooting docs.
+- **Settings Modal &amp; Icon Polish:** Expanded Settings modal height cleanly without vertical scrollbars, updated floating modal notifications, and unified neutral-at-rest icon styling across editions.
 
 ## v1.2.0 — Expanded Format Support, Sidecar Import & UI Fixes
 
