@@ -79,7 +79,7 @@ Download the latest Windows build from the [**GitHub Releases**](https://github.
 
 ### Android Companion Sync &amp; USB Device Manager
 - **Streamlined Status Hub &amp; 1-Click Send to Phone:** Once paired with **Tomeva for Android**, IP/PIN and USB panels stay tucked away cleanly behind quick toggles, putting your paired phone and a searchable **Send Books to `<Phone>` (Wi-Fi)** picker front and center.
-- **Full 2-Way Local Wi-Fi Sync:** Conflict-safe 2-way sync automatically merges playback progress, status (`New` / `Started` / `Finished`), playback speed, **Notes** (`Characters`, `Locations`, `General`), bookmarks, ratings, favorites, metadata edits, **cover art**, and collections — plus Phone-to-PC uploads and fast on-the-fly Opus transfer support when requested by Tomeva for Android Premium.
+- **Full 2-Way Local Wi-Fi Sync with Sync Options:** Conflict-safe 2-way Wi-Fi sync with **Sync Now** directly from Windows or Android and configurable **Sync Options** on both sides — choose exactly whether to sync playback progress &amp; status (`New` / `Started` / `Finished`), bookmarks, ratings, favorites, collections, basic metadata &amp; chapters, and cover art (unchecked items are never overwritten in either direction). Connecting **Tomeva Pro for Android** also unlocks automatic background sync, **Book Notes**, extended metadata, listening statistics sync, and fast on-the-fly Opus transfers.
 - **USB (ADB / MTP), Wi-Fi (ADB) &amp; Mounted Folders:** Browse audiobooks on a plugged-in or Wireless-Debugging phone, SD card, or custom folder, free up space, and copy books with cover art and metadata manifests.
 
 ### Themes, Languages, Backups &amp; Reset

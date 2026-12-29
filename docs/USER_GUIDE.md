@@ -128,7 +128,8 @@ Open **Device Manager** in the sidebar:
 ### Wi-Fi Sync (Recommended for Android)
 - The local Wi-Fi Sync server starts automatically when Tomeva opens and advertises itself over your local LAN via mDNS.
 - Open **Tomeva for Android → Sync** on your phone (on the same Wi-Fi network) to auto-discover this PC and pair using the persistent **6-digit Pairing PIN**.
-- Paired phones appear under **Saved Paired Android Devices** with live **Tomeva Running / App Not Detected** status.
+- Paired phones appear under **Saved Paired Android Devices** with live **Tomeva Running / App Not Detected** status and a **Sync Now** button to trigger a manual 2-way Wi-Fi sync right from your PC.
+- Expand **Sync Options** to choose exactly which categories sync between your PC and phone (playback progress &amp; status, bookmarks/favorites/ratings, collections, basic metadata &amp; chapters, and cover art — plus **Book Notes**, extended metadata, and listening statistics when connected to **Tomeva Pro for Android**). Unchecked items are never synced or overwritten in either direction.
 
 ### USB (ADB / MTP) &amp; Mounted Folders
 - Plug in your Android phone via USB (set to **File Transfer** or **USB Debugging**) or connect via Android Wireless Debugging and click **Scan Devices**, or click **Mount Folder** to target any SD card, flash drive, or sync folder.
