@@ -1,5 +1,16 @@
 # Changelog
 
+## v1.4.0 — Warm Literary Overhaul, 10-Band Audio Studio, Convert/Embed/Export & Deep Audio Duplicates
+
+- **Warm Literary Library Redesign:** Bundled offline `Newsreader`, `Plus Jakarta Sans`, and `IBM Plex Mono` typography, refined warm parchment Light Mode &amp; warm espresso Dark Mode, burnished brass accents, 4-family color-coded format badges (`M4B`, `MP3`, `OPUS`, `FLAC`), and **globally draggable modals** (drag any dialog by its header, double-click to recenter).
+- **10-Band ISO Audio Studio:** 10-band graphic equalizer (`32 Hz` – `16 kHz`) with live brass response curve, **Voice Leveler** (dynamic compression), **De-Esser** (`6.8 kHz`), **Volume Boost (`0–15 dB`)**, **Skip Silence**, **Noise Reduction**, **Pitch Shift**, **7 built-in audiobook presets**, and saved **Sound Profiles**.
+- **Unified `Convert, Embed & Export` Studio:** Losslessly embed metadata, cover art &amp; chapters (`Keep Original`), convert any DRM-free book (`M4B`, `M4A`, `MP3`, `FLAC`, `WAV`, `OGG`) to compact **Opus (`.opus`)** with portable embedded Vorbis `CHAPTER001` chapters &amp; cover art, or create a single chapterized **M4B (`.m4b`)** (including multi-file merging) with live size estimates and Recycle Bin options.
+- **Smart Duplicates &amp; Deep Audio Scan:** Added **Chapter Structure Fingerprinting**, **Exact-Runtime Cross-Format Match**, **Multi-Part / Split-Disc detection**, on-demand **Deep Audio Scan** (audio-payload hash + FFmpeg speech-cadence acoustic fingerprinting), **Not a Duplicate** dismiss/restore, per-group Combine, and per-copy safe Recycle Bin delete.
+- **Per-Book Wi-Fi Sync Control:** Per-book **Allow Sync** toggles with permanent cover sync badges &amp; tooltips, targeted **Sync with `<Phone>`**, and live **Last sync** timestamps.
+- **Player, 6-Color Bookmarks, A–B Repeat &amp; Read-Along:** 6-color bookmarks with matching colored SeekBar pins; fixed A–B Repeat with green `A`/`B` markers and cross-track MP3 looping; **CC Subtitle Styling** popover in the Player Bar; naturally sorted `.srt` lists; and a **2-Page Book Spread** full-screen EPUB reader with 6 fonts, minified player, and inline word/phrase highlighting.
+- **14-Source Metadata Scraper, Whisper `v1.9.6`, Listening Heatmap &amp; Cast `v9`:** Added Goodreads, Storytel &amp; FantLab; auto-compact Whisper engine bar &amp; spelled-out chapter matching (`Book One` ↔ `Book 1`); 7-Day / 30-Day Listening Stats heatmap; and Warm Espresso OLED-safe **Tomeva TV Receiver `v9`**.
+- **Unified Always-Free Windows App:** Every desktop feature is now included free for all Windows users, with an optional **Support Tomeva (Ko-fi)** link in **Settings → About**.
+
 ## v1.3.0 — Center-Stage Inline Studio, Card Badges, Chapter Hierarchy & Download Site
 
 - **Center-Stage Inline Metadata &amp; Chapter Editor (`⋯`):** Replaced the metadata popup overlay with a clean Center-Stage inline editor supporting manual **Metadata** and **Chapter Builder** (**From–To** timestamps, inline `+ Insert Above/Below`, `.txt`/`.cue`/`.json` TOC import, **Shift / Split**, timeline scrubber, **Book / Part** &amp; section role tags, and `.txt`/`.cue` export).
