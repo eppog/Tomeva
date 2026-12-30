@@ -110,7 +110,7 @@ Tomeva for Windows is **100% free** with no ads, accounts, or subscriptions. If 
 
 ## Documentation &amp; Links
 
-- [**Tomeva for Android (Google Play)**](https://play.google.com/store/apps/details?id=com.tomeva.android) — Android mobile companion app
+- [**Tomeva for Android (Coming Soon — Google Play)**](https://eppog.github.io/Tomeva/#sync) — Android mobile companion app &amp; Closed Testing
 - [**User Guide &amp; How-Tos**](docs/USER_GUIDE.md) — Walkthrough of every feature and workflow
 - [**Frequently Asked Questions (FAQ)**](docs/FAQ.md) — Privacy, folder layout, DRM, duplicates, migration
 - [**Troubleshooting Guide**](docs/TROUBLESHOOTING.md) — Fixes for scanning, playback, Wi-Fi sync, Cast, and USB
