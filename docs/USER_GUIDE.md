@@ -12,7 +12,7 @@ A complete manual for organizing, editing, reading along, converting, listening,
 7. [10-Band Audio Studio, Player, Bookmarks &amp; A–B Repeat](#7-10-band-audio-studio-player-bookmarks--ab-repeat)
 8. [EPUB, DjVu &amp; Text Read-Along + Offline Whisper `.srt`](#8-epub-djvu--text-read-along--offline-whisper-srt)
 9. [Collections, Multi-Select &amp; Smart Duplicates](#9-collections-multi-select--smart-duplicates)
-10. [Google Cast TV, Android Companion Sync &amp; Audiobookshelf](#10-google-cast-tv-android-companion-sync--audiobookshelf)
+10. [Google Cast TV, Windows ↔ Android Sync &amp; Audiobookshelf](#10-google-cast-tv-windows--android-sync--audiobookshelf)
 11. [Settings, Themes, Backups, Soundwave Cache &amp; Updates](#11-settings-themes-backups-soundwave-cache--updates)
 
 ---
@@ -159,14 +159,14 @@ Open **Duplicates** in the sidebar (or **Settings → Library → Duplicate Audi
 
 ---
 
-## 10. Google Cast TV, Android Companion Sync &amp; Audiobookshelf
+## 10. Google Cast TV, Windows ↔ Android Sync &amp; Audiobookshelf
 
 ### Google Cast &amp; Tomeva TV Receiver (`v9`)
 - Click the **Cast** icon in the Player Bar to discover Chromecast &amp; Google TV devices on your local Wi-Fi.
 - Streams DRM-free audiobooks, cover art, chapters, **Up Next** chapter previews, playback speed badge, and live `.srt` captions in Warm Espresso OLED-safe styling.
 
-### Android Companion Sync (Wi-Fi, USB &amp; Wireless ADB)
-Open **Device Manager** in the sidebar:
+### Windows ↔ Android Sync (Wi-Fi, USB &amp; Wireless ADB)
+**Tomeva for Android** works completely independently on your phone with local folders and Audiobookshelf—and when you also use Tomeva for Windows, open **Device Manager** in the sidebar to sync seamlessly:
 - **Wi-Fi Sync:** Tomeva's local sync server auto-advertises on your LAN via mDNS/UDP. Pair once with **Tomeva for Android** using the persistent **6-digit Pairing PIN**, toggle **Allow Sync** per book, click **Sync with `<Phone>`** or **Send to Phone**, and customize exact categories in **Sync Options** (unchecked categories are never overwritten in either direction).
 - **USB (ADB / MTP), Wi-Fi (ADB) &amp; Mounted Folders:** Scan USB or Wireless Debugging devices, or click **Mount Folder** to target any SD card or drive directly.
 

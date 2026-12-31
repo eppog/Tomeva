@@ -21,7 +21,7 @@
 - **Active Chapter Play Indicator &amp; Hierarchy:** Highlights the currently playing chapter with a **Play** icon, explicit **Starts** / **Duration** headers, **Book / Part** nesting, and `Intro`, `Prologue`, `Epilogue`, `Citation`, and `Outro` role badges.
 - **PC-Side `Sync Now` &amp; Configurable `Sync Options`:** Trigger a 2-way Wi-Fi sync directly from Windows and choose exactly which categories sync (playback progress &amp; status, bookmarks/favorites/ratings, collections, basic metadata &amp; chapters, cover art, plus Pro categories when connected to **Tomeva Pro for Android**). Unchecked items are protected from being overwritten in either direction.
 - **Accurate Wi-Fi vs. USB Badges &amp; Reset Safety:** Sidebar and Device Manager accurately distinguish **Wi-Fi** vs. **USB** connections and Wireless Debugging (`Wi-Fi (ADB)`), split semicolon-separated genre tags cleanly, and add **Settings → Library → Reset / Clear Library** (`Clear Library Only` vs. `Full Reset`) behind a two-step **Danger** confirmation prompt.
-- **Reliability, Security &amp; Licensing Updates:** Improved local library save reliability on Windows, strengthened local Wi-Fi companion sync security and network safeguards, refined modal keyboard shortcuts, and bundled `THIRD_PARTY_LICENSES.txt` (FFmpeg GPLv3, Inter OFL-1.1, and MIT notices).
+- **Reliability, Security &amp; Licensing Updates:** Improved local library save reliability on Windows, strengthened local Wi-Fi Android sync security and network safeguards, refined modal keyboard shortcuts, and bundled `THIRD_PARTY_LICENSES.txt` (FFmpeg GPLv3, Inter OFL-1.1, and MIT notices).
 - **Public Download Website &amp; Privacy Policy:** Published the static GitHub Pages hub (`https://eppog.github.io/Tomeva/`) and synced [Privacy Policy](docs/PRIVACY_POLICY.md) / HTML mirror.
 
 ## v1.2.1 — Diagnostics, Bug Reporting & About Refresh
@@ -36,7 +36,7 @@
 - **Audiobookshelf `metadata.json` Sidecar Import:** Automatically fills missing book metadata (title, author, narrator, series, year, publisher, ISBN/ASIN, genres, description, and chapters) from sidecar `metadata.json` files without overwriting existing tags.
 - **Bug Fixes:** Fixed bottom clipping in the Edit Book Details modal so all fields and chapters scroll cleanly; removed the duplicate **Send to Android** button in the Inspector's **Transfer &amp; File** section when a phone is already paired.
 
-## v1.1.1 — Faster Companion Opus Transfers & Live Progress
+## v1.1.1 — Faster Wi-Fi Opus Transfers & Live Progress
 
 - **Live Conversion Progress:** Displays smooth `0% → 100%` progress when preparing compact Opus transfers for **Tomeva Pro for Android**, preventing stalls on long audiobooks.
 - **3–4× Faster Opus Transfers:** Improved speech encoding speed so transfers begin much faster while preserving chapters and clear narration.
@@ -46,7 +46,7 @@
 - **Streamlined Devices &amp; Sync Hub:** Once your phone is paired, the IP/PIN and USB sections tuck cleanly behind **Show Pairing PIN** and **USB &amp; Folders** toggles, highlighting your connected phone and a searchable **Send Books to `<Phone Name>` (Wi-Fi)** picker.
 - **Full Conflict-Safe 2-Way Wi-Fi Sync:** Bidirectionally syncs playback position, reading status (`New` / `Started` / `Finished`), playback speed, **Notes** (`Characters`, `Locations`, `General` — blank fields never overwrite existing notes), **Bookmarks** (including deletions), **Ratings**, **Favorites**, **Collections**, **Metadata &amp; Chapters**, and **Cover Art** with **Tomeva for Android**.
 - **1-Click Send to Phone &amp; Phone-to-PC Uploads:** Send individual or multi-selected audiobooks straight to your paired phone over local Wi-Fi with live transfer progress, and receive audiobooks sent from your phone.
-- **On-the-Fly Companion Opus Support:** Transparently transcodes tracks to compact `.opus` during Wi-Fi downloads when requested by **Tomeva Pro for Android**.
+- **On-the-Fly Wi-Fi Opus Support:** Transparently transcodes tracks to compact `.opus` during Wi-Fi downloads when requested by **Tomeva Pro for Android**.
 
 ## v1.0.0 — Initial Release
 
@@ -55,5 +55,5 @@
 - **Desktop Player:** Enhanced full-width SeekBar with Book/Chapter zoom, chapter markers, hover previews, playback speed (`0.75x–2.5x`), sleep timer (`15–60 min` / End of Chapter), quick bookmarks, and `Space` shortcut.
 - **Collections &amp; Multi-Select:** Color-coded collections, bulk select mode, and unified **Add to Existing / Create Collection** modal.
 - **Duplicate Detector, Combine &amp; Uncombine:** Automatic duplicate grouping (ASIN/ISBN, normalized Title &amp; Author with runtime/narrator guards, identical file size &amp; duration), **Keep Best Audio** and **Merge Tracks** combine modes, persistent rescan suppression, automatic safety backups, and one-click **Uncombine**.
-- **Android Companion Sync &amp; USB Manager:** Local Wi-Fi sync with automatic discovery and 6-digit Pairing PIN, saved paired devices, live app detection, plus USB (ADB/MTP) &amp; mounted folder transfers.
+- **Windows ↔ Android Sync &amp; USB Manager:** Local Wi-Fi sync with automatic discovery and 6-digit Pairing PIN, saved paired devices, live app detection, plus USB (ADB/MTP) &amp; mounted folder transfers.
 - **Themes, 6 Languages &amp; Packaging:** Dark/Light themes, offline localization (`en`, `pt`, `es`, `fr`, `de`, `it` with country flags), JSON library backup/restore, and Windows Setup + Portable `.exe` builds.

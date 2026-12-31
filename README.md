@@ -1,7 +1,7 @@
 <div align="center">
   <img src="assets/logo.png" alt="Tomeva Logo" width="128" height="128" />
   <h1>Tomeva</h1>
-  <p><strong>A calm, 100% local &amp; non-destructive desktop audiobook library manager, studio editor, player, Google Cast hub, and Android companion sync for Windows.</strong></p>
+  <p><strong>A calm, 100% local &amp; non-destructive desktop audiobook library manager, studio editor, player, Google Cast hub, and optional 2-way Android sync for Windows.</strong></p>
 
   <p>
     <a href="https://github.com/eppog/Tomeva/releases"><img src="https://img.shields.io/badge/release-v1.4.0-c4862b?style=flat-square" alt="Release v1.4.0" /></a>
@@ -131,7 +131,7 @@ Tomeva for Windows is **100% free** with no ads, accounts, or subscriptions. If 
 
 ## Documentation &amp; Links
 
-- [**Tomeva for Android (Coming Soon — Google Play)**](https://eppog.github.io/Tomeva/#sync) — Android mobile companion app &amp; Closed Testing
+- [**Tomeva for Android (Coming Soon — Google Play)**](https://eppog.github.io/Tomeva/#sync) — Standalone Android audiobook player (with optional 2-way Windows sync) &amp; Closed Testing
 - [**User Guide &amp; How-Tos**](docs/USER_GUIDE.md) — Walkthrough of every feature and workflow
 - [**Frequently Asked Questions (FAQ)**](docs/FAQ.md) — Privacy, folder layout, DRM, duplicates, Read-Along &amp; migration
 - [**Troubleshooting Guide**](docs/TROUBLESHOOTING.md) — Fixes for scanning, playback, Soundwave, Whisper, Wi-Fi sync, Cast, and USB
