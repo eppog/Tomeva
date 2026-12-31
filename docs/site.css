@@ -468,12 +468,204 @@ tr:last-child td {
   gap: 1.25rem;
 }
 
+/* Desktop Screenshot Showcase */
+.shot-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.5rem;
+  margin-bottom: 1.35rem;
+}
+
+.shot-tab {
+  appearance: none;
+  border: 1px solid var(--border);
+  background: var(--bg-card);
+  color: var(--text-muted);
+  font-family: inherit;
+  font-size: 0.86rem;
+  font-weight: 600;
+  padding: 0.5rem 0.95rem;
+  border-radius: 999px;
+  cursor: pointer;
+  transition: background 0.16s ease, border-color 0.16s ease, color 0.16s ease;
+}
+
+.shot-tab:hover {
+  color: var(--text);
+  border-color: rgba(255, 255, 255, 0.2);
+  background: var(--bg-card-hover);
+}
+
+.shot-tab.active {
+  color: #11161f;
+  background: linear-gradient(135deg, var(--gold) 0%, #d98e1b 100%);
+  border-color: transparent;
+  box-shadow: 0 6px 20px rgba(240, 168, 48, 0.24);
+}
+
+.shot-stage {
+  border-radius: var(--radius);
+  overflow: hidden;
+  border: 1px solid var(--border);
+  background: var(--bg-elevated);
+  box-shadow: var(--shadow);
+}
+
+.shot-frame-btn {
+  position: relative;
+  display: block;
+  width: 100%;
+  padding: 0;
+  border: none;
+  background: transparent;
+  cursor: zoom-in;
+}
+
+.shot-frame-btn img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.shot-zoom-hint {
+  position: absolute;
+  right: 1rem;
+  bottom: 1rem;
+  padding: 0.35rem 0.75rem;
+  border-radius: 999px;
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: var(--text);
+  background: rgba(12, 16, 23, 0.78);
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  backdrop-filter: blur(8px);
+  opacity: 0;
+  transition: opacity 0.16s ease;
+}
+
+.shot-frame-btn:hover .shot-zoom-hint {
+  opacity: 1;
+}
+
+.shot-caption-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.45rem 0.85rem;
+  padding: 1rem 1.35rem;
+  border-top: 1px solid var(--border);
+  background: var(--bg-card);
+}
+
+.shot-caption-bar strong {
+  color: var(--gold);
+  font-size: 0.96rem;
+}
+
+.shot-caption-bar span {
+  color: var(--text-muted);
+  font-size: 0.9rem;
+}
+
+.shot-thumbs {
+  display: grid;
+  grid-template-columns: repeat(7, minmax(0, 1fr));
+  gap: 0.65rem;
+  margin-top: 1rem;
+}
+
+.shot-thumb {
+  padding: 0;
+  border: 2px solid var(--border);
+  border-radius: 8px;
+  overflow: hidden;
+  background: var(--bg-elevated);
+  cursor: pointer;
+  opacity: 0.68;
+  transition: opacity 0.15s ease, border-color 0.15s ease, transform 0.15s ease;
+}
+
+.shot-thumb:hover {
+  opacity: 0.95;
+  transform: translateY(-1px);
+}
+
+.shot-thumb.active {
+  opacity: 1;
+  border-color: var(--gold);
+  box-shadow: 0 0 0 2px rgba(240, 168, 48, 0.2);
+}
+
+.shot-thumb img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  object-fit: cover;
+}
+
+.shot-lightbox[hidden] {
+  display: none;
+}
+
+.shot-lightbox {
+  position: fixed;
+  inset: 0;
+  z-index: 200;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0.85rem;
+  padding: 2rem;
+  background: rgba(6, 9, 14, 0.9);
+  backdrop-filter: blur(8px);
+}
+
+.shot-lightbox img {
+  max-width: min(96vw, 1600px);
+  max-height: 82vh;
+  border-radius: 12px;
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  box-shadow: 0 26px 70px rgba(0, 0, 0, 0.7);
+}
+
+.shot-lightbox-caption {
+  max-width: 900px;
+  text-align: center;
+  color: var(--text-muted);
+  font-size: 0.92rem;
+}
+
+.shot-lightbox-close {
+  position: absolute;
+  top: 1.15rem;
+  right: 1.4rem;
+  width: 40px;
+  height: 40px;
+  border-radius: 999px;
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  background: rgba(20, 26, 36, 0.88);
+  color: var(--text);
+  font-size: 1.5rem;
+  line-height: 1;
+  cursor: pointer;
+}
+
+.shot-lightbox-close:hover {
+  border-color: var(--gold);
+  color: var(--gold);
+}
+
 @media (max-width: 960px) {
   .hero-grid,
   .split-grid,
   .cards-grid,
   .download-box {
     grid-template-columns: 1fr;
+  }
+  .shot-thumbs {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
   }
   .hero {
     padding-top: 2.75rem;
