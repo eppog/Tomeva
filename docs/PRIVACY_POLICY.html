@@ -4,63 +4,206 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Privacy Policy — Tomeva &amp; Tomeva for Android</title>
+  <meta name="description" content="Privacy Policy for Tomeva for Windows and Tomeva for Android. No user accounts, no tracking, no ads, and no cloud servers controlled by us." />
   <link rel="icon" type="image/svg+xml" href="./images/favicon.svg" />
+  <link rel="apple-touch-icon" href="./images/app-icon-512.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,400..600;1,6..72,400..500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem('tomeva-theme');
+        if (saved === 'dark' || saved === 'light') {
+          document.documentElement.setAttribute('data-theme', saved);
+        }
+      } catch (e) {}
+    })();
+  </script>
   <link rel="stylesheet" href="./site.css" />
 </head>
 <body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
   <header class="site-header">
     <div class="container nav-inner">
       <a class="brand" href="./index.html">
-        <img src="./images/app-icon-512.png" alt="Tomeva logo" />
-        <span>Tomeva</span>
-        <span class="brand-badge">Privacy Policy</span>
+        <img src="./images/app-icon-512.png" alt="Tomeva owl emblem" width="32" height="32" />
+        <span class="brand-name">Tomeva</span>
+        <span class="brand-ver">Privacy Policy</span>
       </a>
-      <nav class="nav-links">
-        <a href="./index.html">Home</a>
-        <a href="https://github.com/eppog/Tomeva/blob/main/docs/PRIVACY_POLICY.md">Markdown Source</a>
-      </nav>
+      <div class="nav-right">
+        <nav class="nav-links" aria-label="Privacy policy navigation">
+          <a href="./index.html">Home</a>
+          <a href="./index.html#download">Download</a>
+          <a href="https://github.com/eppog/Tomeva/blob/main/docs/PRIVACY_POLICY.md">Markdown Source</a>
+        </nav>
+        <button type="button" class="theme-toggle" id="theme-toggle" aria-pressed="false" aria-label="Switch color theme">
+          <svg id="theme-icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" />
+          </svg>
+          <svg id="theme-icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" hidden>
+            <circle cx="12" cy="12" r="4" />
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41" />
+          </svg>
+          <span class="theme-toggle-label" id="theme-toggle-label">Dark</span>
+        </button>
+      </div>
     </div>
   </header>
 
-  <main class="article-wrap">
-    <h1>Tomeva &amp; Tomeva for Android — Privacy Policy</h1>
-    <p><strong>Effective Date:</strong> December 31, 2026 · <strong>Developer:</strong> eppog</p>
-    <p>
-      Tomeva ("Tomeva for Windows" and "Tomeva for Android") is built to keep your audiobook library,
-      listening habits, notes, bookmarks, and files strictly private and under your control.
-    </p>
+  <main class="doc-main" id="main-content">
+    <article class="article-wrap">
+      <header class="article-head">
+        <p class="section-label">Privacy &amp; Local Ownership</p>
+        <h1>Tomeva &amp; Tomeva for Android — Privacy Policy</h1>
+        <p class="article-meta">Effective Date: December 31, 2026 · Developer: eppog</p>
+      </header>
 
-    <h2>1. Data We Collect</h2>
-    <p><strong>None.</strong> Tomeva has no user accounts, tracking services, analytics, advertising SDKs, background update pings, or cloud servers controlled by us.</p>
+      <p class="article-lead">
+        Tomeva (&ldquo;Tomeva for Windows&rdquo; and &ldquo;Tomeva for Android&rdquo;) is built to keep
+        your audiobook library, listening habits, notes, bookmarks, and files strictly private and under
+        your control.
+      </p>
 
-    <h2>2. Data Stored Locally on Your Device</h2>
-    <ul>
-      <li><strong>Windows:</strong> Your library details, listening progress, ratings, notes, bookmarks, collections, saved audio waveforms, and settings are stored only on your PC inside <code>%APPDATA%\tomeva\</code>, alongside a small local error log (<code>tomeva.log</code>) with book titles, folder paths, and tokens automatically removed.</li>
-      <li><strong>Android:</strong> Your library details, listening progress, notes, bookmarks, collections, and optional Windows sync settings are stored privately on your phone; downloaded or converted audiobooks are saved directly into the folder you choose; privacy-safe error logs stay in <code>tomeva.log</code> unless you choose to share them.</li>
-    </ul>
+      <h2>1. Data We Collect</h2>
+      <p>
+        <strong>None.</strong> Tomeva has no user accounts, tracking services, analytics, advertising
+        SDKs, background update pings, or cloud servers controlled by us.
+      </p>
 
-    <h2>3. Home Wi-Fi &amp; Optional Online Features</h2>
-    <ul>
-      <li><strong>Home Wi-Fi Sync (Windows ↔ Android):</strong> Transfers go directly over your home Wi-Fi network protected by a 6-digit pairing PIN (which you can reset anytime). Nothing passes through external cloud servers.</li>
-      <li><strong>Self-Hosted Audiobookshelf Server (Optional):</strong> Connects only to the server address and login you enter yourself (HTTPS is required outside your home network).</li>
-      <li><strong>Online Book Info &amp; Cover Lookup (Optional):</strong> When you run a search, auto-fill missing details, or fetch from a chosen source, Tomeva sends only your book query (title, author, ASIN, or ISBN) to public book catalogs (Audible, LibriVox, Archive.org, Apple Books/iTunes, Storytel, Goodreads, Google Books, Open Library, MusicBrainz, FantLab, and Wikipedia).</li>
-      <li><strong>Manual Check for Updates (Optional, Windows):</strong> Only when you click <em>Check for Updates</em> in <strong>Settings → About</strong>, Tomeva checks GitHub Releases to compare version numbers. Nothing runs silently on startup.</li>
-      <li><strong>Offline Subtitle Engine Downloads (Optional, Windows):</strong> Choosing to download a speech model or subtitle engine inside the eBook → <code>.srt</code> tool downloads those files from Hugging Face / GitHub Releases onto your PC; all subtitle creation then runs 100% offline.</li>
-      <li><strong>Google Cast / Chromecast (Optional):</strong> Loads Google's standard Cast receiver (<code>gstatic.com</code>) and streams your audio, cover art, and optional captions directly over your home Wi-Fi to the TV or speaker you choose.</li>
-      <li><strong>Google Play Store / Play Billing:</strong> If paid versions or in-app purchases are used on Google Play, payments are handled directly by Google Play Billing under Google's Privacy Policy.</li>
-      <li><strong>Optional Bug Reports:</strong> Clicking <em>Report Issue</em> only prepares a draft GitHub issue or email when you initiate it; you choose what log info to include.</li>
-    </ul>
+      <h2>2. Data Stored Locally on Your Device</h2>
+      <ul>
+        <li>
+          <strong>Windows:</strong> Your library details, listening progress, ratings, notes, bookmarks,
+          collections, saved audio waveforms, and settings are stored only on your PC inside
+          <code>%APPDATA%\tomeva\</code>, alongside a small local error log (<code>tomeva.log</code>)
+          with book titles, folder paths, and tokens automatically removed.
+        </li>
+        <li>
+          <strong>Android:</strong> Your library details, listening progress, notes, bookmarks,
+          collections, and optional Windows sync settings are stored privately on your phone; downloaded
+          or converted audiobooks are saved directly into the folder you choose; privacy-safe error logs
+          stay in <code>tomeva.log</code> unless you choose to share them.
+        </li>
+      </ul>
 
-    <h2>4. Deleting Your Data</h2>
-    <p>
-      You can clear Tomeva's library data anytime using <strong>Settings → Library → Reset / Clear Library</strong> (Windows) or <strong>Settings → Storage &amp; Fresh Start → Clear Library</strong> (Android)—protected by a 2-step confirmation on both platforms—revoke Android folder access in system settings, or uninstall the app. Audio files in your own folders are never deleted automatically.
-    </p>
+      <h2>3. Home Wi-Fi &amp; Optional Online Features</h2>
+      <ul>
+        <li>
+          <strong>Home Wi-Fi Sync (Windows &harr; Android):</strong> Transfers go directly over your home
+          Wi-Fi network protected by a 6-digit pairing PIN (which you can reset anytime). Nothing passes
+          through external cloud servers.
+        </li>
+        <li>
+          <strong>Self-Hosted Audiobookshelf Server (Optional):</strong> Connects only to the server
+          address and login you enter yourself (HTTPS is required outside your home network).
+        </li>
+        <li>
+          <strong>Online Book Info &amp; Cover Lookup (Optional):</strong> When you run a search,
+          auto-fill missing details, or fetch from a chosen source, Tomeva sends only your book query
+          (title, author, ASIN, or ISBN) to public book catalogs (Audible, LibriVox, Archive.org, Apple
+          Books/iTunes, Storytel, Goodreads, Google Books, Open Library, MusicBrainz, FantLab, and
+          Wikipedia).
+        </li>
+        <li>
+          <strong>Manual Check for Updates (Optional, Windows):</strong> Only when you click
+          <em>Check for Updates</em> in <strong>Settings &rarr; About</strong>, Tomeva checks GitHub
+          Releases to compare version numbers. Nothing runs silently on startup.
+        </li>
+        <li>
+          <strong>Offline Subtitle Engine Downloads (Optional, Windows):</strong> Choosing to download a
+          speech model or subtitle engine inside the eBook &rarr; <code>.srt</code> tool downloads those
+          files from Hugging Face / GitHub Releases onto your PC; all subtitle creation then runs 100%
+          offline.
+        </li>
+        <li>
+          <strong>Google Cast / Chromecast (Optional):</strong> Loads Google&rsquo;s standard Cast
+          receiver (<code>gstatic.com</code>) and streams your audio, cover art, and optional captions
+          directly over your home Wi-Fi to the TV or speaker you choose.
+        </li>
+        <li>
+          <strong>Google Play Store / Play Billing:</strong> If paid versions or in-app purchases are
+          used on Google Play, payments are handled directly by Google Play Billing under Google&rsquo;s
+          Privacy Policy.
+        </li>
+        <li>
+          <strong>Optional Bug Reports:</strong> Clicking <em>Report Issue</em> only prepares a draft
+          GitHub issue or email when you initiate it; you choose what log info to include.
+        </li>
+      </ul>
 
-    <h2>5. Contact</h2>
-    <p>
-      Questions about this Privacy Policy? Open an issue at
-      <a href="https://github.com/eppog/Tomeva/issues">github.com/eppog/Tomeva/issues</a>.
-    </p>
+      <h2>4. Deleting Your Data</h2>
+      <p>
+        You can clear Tomeva&rsquo;s library data anytime using
+        <strong>Settings &rarr; Library &rarr; Reset / Clear Library</strong> (Windows) or
+        <strong>Settings &rarr; Storage &amp; Fresh Start &rarr; Clear Library</strong> (Android)—protected
+        by a 2-step confirmation on both platforms—revoke Android folder access in system settings, or
+        uninstall the app. Audio files in your own folders are never deleted automatically.
+      </p>
+
+      <h2>5. Contact</h2>
+      <p>
+        Questions about this Privacy Policy? Open an issue at
+        <a href="https://github.com/eppog/Tomeva/issues">github.com/eppog/Tomeva/issues</a>.
+      </p>
+    </article>
   </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-meta">
+        Created by <strong>eppog</strong> · &copy; 2026 All rights reserved · Tomeva v1.4.0
+      </div>
+      <nav class="footer-links" aria-label="Footer navigation">
+        <a href="./index.html">Back to Tomeva Home</a>
+        <a href="https://github.com/eppog/Tomeva/blob/main/docs/PRIVACY_POLICY.md">Markdown Source</a>
+        <a href="./THIRD_PARTY_LICENSES.txt">Open-Source Notices</a>
+        <a href="https://github.com/eppog/Tomeva/issues">Report Issue</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      var root = document.documentElement;
+      var themeBtn = document.getElementById('theme-toggle');
+      var themeLabel = document.getElementById('theme-toggle-label');
+      var iconMoon = document.getElementById('theme-icon-moon');
+      var iconSun = document.getElementById('theme-icon-sun');
+
+      function setHidden(el, shouldHide) {
+        if (!el) return;
+        if (shouldHide) {
+          el.setAttribute('hidden', '');
+        } else {
+          el.removeAttribute('hidden');
+        }
+      }
+
+      function applyTheme(theme) {
+        var isDark = theme === 'dark';
+        if (isDark) {
+          root.setAttribute('data-theme', 'dark');
+        } else {
+          root.removeAttribute('data-theme');
+        }
+        if (themeBtn) themeBtn.setAttribute('aria-pressed', isDark ? 'true' : 'false');
+        if (themeLabel) themeLabel.textContent = isDark ? 'Light' : 'Dark';
+        setHidden(iconMoon, isDark);
+        setHidden(iconSun, !isDark);
+      }
+
+      applyTheme(root.getAttribute('data-theme') === 'dark' ? 'dark' : 'light');
+
+      if (themeBtn) {
+        themeBtn.addEventListener('click', function () {
+          var next = root.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+          applyTheme(next);
+          try { localStorage.setItem('tomeva-theme', next); } catch (e) {}
+        });
+      }
+    })();
+  </script>
 </body>
 </html>

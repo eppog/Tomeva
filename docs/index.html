@@ -3,334 +3,523 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Tomeva — Free Windows Audiobook Library, Player &amp; Android Sync</title>
-  <meta name="description" content="Organise messy folders of M4B, MP3, Opus, FLAC &amp; Audible AAX audiobooks into one calm, private Windows library with an audio equalizer, visual chapter editor, eBook Read-Along, offline subtitles, TV casting, and optional Android sync." />
+  <title>Tomeva — Free Windows Audiobook Library, Player &amp; Android App</title>
+  <meta name="description" content="Bring messy folders of M4B, MP3, Opus, FLAC, and Audible AAX audiobooks into one calm, private Windows library—with 15 online book sources, a visual soundwave chapter editor, a voice equalizer, 2-page eBook Read-Along, offline subtitles, TV casting, and optional Android sync." />
   <link rel="icon" type="image/svg+xml" href="./images/favicon.svg" />
   <link rel="apple-touch-icon" href="./images/app-icon-512.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,400..600;1,6..72,400..500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem('tomeva-theme');
+        if (saved === 'dark' || saved === 'light') {
+          document.documentElement.setAttribute('data-theme', saved);
+        }
+      } catch (e) {}
+    })();
+  </script>
   <link rel="stylesheet" href="./site.css" />
 </head>
 <body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
   <header class="site-header">
     <div class="container nav-inner">
       <a class="brand" href="#top">
-        <img src="./images/app-icon-512.png" alt="Tomeva logo" />
-        <span>Tomeva</span>
-        <span class="brand-badge">v1.4.0 · Windows</span>
+        <img src="./images/app-icon-512.png" alt="Tomeva owl emblem" width="32" height="32" />
+        <span class="brand-name">Tomeva</span>
+        <span class="brand-ver">v1.4.0</span>
       </a>
-      <nav class="nav-links" aria-label="Primary navigation">
-        <a href="#screenshots">Screenshots</a>
-        <a href="#features">Features</a>
-        <a href="#sync">Android Sync</a>
-        <a href="#download">Download</a>
-        <a href="#formats">Formats</a>
-        <a href="https://github.com/eppog/Tomeva/blob/main/docs/USER_GUIDE.md">User Guide</a>
-        <a href="./PRIVACY_POLICY.html">Privacy</a>
-        <a href="https://ko-fi.com/eppog">Support</a>
-      </nav>
+      <div class="nav-right">
+        <nav class="nav-links" aria-label="Primary navigation">
+          <a href="#screenshots">Tour</a>
+          <a href="#features">Capabilities</a>
+          <a href="#sync">Android</a>
+          <a href="#formats">Formats</a>
+          <a href="#download">Download</a>
+          <a href="https://github.com/eppog/Tomeva/blob/main/docs/USER_GUIDE.md">User Guide</a>
+          <a href="./PRIVACY_POLICY.html">Privacy</a>
+        </nav>
+        <button type="button" class="theme-toggle" id="theme-toggle" aria-pressed="false" aria-label="Switch color theme">
+          <svg id="theme-icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" />
+          </svg>
+          <svg id="theme-icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" hidden>
+            <circle cx="12" cy="12" r="4" />
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41" />
+          </svg>
+          <span class="theme-toggle-label" id="theme-toggle-label">Dark</span>
+        </button>
+      </div>
     </div>
   </header>
 
-  <main id="top">
-    <section class="hero">
-      <div class="container hero-grid">
-        <div>
-          <div class="pill">Windows 10/11 (64-bit) · 100% Free &amp; Private</div>
-          <h1>Your audiobooks, <span>organised cleanly</span> across PC and Android.</h1>
-          <p class="lead">
-            Tomeva turns messy folders of M4B, MP3, Opus, FLAC, and Audible AAX files into a calm,
-            book-inspired Windows library—with 15 online book sources, a visual waveform chapter editor,
-            a built-in voice equalizer, eBook Read-Along, TV casting, and optional wireless sync to your phone.
+  <main id="main-content">
+    <section class="hero" id="top">
+      <div class="container">
+        <div class="hero-intro">
+          <p class="eyebrow">Windows 10 &amp; 11 (64-bit) · 100% Free &amp; Private · 6 Languages</p>
+          <h1>A calm home for your <em>audiobook</em> library.</h1>
+          <p class="hero-lead">
+            Tomeva turns messy folders of M4B, MP3, Opus, FLAC, and Audible AAX files into a quiet,
+            book-inspired Windows library—with 15 online book sources, a visual soundwave chapter editor,
+            a built-in voice equalizer, 2-page eBook Read-Along, TV casting, and optional sync to Android.
           </p>
-          <div class="cta-row">
+          <div class="hero-actions">
             <a class="btn btn-primary" href="#download">Download Tomeva v1.4.0</a>
-            <a class="btn btn-secondary" href="#sync">Tomeva for Android (Coming Soon)</a>
-            <a class="btn btn-ghost" href="https://ko-fi.com/eppog">Support on Ko-fi</a>
+            <a class="btn btn-secondary" href="#sync">Tomeva for Android</a>
+            <a class="text-link" href="https://ko-fi.com/eppog">Support on Ko-fi &#8599;</a>
           </div>
-          <div class="trust-row">
+          <div class="hero-colophon" aria-label="Key highlights">
             <span>No accounts or tracking</span>
-            <span>·</span>
-            <span>Original audio files stay untouched</span>
-            <span>·</span>
-            <span>6 Languages built in (EN, PT, ES, FR, DE, IT)</span>
+            <span aria-hidden="true">·</span>
+            <span>Your original audio files stay untouched</span>
+            <span aria-hidden="true">·</span>
+            <span>EN · PT · ES · FR · DE · IT</span>
           </div>
         </div>
-        <div class="hero-media">
-          <div class="media-frame">
-            <img src="./images/hero-showcase.png" alt="Tomeva for Windows and Tomeva for Android audiobook showcase" />
+
+        <div class="hero-stage">
+          <div class="stage-frame">
+            <button type="button" class="stage-shot-btn" id="hero-shot-btn" data-shot-index="0" aria-label="Enlarge library screenshot">
+              <img id="hero-shot-img" src="./images/desktop-library-dark.png" alt="Tomeva for Windows library view in Dark Mode showing audiobooks with covers, format badges, and collections" />
+              <span class="zoom-chip">Click to inspect full size</span>
+            </button>
+            <div class="stage-bar">
+              <p class="stage-caption" id="hero-shot-caption">
+                <strong>Library · Dark Mode</strong> — One entry per book, colour-coded format badges, 16 collection colours, and classic covers when artwork is missing.
+              </p>
+              <div class="mode-switch" role="group" aria-label="Switch hero screenshot theme">
+                <button type="button" class="mode-switch-btn is-active" id="hero-mode-dark" aria-pressed="true">Dark Mode</button>
+                <button type="button" class="mode-switch-btn" id="hero-mode-light" aria-pressed="false">Light Mode</button>
+              </div>
+            </div>
           </div>
         </div>
       </div>
     </section>
 
-    <section id="download">
-      <div class="container">
-        <div class="section-head">
-          <h2>Download Tomeva v1.4.0</h2>
-          <p>100% free on Windows with every feature included—choose the standard installer, the portable version, or check out Tomeva for Android.</p>
+    <section class="section section-tinted" id="download">
+      <div class="container dl-layout">
+        <div class="dl-intro">
+          <p class="section-label">Download</p>
+          <h2>Tomeva 1.4.0 for Windows</h2>
+          <p>
+            Every desktop feature is included free of charge on Windows 10 and 11 (64-bit)—choose the
+            standard setup wizard or the portable build that runs straight from any folder.
+          </p>
+          <div class="smartscreen-footnote">
+            <strong>Windows SmartScreen note:</strong> Because Tomeva is independent freeware without a
+            paid code-signing certificate, Windows may show <em>&ldquo;Windows protected your PC&rdquo;</em>
+            the first time you launch it. Click <strong>More info &rarr; Run anyway</strong>, or verify
+            the SHA-256 checksums published on the
+            <a href="https://github.com/eppog/Tomeva/releases/latest">GitHub Release page</a>.
+          </div>
         </div>
 
-        <div class="download-box">
-          <div class="dl-card featured">
-            <div>
-              <span class="card-tag">Recommended · Windows 10/11</span>
-              <h3>Windows Installer (.exe)</h3>
-              <p>Standard setup wizard with Start Menu and Desktop shortcuts, clean uninstaller, and the offline subtitle engine built in.</p>
-              <div class="dl-meta"><code>Tomeva-Setup-1.4.0.exe</code> · Windows 64-bit</div>
+        <div class="dl-list">
+          <div class="dl-row">
+            <div class="dl-row-copy">
+              <h3>Windows Installer</h3>
+              <p>
+                Standard setup wizard with Start Menu and Desktop shortcuts, clean uninstaller, and the
+                offline subtitle engine built in.
+              </p>
+              <div class="dl-file-meta"><code>Tomeva-Setup-1.4.0.exe</code> · Windows 10/11 64-bit</div>
             </div>
-            <a class="btn btn-primary" href="https://github.com/eppog/Tomeva/releases/latest/download/Tomeva-Setup-1.4.0.exe">
-              Download Setup (v1.4.0)
-            </a>
+            <div class="dl-row-action">
+              <a class="btn btn-primary" href="https://github.com/eppog/Tomeva/releases/latest/download/Tomeva-Setup-1.4.0.exe">
+                Download Setup
+              </a>
+            </div>
           </div>
 
-          <div class="dl-card">
-            <div>
-              <span class="card-tag">No Install Needed · USB / Portable</span>
-              <h3>Windows Portable (.exe)</h3>
-              <p>Run straight from any folder or USB drive with no installation required.</p>
-              <div class="dl-meta"><code>Tomeva-Portable-1.4.0.exe</code> · Windows 64-bit</div>
+          <div class="dl-row">
+            <div class="dl-row-copy">
+              <h3>Windows Portable</h3>
+              <p>
+                Runs directly from any folder or USB drive with no installation required.
+              </p>
+              <div class="dl-file-meta"><code>Tomeva-Portable-1.4.0.exe</code> · Windows 10/11 64-bit</div>
             </div>
-            <a class="btn btn-secondary" href="https://github.com/eppog/Tomeva/releases/latest/download/Tomeva-Portable-1.4.0.exe">
-              Download Portable (v1.4.0)
-            </a>
+            <div class="dl-row-action">
+              <a class="btn btn-secondary" href="https://github.com/eppog/Tomeva/releases/latest/download/Tomeva-Portable-1.4.0.exe">
+                Download Portable
+              </a>
+            </div>
           </div>
 
-          <div class="dl-card">
-            <div>
-              <span class="card-tag">Coming Soon · Google Play (Android 8+)</span>
+          <div class="dl-row dl-row-quiet">
+            <div class="dl-row-copy">
               <h3>Tomeva for Android</h3>
-              <p>A full standalone audiobook player &amp; library for Android—works completely on its own with local folders &amp; Audiobookshelf, and optionally syncs over Wi-Fi or USB with Tomeva for Windows. Currently preparing for Google Play Closed Testing.</p>
-              <div class="dl-meta"><code>com.tomeva.android</code> · Closed Testing Soon</div>
+              <p>
+                A standalone audiobook player and library for Android 8+ that works on its own and
+                optionally syncs with Windows. Preparing for Google Play Closed Testing.
+              </p>
+              <div class="dl-file-meta"><code>com.tomeva.android</code> · Closed Testing Soon</div>
             </div>
-            <a class="btn btn-ghost" href="https://github.com/eppog/Tomeva/issues/new?title=Android%20Closed%20Testing%20Request">
+            <div class="dl-row-action">
+              <a class="text-link" href="https://github.com/eppog/Tomeva/issues/new?title=Android%20Closed%20Testing%20Request">
+                Request Closed Testing &rarr;
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="screenshots">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-label">Inside the Desktop App</p>
+          <h2>Built like a reading room, with studio tools when you need them.</h2>
+          <p>
+            Unretouched screenshots using public-domain LibriVox classics. Click any screen below to
+            inspect it at full resolution.
+          </p>
+        </div>
+
+        <div class="tour-list">
+          <article class="tour-item">
+            <div class="tour-media">
+              <button type="button" class="tour-shot-btn" data-shot-index="2" aria-label="Enlarge Book View screenshot">
+                <img src="./images/desktop-center-stage.png" alt="Tomeva Book View showing full cover art, chapter list, details panel, and reading notes" loading="lazy" />
+                <span class="zoom-chip">Click to enlarge</span>
+              </button>
+            </div>
+            <div class="tour-copy">
+              <span class="tour-num">01 / Book View</span>
+              <h3>Everything about a book, laid out with breathing room.</h3>
+              <p>
+                Open any audiobook to see its full cover art, narrator, publisher, runtime, and clickable
+                chapter list alongside a calm side inspector. Keep track of physical editions, Read-Along
+                attachments, and your own reading notes without clutter.
+              </p>
+              <ul class="tour-notes">
+                <li>Physical media badges (CD, Vinyl, Cassette) and catalog source tags</li>
+                <li>Auto-saving character and book notes right beside the chapters</li>
+                <li>Instant Read-Along and subtitle indicators at a glance</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="tour-item is-reversed">
+            <div class="tour-media">
+              <button type="button" class="tour-shot-btn" data-shot-index="3" aria-label="Enlarge Visual Soundwave and Chapter Editor screenshot">
+                <img src="./images/desktop-chapter-studio.png" alt="Tomeva Visual Soundwave and Chapter Editor showing waveform peaks, zoom controls, and editable chapter timings" loading="lazy" />
+                <span class="zoom-chip">Click to enlarge</span>
+              </button>
+            </div>
+            <div class="tour-copy">
+              <span class="tour-num">02 / Chapter Editor</span>
+              <h3>See every pause. Place chapters by ear and eye.</h3>
+              <p>
+                When a long audiobook arrives with missing or drifted chapter breaks, open the collapsible
+                soundwave. Zoom into quiet gaps, jump 10 seconds at a time, and mark clean chapter starts
+                and ends directly on the audio.
+              </p>
+              <ul class="tour-notes">
+                <li>Zoomable soundwave with right-click start and end markers</li>
+                <li>Pull missing chapter lists from 15 online book catalogs</li>
+                <li>Edits stay non-destructive until you choose to export a clean copy</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="tour-item">
+            <div class="tour-media">
+              <button type="button" class="tour-shot-btn" data-shot-index="4" aria-label="Enlarge Batch Chapter Renaming Template Mode screenshot">
+                <img src="./images/desktop-template-mode.png" alt="Tomeva Batch Chapter Renaming Template Mode in Light Mode with starter styles and live preview" loading="lazy" />
+                <span class="zoom-chip">Click to enlarge</span>
+              </button>
+            </div>
+            <div class="tour-copy">
+              <span class="tour-num">03 / Template Mode</span>
+              <h3>Tidy up messy chapter titles in a single click.</h3>
+              <p>
+                Many downloaded audiobooks have awkward filenames or double-numbered track names. Pick a
+                starter pattern, leave prologues and credits untouched, and review the live before-and-after
+                preview before applying it across the whole book.
+              </p>
+              <ul class="tour-notes">
+                <li>Ready-made styles such as <code>Chapter 1: Title</code> or Roman numerals</li>
+                <li>Automatic option to skip prologues, intros, and end credits</li>
+                <li>Shown here in Tomeva&rsquo;s daylight parchment theme</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="tour-item is-reversed">
+            <div class="tour-media">
+              <button type="button" class="tour-shot-btn" data-shot-index="5" aria-label="Enlarge Built-In Audio Studio and Equalizer screenshot">
+                <img src="./images/desktop-audio-studio.png" alt="Tomeva Audio Studio floating panel showing a 10-band equalizer, Voice Leveler, De-Esser, Noise Reduction, and Skip Silence" loading="lazy" />
+                <span class="zoom-chip">Click to enlarge</span>
+              </button>
+            </div>
+            <div class="tour-copy">
+              <span class="tour-num">04 / Audio Studio</span>
+              <h3>Make every narrator clear and easy on the ears.</h3>
+              <p>
+                Older recordings and home-recorded classics often need a gentle hand. Open the
+                drag-anywhere Audio Studio to balance voices, soften sharp S sounds, lift quiet
+                passages, trim background hiss, or speed smoothly over long pauses.
+              </p>
+              <ul class="tour-notes">
+                <li>10-band equalizer with custom saved presets per listening style</li>
+                <li>Voice Leveler, De-Esser, Noise Reduction, and up to +15 dB boost</li>
+                <li>Balance, pitch control, Mono mix, and Skip Silence toggles</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="tour-item">
+            <div class="tour-media">
+              <button type="button" class="tour-shot-btn" data-shot-index="6" aria-label="Enlarge Full-Screen 2-Page Read-Along screenshot">
+                <img src="./images/desktop-read-along.png" alt="Tomeva Full-Screen 2-Page Read-Along showing an open sepia eBook spread with playback controls and subtitle tools" loading="lazy" />
+                <span class="zoom-chip">Click to enlarge</span>
+              </button>
+            </div>
+            <div class="tour-copy">
+              <span class="tour-num">05 / 2-Page Read-Along</span>
+              <h3>Follow along like an open paperback.</h3>
+              <p>
+                Attach an <code>.epub</code>, <code>.djvu</code>, or <code>.txt</code> eBook to any
+                audiobook and read across a distraction-free two-page spread with Light, Sepia, or Dark
+                paper. Highlight favourite lines directly into your notes, or generate synced subtitles
+                completely offline on your PC.
+              </p>
+              <ul class="tour-notes">
+                <li>Built-in chapter sync, in-chapter text search, and playback bar</li>
+                <li>Generate synced <code>.srt</code> subtitles 100% offline on your computer</li>
+                <li>Load multiple subtitle files at once and cast live captions to TV</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-ruled" id="features">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-label">Capabilities</p>
+          <h2>Designed for real local collections, large or small.</h2>
+          <p>
+            Everything lives privately on your computer. Tomeva reads your folders as they are—without
+            renaming, moving, or rewriting your original audio files behind your back.
+          </p>
+        </div>
+
+        <div class="ledger-grid">
+          <article class="ledger-item">
+            <span class="ledger-kicker">Organisation</span>
+            <h3>Smart Grouping, Badges &amp; Covers</h3>
+            <p>
+              Watch multiple folders without double-scanning, combine multi-file MP3 and multi-part
+              <code>.m4b</code> books into one entry, tag physical sources (<code>CD</code>,
+              <code>Vinyl</code>, <code>Cassette</code>), get classic book-style covers when artwork is
+              missing, and colour-code shelves with 16 collection colours.
+            </p>
+          </article>
+
+          <article class="ledger-item">
+            <span class="ledger-kicker">Catalogs</span>
+            <h3>15 Online Book Sources</h3>
+            <p>
+              Pull summaries, narrators, release years, covers, and chapters from 15 public catalogs—
+              including Audible, LibriVox, Archive.org, Apple Books, Storytel, Goodreads, and Open
+              Library—and pin your preferred source per book.
+            </p>
+          </article>
+
+          <article class="ledger-item">
+            <span class="ledger-kicker">Listening</span>
+            <h3>Bookmarks, Notes &amp; A–B Repeat</h3>
+            <p>
+              Drop colour-coded bookmarks in 6 shades, save character and reading notes per book, adjust
+              playback speed with sleep timers, and set an A–B loop over any passage for language study
+              or favourite moments.
+            </p>
+          </article>
+
+          <article class="ledger-item">
+            <span class="ledger-kicker">Export &amp; Convert</span>
+            <h3>Embed, Shrink &amp; Merge</h3>
+            <p>
+              Write your edited book details, cover art, and chapters permanently into a fresh copy of
+              your files, shrink bulky recordings into compact <code>.opus</code> audio, merge MP3
+              folders into a single chaptered <code>.m4b</code>, and back up saved soundwaves when
+              moving to a new PC.
+            </p>
+          </article>
+
+          <article class="ledger-item">
+            <span class="ledger-kicker">Read-Along &amp; TV</span>
+            <h3>eBooks, Offline Captions &amp; Cast</h3>
+            <p>
+              Read along with <code>.epub</code>, <code>.djvu</code>, and <code>.txt</code> files in a
+              2-page book view, create synced <code>.srt</code> captions offline on your PC, load
+              multiple caption tracks at once, and cast audio, cover art, and live captions to
+              Chromecast and Google TV.
+            </p>
+          </article>
+
+          <article class="ledger-item">
+            <span class="ledger-kicker">Library Care</span>
+            <h3>Duplicate Finder &amp; Deep Audio Scan</h3>
+            <p>
+              Automatically selects the best-quality audio inside Archive.org and LibriVox bundles,
+              catches hidden duplicates even across different file formats with an optional Deep Audio
+              Scan, and moves extras safely to the Recycle Bin with one-click undo.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section android-band" id="sync">
+      <div class="container android-grid">
+        <div class="android-copy">
+          <p class="section-label">Tomeva for Android · Standalone App</p>
+          <div class="band-head">
+            <h2>A full Android audiobook player—with optional Windows sync.</h2>
+          </div>
+          <p class="band-lead">
+            <strong>Tomeva for Android</strong> works completely on its own on your phone using your
+            local folders or a self-hosted Audiobookshelf server. Whenever you also use Tomeva on
+            Windows, pair once over your home Wi-Fi or connect a USB cable to keep both shelves in
+            step—with no cloud account in the middle.
+          </p>
+          <ul class="android-list">
+            <li><strong>Standalone on Android 8+:</strong> browse local phone folders, manage chapters and bookmarks, or connect to your own Audiobookshelf server without needing a PC.</li>
+            <li><strong>Direct Home Wi-Fi &amp; USB Sync:</strong> automatic local discovery protected by a 6-digit pairing PIN, or direct transfer over a USB cable.</li>
+            <li><strong>You pick what travels:</strong> choose books individually with per-book <strong>Allow Sync</strong> switches and 1-click <strong>Send to Phone</strong>.</li>
+            <li><strong>Safe two-way alignment:</strong> keeps listening progress, ratings, bookmarks, notes, book details, and collections synced cleanly in both directions.</li>
+            <li><strong>Compact phone transfers:</strong> automatic space-saving <code>.opus</code> transfers with Tomeva Pro for Android.</li>
+          </ul>
+          <div class="android-actions">
+            <a class="btn btn-brass" href="https://github.com/eppog/Tomeva/issues/new?title=Android%20Closed%20Testing%20Request">
               Join Android Closed Testing
             </a>
+            <span class="android-status-note">com.tomeva.android · Preparing for Google Play</span>
           </div>
         </div>
 
-        <div class="smartscreen-note">
-          <strong>Windows SmartScreen note:</strong> Because Tomeva is independent freeware without a paid code-signing certificate,
-          Windows may display <em>"Windows protected your PC"</em> the first time you open it. Click <strong>More info → Run anyway</strong>, or check the SHA-256 checksums published on the <a href="https://github.com/eppog/Tomeva/releases/latest">GitHub Release page</a>.
-        </div>
-      </div>
-    </section>
-
-    <section id="screenshots">
-      <div class="container">
-        <div class="section-head">
-          <h2>Inside Tomeva for Windows</h2>
-          <p>Real screenshots featuring public-domain LibriVox classics—browse Dark mode, Light mode, the Book View, the Soundwave Chapter Editor, the Audio Studio, and 2-Page Read-Along.</p>
-        </div>
-
-        <div class="shot-tabs" role="tablist" aria-label="Desktop app screenshots">
-          <button type="button" class="shot-tab active" role="tab" aria-selected="true"
-            data-src="./images/desktop-library-dark.png"
-            data-title="Dark Mode Library"
-            data-caption="One clean card per audiobook, colour-coded format badges, physical media tags, 16 collection colours, and classic book-style covers when artwork is missing.">
-            Library · Dark
-          </button>
-          <button type="button" class="shot-tab" role="tab" aria-selected="false"
-            data-src="./images/desktop-library-light.png"
-            data-title="Light Mode Library"
-            data-caption="Bright parchment daylight theme with instant Dark/Light switching, collapsible sidebar sections, and total library listening time.">
-            Library · Light
-          </button>
-          <button type="button" class="shot-tab" role="tab" aria-selected="false"
-            data-src="./images/desktop-center-stage.png"
-            data-title="Book View &amp; Details Panel"
-            data-caption="Full cover art, physical media &amp; catalog source badges, Read-Along and subtitle indicators, clickable chapters, and auto-saving book notes.">
-            Book View
-          </button>
-          <button type="button" class="shot-tab" role="tab" aria-selected="false"
-            data-src="./images/desktop-chapter-studio.png"
-            data-title="Soundwave &amp; Chapter Editor"
-            data-caption="Collapsible audio waveform with zoom controls, right-click start/end markers, grouped Get Chapters / Rename / Timing tools, and clean chapter rows.">
-            Chapter Editor
-          </button>
-          <button type="button" class="shot-tab" role="tab" aria-selected="false"
-            data-src="./images/desktop-template-mode.png"
-            data-title="Batch Chapter Renaming (Template Mode)"
-            data-caption="Clean up messy or double-numbered chapter titles across an entire book in one click with starter styles and a live before/after preview.">
-            Template Mode
-          </button>
-          <button type="button" class="shot-tab" role="tab" aria-selected="false"
-            data-src="./images/desktop-audio-studio.png"
-            data-title="Built-In Audio Studio &amp; Equalizer"
-            data-caption="Drag-anywhere sound studio with a 10-band equalizer, automatic volume levelling, harsh-S softening, volume boost, silence skipping, and saved presets.">
-            Audio Studio
-          </button>
-          <button type="button" class="shot-tab" role="tab" aria-selected="false"
-            data-src="./images/desktop-read-along.png"
-            data-title="Full-Screen 2-Page Read-Along"
-            data-caption="Read along with your EPUB, DjVu, or TXT eBook in a 2-page book view with Dark, Sepia, or Light paper, built-in player controls, and offline subtitle creation.">
-            2-Page Read-Along
-          </button>
-        </div>
-
-        <div class="shot-stage">
-          <button type="button" class="shot-frame-btn" id="shot-zoom-trigger" aria-label="Enlarge screenshot">
-            <img id="shot-main-img" src="./images/desktop-library-dark.png" alt="Tomeva Windows — Dark Mode Library" />
-            <span class="shot-zoom-hint">Click to enlarge</span>
-          </button>
-          <div class="shot-caption-bar">
-            <strong id="shot-main-title">Dark Mode Library</strong>
-            <span id="shot-main-caption">One clean card per audiobook, colour-coded format badges, physical media tags, 16 collection colours, and classic book-style covers when artwork is missing.</span>
+        <aside class="sync-folio" aria-label="How Tomeva for Android works on its own and with Windows">
+          <div class="sync-folio-head">
+            <h3 class="sync-folio-title">Three ways to listen on Android</h3>
+            <span class="sync-folio-tag">Private · Local-First</span>
           </div>
-        </div>
 
-        <div class="shot-thumbs" aria-label="Screenshot thumbnails">
-          <button type="button" class="shot-thumb active" data-index="0" aria-label="Show Dark Mode Library">
-            <img src="./images/desktop-library-dark.png" alt="Dark Mode Library thumbnail" loading="lazy" />
-          </button>
-          <button type="button" class="shot-thumb" data-index="1" aria-label="Show Light Mode Library">
-            <img src="./images/desktop-library-light.png" alt="Light Mode Library thumbnail" loading="lazy" />
-          </button>
-          <button type="button" class="shot-thumb" data-index="2" aria-label="Show Book View">
-            <img src="./images/desktop-center-stage.png" alt="Book View thumbnail" loading="lazy" />
-          </button>
-          <button type="button" class="shot-thumb" data-index="3" aria-label="Show Chapter Editor">
-            <img src="./images/desktop-chapter-studio.png" alt="Chapter Editor thumbnail" loading="lazy" />
-          </button>
-          <button type="button" class="shot-thumb" data-index="4" aria-label="Show Template Mode">
-            <img src="./images/desktop-template-mode.png" alt="Template Mode thumbnail" loading="lazy" />
-          </button>
-          <button type="button" class="shot-thumb" data-index="5" aria-label="Show Audio Studio">
-            <img src="./images/desktop-audio-studio.png" alt="Audio Studio thumbnail" loading="lazy" />
-          </button>
-          <button type="button" class="shot-thumb" data-index="6" aria-label="Show 2-Page Read-Along">
-            <img src="./images/desktop-read-along.png" alt="2-Page Read-Along thumbnail" loading="lazy" />
-          </button>
-        </div>
+          <div class="sync-mode-block">
+            <div class="sync-mode-row">
+              <span class="sync-mode-name">Standalone Phone Library</span>
+              <span class="sync-mode-meta">No PC required</span>
+            </div>
+            <p class="sync-mode-desc">
+              Point Tomeva at any audiobook folder on your phone, or sign in to your own self-hosted
+              Audiobookshelf server for streaming and downloads.
+            </p>
+          </div>
+
+          <div class="sync-mode-block">
+            <div class="sync-mode-row">
+              <span class="sync-mode-name">Home Wi-Fi Sync with Windows</span>
+              <span class="sync-mode-meta">Direct LAN</span>
+            </div>
+            <p class="sync-mode-desc">
+              Pair your phone and PC once on your home network. Books, covers, bookmarks, notes, and
+              exact timestamps travel straight between devices.
+            </p>
+          </div>
+
+          <div class="sync-mode-block">
+            <div class="sync-mode-row">
+              <span class="sync-mode-name">USB Cable Transfer</span>
+              <span class="sync-mode-meta">Offline &amp; Fast</span>
+            </div>
+            <p class="sync-mode-desc">
+              Prefer a cable for big multi-book transfers? Plug in over USB to move large libraries
+              quickly without relying on Wi-Fi speed.
+            </p>
+          </div>
+
+          <div class="sync-pin-strip" aria-hidden="true">
+            <span class="sync-pin-label">Home Wi-Fi pairing PIN · Resettable anytime</span>
+            <span class="sync-pin-digits">482 917</span>
+          </div>
+        </aside>
       </div>
     </section>
 
-    <div class="shot-lightbox" id="shot-lightbox" hidden role="dialog" aria-modal="true" aria-label="Expanded screenshot">
-      <button type="button" class="shot-lightbox-close" id="shot-lightbox-close" aria-label="Close expanded screenshot">×</button>
-      <img id="shot-lightbox-img" src="" alt="" />
-      <div class="shot-lightbox-caption" id="shot-lightbox-caption"></div>
-    </div>
-
-    <section id="features">
+    <section class="section" id="formats">
       <div class="container">
-        <div class="section-head">
-          <h2>Built for large local audiobook collections</h2>
-          <p>Everything stays safely on your computer without renaming, moving, or changing your audio files.</p>
-        </div>
-
-        <div class="cards-grid">
-          <article class="card">
-            <span class="card-tag">Organisation</span>
-            <h3>Smart Grouping, Badges &amp; Covers</h3>
-            <p>Watch multiple folders without double-scanning, combine multi-file MP3 and multi-part <code>.m4b</code> books into one entry, tag physical sources (<code>CD</code>, <code>Vinyl</code>, <code>Cassette</code>…), enjoy automatic book-style covers when artwork is missing, and organise with 16 collection colours.</p>
-          </article>
-
-          <article class="card">
-            <span class="card-tag">Editing</span>
-            <h3>15 Book Sources, Soundwave &amp; Template Mode</h3>
-            <p>Pull book details, covers, and chapters from 15 catalogs (including Audible, LibriVox &amp; Archive.org), pin your preferred source per book, collapse or zoom the audio waveform, and clean up messy chapter names across an entire book in one click.</p>
-          </article>
-
-          <article class="card">
-            <span class="card-tag">Sound &amp; Player</span>
-            <h3>10-Band Equalizer, Voice Leveler &amp; A–B Loop</h3>
-            <p>Make voices easier to hear with a drag-anywhere 10-band equalizer, automatic volume levelling, harsh-S softening, volume boost, silence skipping, 6-colour bookmarks, and A–B repeat looping.</p>
-          </article>
-
-          <article class="card">
-            <span class="card-tag">Convert &amp; Save</span>
-            <h3>Convert, Embed &amp; Export</h3>
-            <p>Permanently write edited details, cover art, and chapters into a clean copy of your files, shrink large books into compact <code>.opus</code> files, merge MP3 folders into a single chaptered <code>.m4b</code>, and back up saved waveforms when moving to a new PC.</p>
-          </article>
-
-          <article class="card">
-            <span class="card-tag">Read-Along &amp; TV</span>
-            <h3>eBook Reader, Offline Subtitles &amp; TV Cast</h3>
-            <p>Read along with <code>.epub</code>, <code>.djvu</code>, and <code>.txt</code> eBooks in a 2-page spread with notes highlighting, generate synced <code>.srt</code> captions offline on your PC, load multiple <code>.srt</code> files at once, and cast audio + live captions to Chromecast &amp; Google TV.</p>
-          </article>
-
-          <article class="card">
-            <span class="card-tag">Duplicate Finder</span>
-            <h3>Automatic Cleanup &amp; Deep Audio Scan</h3>
-            <p>Picks the best quality automatically in Archive.org/LibriVox bundles, finds hidden duplicates even across different formats with an optional Deep Audio Scan, and offers safe Recycle Bin cleanup plus 1-click undo.</p>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <section id="sync">
-      <div class="container split-grid">
-        <div class="media-frame">
-          <img src="./images/sync-ecosystem.png" alt="Wireless Wi-Fi and USB sync between Windows Desktop and Android" />
-        </div>
-        <div>
-          <span class="card-tag">Standalone Android App · Optional PC Sync</span>
-          <h2>Fast Wi-Fi &amp; USB Sync Between PC and Phone</h2>
-          <p style="color: var(--text-muted);">
-            <strong>Tomeva for Android</strong> works completely on its own on your phone—and whenever you also use Tomeva on Windows, pair once over your home Wi-Fi with a 6-digit PIN (or connect by USB) to keep both libraries aligned.
+        <div class="section-header">
+          <p class="section-label">Compatibility</p>
+          <h2>Supported audiobook &amp; eBook formats</h2>
+          <p>
+            DRM-free audiobooks play straight out of the box with full chapter controls, custom book
+            info, and optional Read-Along text.
           </p>
-          <ul class="checklist">
-            <li>Automatic device detection over home Wi-Fi or USB cable</li>
-            <li>Choose which books sync with per-book <strong>Allow Sync</strong> switches and 1-click <strong>Send to Phone</strong></li>
-            <li>Safe 2-way sync for listening progress, ratings, bookmarks, notes, book details &amp; collections</li>
-            <li>Automatic compact <code>.opus</code> transfers for Tomeva Pro for Android + self-hosted Audiobookshelf support</li>
-          </ul>
         </div>
-      </div>
 
-      <div class="container" style="margin-top: 2.5rem;">
-        <div class="media-frame">
-          <img src="./images/playstore-feature-1024x500.png" alt="Tomeva for Android Play Store showcase graphic" />
-        </div>
-      </div>
-    </section>
-
-    <section id="formats">
-      <div class="container">
-        <div class="section-head">
-          <h2>Supported Audiobook &amp; eBook Formats</h2>
-          <p>DRM-free audiobooks play straight out of the box with full chapter controls and optional Read-Along text.</p>
-        </div>
-        <div class="table-wrap">
-          <table>
+        <div class="table-scroll">
+          <table class="formats-table">
             <thead>
               <tr>
-                <th>Format</th>
-                <th>Chapters &amp; Book Info</th>
-                <th>Cover Art</th>
-                <th>Locked File Check</th>
-                <th>Plays / Opens Directly</th>
+                <th scope="col">Format</th>
+                <th scope="col">Chapters &amp; Book Info</th>
+                <th scope="col">Cover Art</th>
+                <th scope="col">Locked File Check</th>
+                <th scope="col">Plays / Opens Directly</th>
               </tr>
             </thead>
             <tbody>
               <tr>
-                <td><strong>M4B / M4A / MP4 / AAC</strong></td>
+                <td>
+                  <span class="format-name">M4B / M4A / MP4 / AAC</span>
+                </td>
                 <td>Embedded chapters, <code>.cue</code> &amp; included info files</td>
                 <td>Embedded + folder</td>
                 <td>Apple FairPlay / DRM-Free</td>
                 <td>Yes (DRM-free)</td>
               </tr>
               <tr>
-                <td><strong>MP3</strong> (Single &amp; Folders)</td>
+                <td>
+                  <span class="format-name">MP3</span>
+                  <span class="format-sub">Single files &amp; multi-file folders</span>
+                </td>
                 <td>Embedded chapters &amp; ordered folder chapters</td>
                 <td>Embedded + folder</td>
                 <td>DRM-Free</td>
                 <td>Yes</td>
               </tr>
               <tr>
-                <td><strong>Opus / OGG / OGA / WebM / MKA / FLAC / WAV</strong></td>
+                <td>
+                  <span class="format-name">Opus / OGG / OGA / WebM / MKA / FLAC / WAV</span>
+                </td>
                 <td>Embedded chapters, folder chapters &amp; info files</td>
                 <td>Embedded + folder</td>
                 <td>DRM-Free</td>
                 <td>Yes</td>
               </tr>
               <tr>
-                <td><strong>AAX / AAXC / AA</strong> (Audible)</td>
+                <td>
+                  <span class="format-name">AAX / AAXC / AA</span>
+                  <span class="format-sub">Audible files</span>
+                </td>
                 <td>Title, author, narrator &amp; embedded chapters</td>
                 <td>Embedded + folder</td>
                 <td>Audible DRM flagged clearly</td>
                 <td>Library info only (locked)</td>
               </tr>
               <tr>
-                <td><strong>EPUB / DjVu / TXT / SRT</strong></td>
+                <td>
+                  <span class="format-name">EPUB / DjVu / TXT / SRT</span>
+                  <span class="format-sub">eBooks &amp; subtitles</span>
+                </td>
                 <td>Book chapters, bookmarks &amp; multiple <code>.srt</code> files</td>
                 <td>Book view</td>
                 <td>—</td>
@@ -341,13 +530,30 @@
         </div>
       </div>
     </section>
+
+    <section class="maker-band">
+      <div class="container maker-inner">
+        <div class="maker-copy">
+          <h2>Built independently, kept free on Windows.</h2>
+          <p>
+            Tomeva is crafted by <strong>eppog</strong> with zero ads, zero tracking, and no accounts.
+            If it brings a little calm to your audiobook shelves, you can support ongoing development
+            with a coffee on Ko-fi.
+          </p>
+        </div>
+        <a class="btn btn-secondary" href="https://ko-fi.com/eppog">Support on Ko-fi &#8599;</a>
+      </div>
+    </section>
   </main>
 
   <footer class="site-footer">
     <div class="container footer-inner">
-      <div>Created by <strong>eppog</strong> · © 2026 All rights reserved · Tomeva v1.4.0</div>
-      <div class="footer-links">
+      <div class="footer-meta">
+        Created by <strong>eppog</strong> · &copy; 2026 All rights reserved · Tomeva v1.4.0
+      </div>
+      <nav class="footer-links" aria-label="Documentation and project links">
         <a href="https://ko-fi.com/S7T12DG6FT">Support me on Ko-fi</a>
+        <a href="https://github.com/eppog/Tomeva/blob/main/docs/USER_GUIDE.md">User Guide</a>
         <a href="https://github.com/eppog/Tomeva/releases">Releases</a>
         <a href="https://github.com/eppog/Tomeva/blob/main/CHANGELOG.md">Changelog</a>
         <a href="https://github.com/eppog/Tomeva/blob/main/docs/FAQ.md">FAQ</a>
@@ -355,73 +561,209 @@
         <a href="./PRIVACY_POLICY.html">Privacy Policy</a>
         <a href="./THIRD_PARTY_LICENSES.txt">Open-Source Notices</a>
         <a href="https://github.com/eppog/Tomeva/issues">Report Issue</a>
-      </div>
+      </nav>
     </div>
   </footer>
+
+  <div class="lightbox" id="lightbox" hidden role="dialog" aria-modal="true" aria-label="Expanded desktop screenshot">
+    <div class="lightbox-top">
+      <span class="lightbox-counter" id="lightbox-counter">1 / 7</span>
+      <div class="lightbox-controls">
+        <button type="button" class="lightbox-btn" id="lightbox-prev" aria-label="Previous screenshot">&#8592;</button>
+        <button type="button" class="lightbox-btn" id="lightbox-next" aria-label="Next screenshot">&#8594;</button>
+        <button type="button" class="lightbox-btn" id="lightbox-close" aria-label="Close expanded screenshot">&times;</button>
+      </div>
+    </div>
+    <figure class="lightbox-figure">
+      <img id="lightbox-img" src="" alt="" />
+      <figcaption class="lightbox-caption" id="lightbox-caption"></figcaption>
+    </figure>
+  </div>
+
   <script type="text/javascript" src="https://storage.ko-fi.com/cdn/widget/Widget_2.js"></script>
   <script type="text/javascript">
     if (window.kofiwidget2) {
-      kofiwidget2.init('Support me on Ko-fi', '#72a4f2', 'S7T12DG6FT');
+      kofiwidget2.init('Support me on Ko-fi', '#b8761c', 'S7T12DG6FT');
     }
-    (function () {
-      var tabs = Array.prototype.slice.call(document.querySelectorAll('.shot-tab'));
-      var thumbs = Array.prototype.slice.call(document.querySelectorAll('.shot-thumb'));
-      var mainImg = document.getElementById('shot-main-img');
-      var mainTitle = document.getElementById('shot-main-title');
-      var mainCaption = document.getElementById('shot-main-caption');
-      var zoomTrigger = document.getElementById('shot-zoom-trigger');
-      var lightbox = document.getElementById('shot-lightbox');
-      var lightboxImg = document.getElementById('shot-lightbox-img');
-      var lightboxCaption = document.getElementById('shot-lightbox-caption');
-      var lightboxClose = document.getElementById('shot-lightbox-close');
-      if (!tabs.length || !mainImg) return;
 
-      function selectShot(idx) {
-        var tab = tabs[idx];
-        if (!tab) return;
-        tabs.forEach(function (t, i) {
-          var on = i === idx;
-          t.classList.toggle('active', on);
-          t.setAttribute('aria-selected', on ? 'true' : 'false');
-        });
-        thumbs.forEach(function (th, i) {
-          th.classList.toggle('active', i === idx);
-        });
-        mainImg.src = tab.getAttribute('data-src') || '';
-        mainImg.alt = 'Tomeva Windows — ' + (tab.getAttribute('data-title') || '');
-        if (mainTitle) mainTitle.textContent = tab.getAttribute('data-title') || '';
-        if (mainCaption) mainCaption.textContent = tab.getAttribute('data-caption') || '';
+    (function () {
+      /* 1. Site-wide Warm Parchment / Warm Espresso theme toggle */
+      var root = document.documentElement;
+      var themeBtn = document.getElementById('theme-toggle');
+      var themeLabel = document.getElementById('theme-toggle-label');
+      var iconMoon = document.getElementById('theme-icon-moon');
+      var iconSun = document.getElementById('theme-icon-sun');
+
+      function setHidden(el, shouldHide) {
+        if (!el) return;
+        if (shouldHide) {
+          el.setAttribute('hidden', '');
+        } else {
+          el.removeAttribute('hidden');
+        }
       }
 
-      tabs.forEach(function (tab, idx) {
-        tab.addEventListener('click', function () { selectShot(idx); });
-      });
-      thumbs.forEach(function (th) {
-        th.addEventListener('click', function () {
-          selectShot(Number(th.getAttribute('data-index') || 0));
+      function applyTheme(theme) {
+        var isDark = theme === 'dark';
+        if (isDark) {
+          root.setAttribute('data-theme', 'dark');
+        } else {
+          root.removeAttribute('data-theme');
+        }
+        if (themeBtn) themeBtn.setAttribute('aria-pressed', isDark ? 'true' : 'false');
+        if (themeLabel) themeLabel.textContent = isDark ? 'Light' : 'Dark';
+        setHidden(iconMoon, isDark);
+        setHidden(iconSun, !isDark);
+      }
+
+      applyTheme(root.getAttribute('data-theme') === 'dark' ? 'dark' : 'light');
+
+      if (themeBtn) {
+        themeBtn.addEventListener('click', function () {
+          var next = root.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+          applyTheme(next);
+          try { localStorage.setItem('tomeva-theme', next); } catch (e) {}
         });
-      });
+      }
+
+      /* 2. Real screenshot catalog (used by Hero switcher & Lightbox) */
+      var shots = [
+        {
+          src: './images/desktop-library-dark.png',
+          title: 'Library · Dark Mode',
+          caption: 'One entry per book, colour-coded format badges, 16 collection colours, and classic covers when artwork is missing.'
+        },
+        {
+          src: './images/desktop-library-light.png',
+          title: 'Library · Light Mode',
+          caption: 'Warm parchment daylight theme with instant Dark/Light switching, collapsible sidebar sections, and total library runtime.'
+        },
+        {
+          src: './images/desktop-center-stage.png',
+          title: 'Book View & Details Panel',
+          caption: 'Full cover art, physical media and catalog source tags, Read-Along and subtitle indicators, clickable chapters, and auto-saving notes.'
+        },
+        {
+          src: './images/desktop-chapter-studio.png',
+          title: 'Visual Soundwave & Chapter Editor',
+          caption: 'Collapsible soundwave with zoom controls, right-click start and end markers, catalog chapter lookup, and clean chapter rows.'
+        },
+        {
+          src: './images/desktop-template-mode.png',
+          title: 'Batch Chapter Renaming (Template Mode)',
+          caption: 'Tidy up messy or double-numbered chapter titles across an entire book in one click with starter styles and a live before-and-after preview.'
+        },
+        {
+          src: './images/desktop-audio-studio.png',
+          title: 'Built-In Audio Studio & Equalizer',
+          caption: 'Drag-anywhere sound studio with a 10-band equalizer, Voice Leveler, De-Esser, Noise Reduction, volume boost, and Skip Silence.'
+        },
+        {
+          src: './images/desktop-read-along.png',
+          title: 'Full-Screen 2-Page Read-Along',
+          caption: 'Read along with your EPUB, DjVu, or TXT eBook in a two-page book spread with Light, Sepia, or Dark paper and offline subtitle creation.'
+        }
+      ];
+
+      /* 3. Hero Dark / Light live app preview toggle */
+      var heroImg = document.getElementById('hero-shot-img');
+      var heroBtn = document.getElementById('hero-shot-btn');
+      var heroCaption = document.getElementById('hero-shot-caption');
+      var modeDarkBtn = document.getElementById('hero-mode-dark');
+      var modeLightBtn = document.getElementById('hero-mode-light');
+
+      function setHeroMode(index) {
+        var shot = shots[index];
+        if (!shot || !heroImg) return;
+        heroImg.src = shot.src;
+        heroImg.alt = 'Tomeva for Windows — ' + shot.title;
+        if (heroBtn) heroBtn.setAttribute('data-shot-index', String(index));
+        if (heroCaption) {
+          heroCaption.innerHTML = '<strong>' + shot.title + '</strong> — ' + shot.caption;
+        }
+        var isLight = index === 1;
+        if (modeDarkBtn) {
+          modeDarkBtn.classList.toggle('is-active', !isLight);
+          modeDarkBtn.setAttribute('aria-pressed', isLight ? 'false' : 'true');
+        }
+        if (modeLightBtn) {
+          modeLightBtn.classList.toggle('is-active', isLight);
+          modeLightBtn.setAttribute('aria-pressed', isLight ? 'true' : 'false');
+        }
+      }
+
+      if (modeDarkBtn) modeDarkBtn.addEventListener('click', function () { setHeroMode(0); });
+      if (modeLightBtn) modeLightBtn.addEventListener('click', function () { setHeroMode(1); });
+
+      /* 4. Lightbox modal with keyboard navigation */
+      var lightbox = document.getElementById('lightbox');
+      var lbImg = document.getElementById('lightbox-img');
+      var lbCaption = document.getElementById('lightbox-caption');
+      var lbCounter = document.getElementById('lightbox-counter');
+      var lbPrev = document.getElementById('lightbox-prev');
+      var lbNext = document.getElementById('lightbox-next');
+      var lbClose = document.getElementById('lightbox-close');
+      var currentIdx = 0;
+      var lastTrigger = null;
+
+      function renderLightbox(idx) {
+        currentIdx = (idx + shots.length) % shots.length;
+        var shot = shots[currentIdx];
+        if (!shot || !lbImg) return;
+        lbImg.src = shot.src;
+        lbImg.alt = 'Tomeva for Windows — ' + shot.title;
+        if (lbCounter) lbCounter.textContent = (currentIdx + 1) + ' / ' + shots.length;
+        if (lbCaption) {
+          lbCaption.innerHTML = '<strong>' + shot.title + '</strong> — ' + shot.caption;
+        }
+      }
+
+      function openLightbox(idx, trigger) {
+        if (!lightbox) return;
+        lastTrigger = trigger || null;
+        renderLightbox(idx);
+        lightbox.hidden = false;
+        document.body.classList.add('lightbox-open');
+        if (lbClose) lbClose.focus();
+      }
 
       function closeLightbox() {
-        if (lightbox) lightbox.hidden = true;
+        if (!lightbox || lightbox.hidden) return;
+        lightbox.hidden = true;
+        document.body.classList.remove('lightbox-open');
+        if (lastTrigger && typeof lastTrigger.focus === 'function') {
+          lastTrigger.focus();
+        }
       }
-      if (zoomTrigger && lightbox && lightboxImg) {
-        zoomTrigger.addEventListener('click', function () {
-          lightboxImg.src = mainImg.src;
-          lightboxImg.alt = mainImg.alt;
-          if (lightboxCaption && mainTitle && mainCaption) {
-            lightboxCaption.textContent = mainTitle.textContent + ' — ' + mainCaption.textContent;
-          }
-          lightbox.hidden = false;
+
+      var triggers = document.querySelectorAll('[data-shot-index]');
+      for (var i = 0; i < triggers.length; i++) {
+        triggers[i].addEventListener('click', function () {
+          var idx = parseInt(this.getAttribute('data-shot-index') || '0', 10);
+          openLightbox(idx, this);
         });
+      }
+
+      if (lbPrev) lbPrev.addEventListener('click', function () { renderLightbox(currentIdx - 1); });
+      if (lbNext) lbNext.addEventListener('click', function () { renderLightbox(currentIdx + 1); });
+      if (lbClose) lbClose.addEventListener('click', closeLightbox);
+
+      if (lightbox) {
         lightbox.addEventListener('click', function (e) {
           if (e.target === lightbox) closeLightbox();
         });
-        if (lightboxClose) lightboxClose.addEventListener('click', closeLightbox);
-        document.addEventListener('keydown', function (e) {
-          if (e.key === 'Escape' && !lightbox.hidden) closeLightbox();
-        });
       }
+
+      document.addEventListener('keydown', function (e) {
+        if (!lightbox || lightbox.hidden) return;
+        if (e.key === 'Escape') {
+          closeLightbox();
+        } else if (e.key === 'ArrowLeft') {
+          renderLightbox(currentIdx - 1);
+        } else if (e.key === 'ArrowRight') {
+          renderLightbox(currentIdx + 1);
+        }
+      });
     })();
   </script>
 </body>
