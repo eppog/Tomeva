@@ -297,6 +297,37 @@
               </ul>
             </div>
           </article>
+
+          <article class="tour-item is-reversed">
+            <div class="tour-media">
+              <button type="button" class="tour-shot-btn" id="tv-shot-btn" data-shot-index="7" aria-label="Enlarge Cast to TV screenshot">
+                <img id="tv-shot-img" src="./images/desktop-cast-tv.png" alt="Tomeva Cast to TV Now Playing screen showing cover art, speed badge, active and upcoming chapter, live subtitle caption, and book progress ticks" loading="lazy" />
+                <span class="zoom-chip">Click to enlarge</span>
+              </button>
+              <div class="tour-media-bar">
+                <span class="tour-media-label" id="tv-shot-label"><strong>TV · Now Playing</strong> · 16:9 Cast Screen</span>
+                <div class="mode-switch" role="group" aria-label="Switch TV screenshot view">
+                  <button type="button" class="mode-switch-btn is-active" id="tv-mode-playing" aria-pressed="true">Now Playing</button>
+                  <button type="button" class="mode-switch-btn" id="tv-mode-ready" aria-pressed="false">Ready Screen</button>
+                </div>
+              </div>
+            </div>
+            <div class="tour-copy">
+              <span class="tour-num">06 / Cast to TV</span>
+              <h3>Listen on the living-room TV, with live captions.</h3>
+              <p>
+                Send any audiobook straight over your home Wi-Fi to Chromecast or Google TV. Tomeva fills
+                the screen with a calm ambient backdrop, your current and upcoming chapter, full-book
+                progress ticks, and optional live subtitles—then rests quietly on a standby screen
+                between books.
+              </p>
+              <ul class="tour-notes">
+                <li>Shows cover art, speed badge, active chapter, and an &ldquo;Up next&rdquo; preview</li>
+                <li>Displays synced live subtitles in a clean lower-third reading bar</li>
+                <li>Streams directly over local Wi-Fi from Windows or Android with no cloud account</li>
+              </ul>
+            </div>
+          </article>
         </div>
       </div>
     </section>
@@ -531,6 +562,43 @@
       </div>
     </section>
 
+    <section class="section section-tinted" id="translate">
+      <div class="container translate-layout">
+        <div class="translate-copy">
+          <p class="section-label">Languages &amp; Community</p>
+          <h2>Help translate Tomeva into more languages.</h2>
+          <p>
+            Tomeva currently comes in <strong>6 languages</strong>—English, Português, Español, Français,
+            Deutsch, and Italiano—and we&rsquo;re looking for volunteers to help bring it to even more
+            audiobook listeners around the world.
+          </p>
+          <p>
+            <strong>No coding needed.</strong> All it takes is translating a single plain text list of
+            short words and phrases at your own pace, and every volunteer is credited right inside the app.
+          </p>
+        </div>
+
+        <div class="translate-card">
+          <p class="translate-card-label">Built-in languages today</p>
+          <ul class="lang-list" aria-label="Built-in languages">
+            <li class="lang-chip">English</li>
+            <li class="lang-chip">Português</li>
+            <li class="lang-chip">Español</li>
+            <li class="lang-chip">Français</li>
+            <li class="lang-chip">Deutsch</li>
+            <li class="lang-chip">Italiano</li>
+            <li class="lang-chip lang-chip-open">+ Your language</li>
+          </ul>
+          <a class="btn btn-primary" href="https://github.com/eppog/Tomeva/issues/new?title=Translation%20Volunteer%20—%20%5BLanguage%5D&amp;body=Language%20I%27d%20like%20to%20translate%20Tomeva%20into%3A%20">
+            Volunteer to Translate &#8599;
+          </a>
+          <p class="translate-note">
+            Opens a short pre-filled note on GitHub—just tell us which language you&rsquo;d like to help with.
+          </p>
+        </div>
+      </div>
+    </section>
+
     <section class="maker-band">
       <div class="container maker-inner">
         <div class="maker-copy">
@@ -560,6 +628,7 @@
         <a href="https://github.com/eppog/Tomeva/blob/main/docs/TROUBLESHOOTING.md">Troubleshooting</a>
         <a href="./PRIVACY_POLICY.html">Privacy Policy</a>
         <a href="./THIRD_PARTY_LICENSES.txt">Open-Source Notices</a>
+        <a href="#translate">Help Translate</a>
         <a href="https://github.com/eppog/Tomeva/issues">Report Issue</a>
       </nav>
     </div>
@@ -567,7 +636,7 @@
 
   <div class="lightbox" id="lightbox" hidden role="dialog" aria-modal="true" aria-label="Expanded desktop screenshot">
     <div class="lightbox-top">
-      <span class="lightbox-counter" id="lightbox-counter">1 / 7</span>
+      <span class="lightbox-counter" id="lightbox-counter">1 / 9</span>
       <div class="lightbox-controls">
         <button type="button" class="lightbox-btn" id="lightbox-prev" aria-label="Previous screenshot">&#8592;</button>
         <button type="button" class="lightbox-btn" id="lightbox-next" aria-label="Next screenshot">&#8594;</button>
@@ -662,6 +731,16 @@
           src: './images/desktop-read-along.png',
           title: 'Full-Screen 2-Page Read-Along',
           caption: 'Read along with your EPUB, DjVu, or TXT eBook in a two-page book spread with Light, Sepia, or Dark paper and offline subtitle creation.'
+        },
+        {
+          src: './images/desktop-cast-tv.png',
+          title: 'Cast to TV · Now Playing',
+          caption: 'Widescreen Chromecast and Google TV view showing cover art, speed badge, active and upcoming chapter, live lower-third subtitles, and full-book chapter ticks.'
+        },
+        {
+          src: './images/desktop-cast-tv-ready.png',
+          title: 'Cast to TV · Ready Screen',
+          caption: 'Calm TV standby screen shown on Chromecast or Google TV while waiting for your next audiobook from Windows or Android.'
         }
       ];
 
@@ -694,6 +773,38 @@
 
       if (modeDarkBtn) modeDarkBtn.addEventListener('click', function () { setHeroMode(0); });
       if (modeLightBtn) modeLightBtn.addEventListener('click', function () { setHeroMode(1); });
+
+      /* 3b. Cast to TV live preview toggle (Now Playing / Ready Screen) */
+      var tvImg = document.getElementById('tv-shot-img');
+      var tvBtn = document.getElementById('tv-shot-btn');
+      var tvLabel = document.getElementById('tv-shot-label');
+      var tvPlayingBtn = document.getElementById('tv-mode-playing');
+      var tvReadyBtn = document.getElementById('tv-mode-ready');
+
+      function setTvMode(index) {
+        var shot = shots[index];
+        if (!shot || !tvImg) return;
+        tvImg.src = shot.src;
+        tvImg.alt = 'Tomeva — ' + shot.title;
+        if (tvBtn) tvBtn.setAttribute('data-shot-index', String(index));
+        var isReady = index === 8;
+        if (tvLabel) {
+          tvLabel.innerHTML = isReady
+            ? '<strong>TV · Ready Screen</strong> · Standby View'
+            : '<strong>TV · Now Playing</strong> · 16:9 Cast Screen';
+        }
+        if (tvPlayingBtn) {
+          tvPlayingBtn.classList.toggle('is-active', !isReady);
+          tvPlayingBtn.setAttribute('aria-pressed', isReady ? 'false' : 'true');
+        }
+        if (tvReadyBtn) {
+          tvReadyBtn.classList.toggle('is-active', isReady);
+          tvReadyBtn.setAttribute('aria-pressed', isReady ? 'true' : 'false');
+        }
+      }
+
+      if (tvPlayingBtn) tvPlayingBtn.addEventListener('click', function () { setTvMode(7); });
+      if (tvReadyBtn) tvReadyBtn.addEventListener('click', function () { setTvMode(8); });
 
       /* 4. Lightbox modal with keyboard navigation */
       var lightbox = document.getElementById('lightbox');

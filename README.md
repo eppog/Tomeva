@@ -55,6 +55,10 @@ Most audiobook collections end up scattered across folders of `.m4b`, `.mp3`, `.
 |---|---|
 | ![Tomeva Audio Studio](docs/images/desktop-audio-studio.png) | ![Tomeva 2-Page Read-Along](docs/images/desktop-read-along.png) |
 
+| Batch Chapter Renaming (Template Mode) | Cast to Chromecast &amp; Google TV |
+|---|---|
+| ![Tomeva Template Mode](docs/images/desktop-template-mode.png) | ![Tomeva Cast to TV](docs/images/desktop-cast-tv.png) |
+
 ---
 
 ## Download for Windows
@@ -117,6 +121,16 @@ Download the latest Windows build from the [**GitHub Releases**](https://github.
 | **FLAC / WAV** | `.flac`, `.wav` | Embedded tags &amp; folder chapters | Yes | — |
 | **Audible** | `.aax`, `.aaxc`, `.aa` | Title, author, narrator, cover, chapters | Locked (DRM) | Audible DRM |
 | **Read-Along &amp; Captions** | `.epub`, `.djvu`, `.txt`, `.srt` | Chapters, bookmarks &amp; synced captions | Full-screen Reader &amp; CC | — |
+
+---
+
+## Help Translate Tomeva
+
+Tomeva currently includes **6 built-in languages**: English, Português, Español, Français, Deutsch, and Italiano. We're looking for volunteers to help translate Tomeva into more languages!
+
+**No coding needed** — translating simply means going through a single plain text list of short words and phrases at your own pace, and every volunteer is credited inside the app.
+
+- [**Volunteer to Translate Tomeva →**](https://github.com/eppog/Tomeva/issues/new?title=Translation%20Volunteer%20—%20%5BLanguage%5D&body=Language%20I%27d%20like%20to%20translate%20Tomeva%20into%3A%20)
 
 ---
 
