@@ -22,4 +22,4 @@ What you expected to happen instead.
 - **Audio format involved (if applicable):** (e.g. M4B, MP3, Opus, AAX)
 
 ### Screenshots / Diagnostic Logs (`tomeva.log`)
-Tip: In Tomeva, go to **Settings → About → Report Issue** (or **Copy Diagnostics**) to pre-fill system diagnostics and recent sanitized logs automatically, or attach `tomeva-diagnostics.log`.
+Tip: In Tomeva, go to **Settings → About → Report Issue** (or **Copy Diagnostics**) to pre-fill system details and privacy-safe logs automatically, or attach `tomeva-diagnostics.log`.

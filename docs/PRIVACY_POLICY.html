@@ -26,34 +26,34 @@
     <h1>Tomeva &amp; Tomeva for Android — Privacy Policy</h1>
     <p><strong>Effective Date:</strong> December 31, 2026 · <strong>Developer:</strong> eppog</p>
     <p>
-      Tomeva ("Tomeva for Windows" and "Tomeva for Android") is built to keep your personal audiobook library,
-      listening habits, notes, bookmarks, and files strictly under your control.
+      Tomeva ("Tomeva for Windows" and "Tomeva for Android") is built to keep your audiobook library,
+      listening habits, notes, bookmarks, and files strictly private and under your control.
     </p>
 
     <h2>1. Data We Collect</h2>
-    <p><strong>None.</strong> Tomeva does not require user accounts, login credentials, analytics SDKs, advertising IDs, tracking pixels, background update pings, or cloud servers controlled by us.</p>
+    <p><strong>None.</strong> Tomeva has no user accounts, tracking services, analytics, advertising SDKs, background update pings, or cloud servers controlled by us.</p>
 
     <h2>2. Data Stored Locally on Your Device</h2>
     <ul>
-      <li><strong>Desktop (Windows):</strong> Library metadata, playback progress, ratings, notes, bookmarks, collections, cached soundwave peaks, and settings are stored locally inside <code>%APPDATA%\tomeva\</code> alongside a rolling local diagnostic file (<code>tomeva.log</code>) with book titles, file paths, and tokens scrubbed automatically.</li>
-      <li><strong>Android:</strong> Library metadata, playback progress, notes, bookmarks, collections, and optional Windows sync pairing settings are stored in private app storage; downloaded or converted audiobooks are saved directly into your chosen external Working Folder via Android SAF; scrubbed diagnostics live in <code>tomeva.log</code> until you choose to export or share them.</li>
+      <li><strong>Windows:</strong> Your library details, listening progress, ratings, notes, bookmarks, collections, saved audio waveforms, and settings are stored only on your PC inside <code>%APPDATA%\tomeva\</code>, alongside a small local error log (<code>tomeva.log</code>) with book titles, folder paths, and tokens automatically removed.</li>
+      <li><strong>Android:</strong> Your library details, listening progress, notes, bookmarks, collections, and optional Windows sync settings are stored privately on your phone; downloaded or converted audiobooks are saved directly into the folder you choose; privacy-safe error logs stay in <code>tomeva.log</code> unless you choose to share them.</li>
     </ul>
 
-    <h2>3. Local Network &amp; Optional External Services</h2>
+    <h2>3. Home Wi-Fi &amp; Optional Online Features</h2>
     <ul>
-      <li><strong>Desktop ↔ Android Wi-Fi Sync:</strong> Transfers occur solely across your local Wi-Fi network using mDNS / UDP discovery protected by a persistent 6-digit pairing PIN (which you can regenerate anytime).</li>
-      <li><strong>Self-Hosted Audiobookshelf Server (Optional):</strong> Connects only to the server URL and credentials you explicitly enter (HTTPS is enforced for non-LAN hosts).</li>
-      <li><strong>Online Metadata &amp; Cover Lookup (Optional):</strong> When you trigger an online lookup, Batch Auto-Fill, or Preferred Source fetch, Tomeva sends only your book search query (title, author, ASIN, or ISBN) to public catalog endpoints (Audible/Audnexus, LibriVox, Archive.org, Apple Books/iTunes, Storytel, Goodreads, Google Books, Open Library, MusicBrainz, FantLab, and Wikipedia).</li>
-      <li><strong>Manual Check for Updates (Optional, Windows):</strong> Only when you click <em>Check for Updates</em> in <strong>Settings → About</strong>, Tomeva queries the public GitHub Releases API to compare version numbers. Nothing runs silently on startup.</li>
-      <li><strong>Offline Whisper Models (Optional, Windows):</strong> Downloading a Whisper model or runtime inside the eBook → <code>.srt</code> tool fetches the selected files from Hugging Face / GitHub Releases onto your PC; all speech alignment then runs 100% offline.</li>
-      <li><strong>Google Cast (Optional):</strong> Loads the Google Cast Receiver framework (<code>gstatic.com</code>) and streams your local audio, cover art, and optional captions directly over your local Wi-Fi LAN to a Chromecast or Google TV device you select.</li>
-      <li><strong>Google Play Store / Play Billing:</strong> If In-App Purchases are enabled on Google Play, payment transactions are processed directly by Google Play Billing under Google's Privacy Policy.</li>
-      <li><strong>Optional Bug Reports:</strong> Clicking <em>Report Issue</em> only creates a draft GitHub issue or email when you initiate it; you control what log text or file you attach.</li>
+      <li><strong>Home Wi-Fi Sync (Windows ↔ Android):</strong> Transfers go directly over your home Wi-Fi network protected by a 6-digit pairing PIN (which you can reset anytime). Nothing passes through external cloud servers.</li>
+      <li><strong>Self-Hosted Audiobookshelf Server (Optional):</strong> Connects only to the server address and login you enter yourself (HTTPS is required outside your home network).</li>
+      <li><strong>Online Book Info &amp; Cover Lookup (Optional):</strong> When you run a search, auto-fill missing details, or fetch from a chosen source, Tomeva sends only your book query (title, author, ASIN, or ISBN) to public book catalogs (Audible, LibriVox, Archive.org, Apple Books/iTunes, Storytel, Goodreads, Google Books, Open Library, MusicBrainz, FantLab, and Wikipedia).</li>
+      <li><strong>Manual Check for Updates (Optional, Windows):</strong> Only when you click <em>Check for Updates</em> in <strong>Settings → About</strong>, Tomeva checks GitHub Releases to compare version numbers. Nothing runs silently on startup.</li>
+      <li><strong>Offline Subtitle Engine Downloads (Optional, Windows):</strong> Choosing to download a speech model or subtitle engine inside the eBook → <code>.srt</code> tool downloads those files from Hugging Face / GitHub Releases onto your PC; all subtitle creation then runs 100% offline.</li>
+      <li><strong>Google Cast / Chromecast (Optional):</strong> Loads Google's standard Cast receiver (<code>gstatic.com</code>) and streams your audio, cover art, and optional captions directly over your home Wi-Fi to the TV or speaker you choose.</li>
+      <li><strong>Google Play Store / Play Billing:</strong> If paid versions or in-app purchases are used on Google Play, payments are handled directly by Google Play Billing under Google's Privacy Policy.</li>
+      <li><strong>Optional Bug Reports:</strong> Clicking <em>Report Issue</em> only prepares a draft GitHub issue or email when you initiate it; you choose what log info to include.</li>
     </ul>
 
     <h2>4. Deleting Your Data</h2>
     <p>
-      You can clear Tomeva's library database anytime using <strong>Settings → Library → Reset / Clear Library</strong> (Desktop) or <strong>Settings → Storage &amp; Fresh Start → Clear Library</strong> (Android) — protected by a 2-step Danger confirmation on both platforms — revoke Android folder permissions in system settings, or uninstall the application. Audio files in your folders are never deleted automatically.
+      You can clear Tomeva's library data anytime using <strong>Settings → Library → Reset / Clear Library</strong> (Windows) or <strong>Settings → Storage &amp; Fresh Start → Clear Library</strong> (Android)—protected by a 2-step confirmation on both platforms—revoke Android folder access in system settings, or uninstall the app. Audio files in your own folders are never deleted automatically.
     </p>
 
     <h2>5. Contact</h2>

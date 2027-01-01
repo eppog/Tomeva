@@ -1,112 +1,112 @@
 # Tomeva Troubleshooting Guide
 
-Use this guide to resolve common scanning, metadata, Soundwave, Read-Along, playback, Chromecast, Android sync, and Windows installation issues.
+Quick fixes for common scanning, cover art, waveform, Read-Along, playback, TV casting, Android sync, and Windows setup issues.
 
 ---
 
-## 1. Library, Scanning &amp; Multi-Quality Folders
+## 1. Library, Scanning &amp; Downloads
 
-### Multiple chapters appeared as separate audiobooks
-- **Cause:** Loose `.mp3` / `.wav` / `.flac` chapter files from one or more books are sitting directly in a shared folder without matching Album tags.
-- **Fix:** Place each multi-file audiobook in its own subfolder (e.g., `Audiobooks/Author/Book Title/01.mp3`, `02.mp3`, …) and click **Rescan**.
-- **Alternative (without moving files):** If split parts are flagged in **Duplicates**, open **Duplicates** and choose **Merge Tracks** to join them into a single multi-part audiobook entry.
+### Chapters of one book showed up as separate audiobooks
+- **Why:** Loose `.mp3`, `.wav`, or `.flac` files from different books are sitting together in the same folder without matching Album tags.
+- **Fix:** Give each multi-file audiobook its own subfolder (e.g. `Audiobooks/Author/Book Title/01.mp3`, `02.mp3`, …) and click **Rescan**.
+- **Without moving files:** If the split parts appear in **Duplicates**, open **Duplicates** and choose **Merge Tracks** to join them into one audiobook.
 
-### My LibriVox / Archive.org folder has extra MP3 files alongside M4B, or missing M4B chapters
-- **Extra MP3/OGG copies:** Tomeva automatically picks the preferred format (`.m4b`) and flags the extra copies in a **Redundant Folder Files** banner in Center Stage and in **Duplicates**. Click **Move to Recycle Bin** to reclaim space safely without touching the active book.
-- **Single-chapter LibriVox M4B:** Some LibriVox `.m4b` builds contain only one placeholder chapter (`Chapter 001`). Click the **`+ Source`** charm (or **`⋯` → Search Online**) and pick **LibriVox** to fetch the full official chapter list in one click.
+### My LibriVox / Archive.org folder has extra MP3 copies next to an M4B, or missing chapters
+- **Extra MP3 copies:** Tomeva automatically chooses the best version (`.m4b`) and shows an **Extra Folder Files** banner in the Book View and in **Duplicates**. Click **Move to Recycle Bin** to free up space safely without touching the active book.
+- **Only 1 chapter in a LibriVox M4B:** Some LibriVox `.m4b` files ship with a single placeholder chapter (`Chapter 001`). Click the **`+ Source`** badge (or **`⋯` → Search Online**) and pick **LibriVox** to load the full chapter list in one click.
 
-### I tried adding a folder and Tomeva said it's already covered (or merged my folders)
-- Tomeva prevents duplicate scanning of nested roots. Subfolders inside an already-watched parent are already scanned automatically; adding a higher-level parent folder consolidates nested child roots cleanly while keeping all your edits, notes, and progress intact.
+### Tomeva said a folder is already covered (or merged my folders)
+- Tomeva automatically prevents double-scanning when one folder sits inside another. Subfolders inside a watched folder are already included; adding a higher-level parent folder merges the nested subfolders cleanly while keeping all your edits, notes, and progress.
 
-### I edited audio tags in another app, but Rescan didn't refresh them
-- **Cause:** Tomeva's incremental scanner skips files whose size and modified timestamp haven't changed (some taggers preserve original file timestamps).
-- **Fix:** Edit the book directly inside Tomeva via **`⋯`** (inline **Metadata &amp; Chapters** studio), or remove and re-add that watched folder in the sidebar to force a full re-parse.
+### I edited tags in another program, but Rescan didn't update them
+- **Why:** Fast scanning skips files whose size and modified date haven't changed (some tag editors keep the original file date).
+- **Fix:** Edit the book inside Tomeva via **`⋯`**, or remove and re-add that folder in the sidebar to force a fresh scan.
 
-### A book shows "DRM Locked" and the Play button is disabled
-- **Cause:** The file is encrypted with Audible AAX/AAXC/AA DRM or Apple FairPlay/CENC DRM.
-- **Fix:** Tomeva inspects and catalogs DRM files, but only DRM-free files (`.m4b`, `.m4a`, `.mp4`, `.aac`, `.mp3`, `.opus`, `.ogg`, `.oga`, `.webm`, `.mka`, `.flac`, `.wav`) can be played natively.
+### A book says "DRM Locked" and won't play
+- **Why:** The file is copy-protected (Audible `.aax` / `.aaxc` / `.aa` or Apple FairPlay).
+- **Fix:** Tomeva lists and inspects locked files, but only DRM-free files (`.m4b`, `.m4a`, `.mp4`, `.aac`, `.mp3`, `.opus`, `.ogg`, `.oga`, `.webm`, `.mka`, `.flac`, `.wav`) can be played directly.
 
-### Wrong cover art appeared (or a spectrogram image showed up)
-- Tomeva automatically ignores Archive.org spectrogram PNGs (`*_spectrogram.png`). If a book still has incorrect or missing artwork, hover over the cover and click **Change Cover** (or use **`⋯` → Search Online** to pull clean cover art from 15 catalogs).
+### Wrong cover art showed up
+- Tomeva automatically skips Archive.org audio-graph images when picking covers. To change any cover, hover over it and click **Change Cover** (or use **`⋯` → Search Online** to pull clean cover art from 15 sources).
 
 ---
 
-## 2. Playback, Audio Studio &amp; Soundwave Issues
+## 2. Playback, Audio Studio &amp; Soundwave
 
 ### Pressing `Space` doesn't play or pause
-- **Cause:** Keyboard focus is currently inside a text field (Search box, Notes, Bookmark note, or Edit studio).
-- **Fix:** Click anywhere outside the text input and press `Space`.
+- **Why:** Your cursor is currently inside a text box (Search, Notes, Bookmarks, or the Editor).
+- **Fix:** Click anywhere outside the text box and press `Space`.
 
 ### "Audio format could not be decoded or file is unavailable"
-- **Cause:** The audio file was moved, renamed, or lives on a disconnected external/network drive.
-- **Fix:** Open **Right Inspector → Transfer &amp; File → Show in Explorer** to verify the file path still exists, reconnect the drive if needed, and click **Rescan**.
+- **Why:** The audio file was moved, renamed, or lives on an external drive that isn't plugged in.
+- **Fix:** Open **Details Panel → Transfer &amp; File → Show in Explorer** to check the file location, reconnect the drive if needed, and click **Rescan**.
 
-### Soundwave takes a moment on a very long audiobook, or I moved to a new PC
-- **How it works:** Soundwave displays **`Indexing N%`** while building the local `.tomevapks` peak index in the background, then switches to **`✓ Cached`** for instant zooming and scrubbing.
-- **Moving PCs without re-indexing:** Export your cache from **Settings → Library → Soundwave Cache → Export Backup** (`.tomeva-wavecache`) and import it on the new PC.
+### Soundwave takes a moment on a very long book, or I switched PCs
+- **How it works:** Soundwave shows **`Indexing N%`** while building the local waveform in the background, then switches to **`✓ Cached`** for instant zooming.
+- **Moving PCs without waiting:** Export your cache under **Settings → Library → Soundwave Cache → Export Backup** and import it on the new PC.
 
-### The Equalizer window is in the way of my chapters
-- Drag the **Audio Studio / Equalizer** window (or any other modal in Tomeva) by its title bar to move it anywhere on screen, or double-click its header bar to recenter it.
+### The Audio Studio / Equalizer window is covering my chapters
+- Drag the **Audio &amp; Equalizer** window (or any popup in Tomeva) by its title bar to move it out of the way, or double-click its header to recenter it.
 
 ---
 
-## 3. Read-Along (`.epub`, `.djvu`, `.txt`) &amp; Subtitles (`.srt`)
+## 3. Read-Along eBooks &amp; Subtitles (`.srt`)
 
 ### My `.djvu` file opened with little or no text
-- **Cause:** Pure image-scan `.djvu` files without an embedded OCR text layer (`TXTa`/`TXTz`) don't contain selectable text.
-- **Fix:** If your Archive.org folder includes a companion `*_djvu.xml`, `*_djvu.txt`, `.epub`, or `.txt` file, attach that file via **Right Inspector → Read-Along / Subtitles**.
+- **Why:** Some `.djvu` files are scanned images only, without a searchable text layer inside.
+- **Fix:** If your Archive.org folder also includes a `*_djvu.xml`, `*_djvu.txt`, `.epub`, or `.txt` file, attach that file via **Details Panel → Read-Along / Subtitles**.
 
-### How do I load separate `.srt` files for every chapter at once?
-- In the **Right Inspector → Subtitles / `.srt`**, click **Load `.srt`** and select **multiple `.srt` files** at once (Shift-click or Ctrl-click). Tomeva imports and deduplicates them in one batch and sorts chapters in natural numeric order (`Ch 1, Ch 2, …, Ch 10`).
+### How do I load separate `.srt` subtitle files for every chapter at once?
+- In **Details Panel → Subtitles**, click **Load `.srt`** and select **all of your `.srt` files at once** (Shift-click or Ctrl-click). Tomeva loads them together and sorts chapters in natural number order (`Ch 1, Ch 2, …, Ch 10`).
 
-### Whisper `.srt` generation isn't running in the Portable build
-- The Setup installer (`Tomeva-Setup-1.4.0.exe`) bundles the offline Whisper `v1.9.6` runtime automatically. In the lightweight Portable `.exe`, open **Generate `.srt` from eBook** and use the built-in 1-click download button to fetch the Whisper runtime and your preferred speech model locally.
+### Offline subtitle generation isn't installed in the Portable version
+- The standard installer (`Tomeva-Setup-1.4.0.exe`) includes the offline subtitle engine automatically. In the lightweight Portable `.exe`, open **Generate `.srt` from eBook** and click the built-in download button to fetch the engine and speech model locally.
 
 ---
 
 ## 4. Duplicates &amp; Accidental Merges
 
-### I combined two editions by mistake — how do I separate them?
-- **Quick 1-click undo:** Open the combined book, expand **Right Inspector → Transfer &amp; File**, and click **Uncombine**. Tomeva immediately restores the hidden/split entries.
-- **Full rollback:** Tomeva saves an automatic `library.pre-combine-*.json` snapshot in `%APPDATA%\tomeva\` before every combine. Open **Settings → Library → Restore** to restore it cleanly.
+### I combined two books by mistake—how do I undo it?
+- **1-click undo:** Open the book, expand **Details Panel → Transfer &amp; File**, and click **Uncombine** to restore the separate entries immediately.
+- **Backup restore:** Tomeva saves an automatic backup before every merge in `%APPDATA%\tomeva\`. Go to **Settings → Library → Restore** to roll back cleanly.
 
 ---
 
-## 5. Chromecast, Audiobookshelf, Android Wi-Fi Sync &amp; USB Issues
+## 5. TV Casting, Audiobookshelf &amp; Android Sync
 
-### My Chromecast / Google TV isn't showing up (or won't connect)
-1. Confirm your PC and Chromecast/TV are on the **same local Wi-Fi network** (not Guest Wi-Fi or isolated VLAN).
-2. Allow **Tomeva** through **Windows Defender Firewall** on **Private** networks (mDNS discovery + local HTTP audio stream).
-3. Click the **Refresh** icon in the **Cast to TV &amp; Speakers** modal and make sure a DRM-free book is selected.
+### My Chromecast or Google TV isn't showing up
+1. Make sure your PC and TV are on the **same home Wi-Fi network** (not Guest Wi-Fi).
+2. Allow **Tomeva** through **Windows Defender Firewall** on **Private** networks.
+3. Click the **Refresh** button in **Cast to TV &amp; Speakers** and make sure a DRM-free audiobook is selected.
 
-### My Android phone can't auto-discover this PC on Wi-Fi
-1. Confirm both your PC and phone are connected to the **same Wi-Fi network** (avoid Guest Wi-Fi or networks with AP/client isolation enabled).
-2. Check **Device Manager → Wi-Fi Sync** shows **Ready**.
+### My Android phone can't find this PC on Wi-Fi
+1. Confirm both your PC and phone are on the **same home Wi-Fi** (avoid Guest Wi-Fi or networks with device isolation).
+2. Check that **Device Manager → Wi-Fi Sync** shows **Ready**.
 3. **Windows Firewall:** Open **Windows Security → Firewall &amp; network protection → Allow an app through firewall** and make sure **Tomeva** is allowed on **Private** networks.
-4. **Manual fallback:** Enter the **PC Address** (e.g. `192.168.1.50:8765`) and **6-digit Pairing PIN** shown in Device Manager inside **Tomeva for Android → Sync → Pair / USB**.
+4. **Manual entry:** Type the **PC Address** (e.g. `192.168.1.50:8765`) and **6-digit Pairing PIN** shown in Device Manager into **Tomeva for Android → Sync**.
 
-### My phone isn't showing up under USB Devices
-1. Use a **data-capable** USB cable (many thin cables are charge-only).
-2. Unlock your phone, tap the USB notification, and choose **File Transfer (MTP)** (or enable **USB Debugging** in Android Developer Options for faster ADB transfers + 1-click **Launch Tomeva**).
+### My phone doesn't show up under USB Devices
+1. Use a **data-capable** USB cable (some charging cables don't carry data).
+2. Unlock your phone, tap the USB notification, and pick **File Transfer** (or enable **USB Debugging** for faster transfers).
 3. Click **Scan Devices** in Device Manager.
-4. For SD cards or synced folders, click **Mount Folder** to target any local directory directly.
+4. For SD cards or USB sticks, click **Mount Folder** to choose any folder directly.
 
-### Audiobookshelf server connection fails
-- Remote (non-LAN) servers require **HTTPS** (`https://...`). Local LAN addresses (`192.168.x.x`, `10.x.x.x`, `localhost`) support HTTP or HTTPS. Verify your API key or username/password in **Settings → Audiobookshelf**.
+### Audiobookshelf won't connect
+- Remote servers outside your home network require **HTTPS** (`https://...`). Local home network addresses (`192.168.x.x`, `10.x.x.x`, `localhost`) support HTTP or HTTPS. Double-check your login or API key under **Settings → Audiobookshelf**.
 
 ---
 
-## 6. Windows Installation, Updates &amp; Diagnostics
+## 6. Windows Setup, Updates &amp; Reporting Bugs
 
-### Windows Defender SmartScreen says "Windows protected your PC"
-- Click **More info → Run anyway**. This warning appears for unsigned independent apps and disappears once Windows reputation builds.
+### Windows SmartScreen says "Windows protected your PC"
+- Click **More info → Run anyway**. This notice is normal for unsigned independent apps and goes away as Windows builds trust in the release.
 
-### The app opens slowly or I want to skip the splash screen
-- Open **Settings → General** and toggle **Startup Splash Screen** off.
+### I want to skip the startup screen
+- Go to **Settings → General** and switch **Startup Splash Screen** off.
 
 ### How do I check for updates, back up, report a bug, or reset Tomeva?
-- **Check for Updates:** Open **Settings → About → Check for Updates** (manual only — Tomeva never checks in the background).
-- **Backup Library &amp; Soundwave Cache:** Go to **Settings → Library → Export** (JSON library backup) and **Soundwave Cache → Export Backup** (`.tomeva-wavecache`).
-- **Reset / Purge:** Go to **Settings → Library → Reset / Clear Library** to choose **Clear Library Only** or **Full Reset** (protected by a two-step **Danger** confirmation dialog; never modifies or deletes your audio files on disk).
-- **Diagnostic Logs &amp; Bug Reports:** Open **Settings → About → Report Issue** to open a pre-filled GitHub Issue or email with system diagnostics and recent sanitized lines from `%APPDATA%\tomeva\tomeva.log` (no book titles, local paths, or PINs included), or export/reveal the `.log` file directly.
+- **Check for Updates:** Open **Settings → About → Check for Updates** (manual only—Tomeva never checks silently in the background).
+- **Backups:** Go to **Settings → Library → Export** (library backup) and **Soundwave Cache → Export Backup** (saved waveforms).
+- **Reset Tomeva:** Go to **Settings → Library → Reset / Clear Library** (`Clear Library Only` or `Full Reset`, behind a 2-step confirmation—never deletes your audio files).
+- **Report a Bug:** Open **Settings → About → Report Issue** to create a pre-filled GitHub Issue with system info and privacy-safe logs (book titles, folder paths, and PINs are automatically removed).
 - **Data folder:** Go to **Settings → Library → Open Folder** (`%APPDATA%\tomeva\`).
