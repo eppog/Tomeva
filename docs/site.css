@@ -472,7 +472,9 @@ code {
 .stage-shot-btn:hover .zoom-chip,
 .stage-shot-btn:focus-visible .zoom-chip,
 .tour-shot-btn:hover .zoom-chip,
-.tour-shot-btn:focus-visible .zoom-chip {
+.tour-shot-btn:focus-visible .zoom-chip,
+.android-phone-btn:hover .zoom-chip,
+.android-phone-btn:focus-visible .zoom-chip {
   opacity: 1;
 }
 
@@ -1010,6 +1012,116 @@ code {
   font-weight: 500;
 }
 
+/* Android 3-Phone Editorial Showcase */
+.android-gallery-wrap {
+  margin-top: clamp(2.75rem, 5vw, 4rem);
+  padding-top: clamp(2.25rem, 4vw, 3.25rem);
+  border-top: 1px solid var(--band-rule);
+}
+
+.android-gallery-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0.5rem 1.5rem;
+  margin-bottom: clamp(1.75rem, 3.2vw, 2.5rem);
+}
+
+.android-gallery-head .section-label {
+  margin: 0;
+}
+
+.android-gallery-hint {
+  margin: 0;
+  font-size: 0.88rem;
+  color: var(--band-ink-muted);
+}
+
+.android-phone-strip {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: clamp(1.5rem, 3vw, 2.5rem);
+  align-items: start;
+}
+
+.android-phone-card {
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.android-phone-btn {
+  position: relative;
+  display: block;
+  width: 100%;
+  max-width: 276px;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  cursor: zoom-in;
+  transition: transform 0.22s ease;
+}
+
+.android-phone-btn:hover,
+.android-phone-btn:focus-visible {
+  transform: translateY(-4px);
+}
+
+.android-phone-bezel {
+  display: block;
+  padding: 8px;
+  border-radius: 28px;
+  background: #0e0c0a;
+  border: 1px solid rgba(243, 238, 228, 0.16);
+  box-shadow: 0 24px 54px -16px rgba(0, 0, 0, 0.72), 0 2px 10px rgba(0, 0, 0, 0.4);
+  transition: border-color 0.2s ease, box-shadow 0.22s ease;
+}
+
+.android-phone-btn:hover .android-phone-bezel,
+.android-phone-btn:focus-visible .android-phone-bezel {
+  border-color: rgba(216, 154, 60, 0.65);
+  box-shadow: 0 28px 62px -16px rgba(0, 0, 0, 0.8), 0 0 28px rgba(216, 154, 60, 0.14);
+}
+
+.android-phone-bezel img {
+  width: 100%;
+  border-radius: 20px;
+  display: block;
+}
+
+.android-phone-btn .zoom-chip {
+  left: 50%;
+  right: auto;
+  bottom: 1.15rem;
+  transform: translateX(-50%);
+  white-space: nowrap;
+}
+
+.android-phone-caption {
+  margin-top: 1.1rem;
+  max-width: 30ch;
+  display: flex;
+  flex-direction: column;
+  gap: 0.28rem;
+}
+
+.android-phone-caption strong {
+  font-family: var(--font-serif);
+  font-size: 1.15rem;
+  font-weight: 500;
+  color: var(--band-ink);
+  letter-spacing: -0.01em;
+}
+
+.android-phone-caption span {
+  font-size: 0.86rem;
+  line-height: 1.55;
+  color: var(--band-ink-2);
+}
+
 /* ==========================================================================
    Supported Formats Editorial Table
    ========================================================================== */
@@ -1307,6 +1419,7 @@ code {
 }
 
 .lightbox-figure img {
+  width: auto;
   max-width: 100%;
   max-height: 78vh;
   border-radius: var(--radius-md);
@@ -1571,6 +1684,10 @@ code {
   .ledger-item:nth-child(3) {
     padding-top: 1rem;
     border-top: 1px solid var(--rule);
+  }
+
+  .android-phone-strip {
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
   }
 }
 
