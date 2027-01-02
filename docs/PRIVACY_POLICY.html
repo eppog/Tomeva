@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Privacy Policy — Tomeva &amp; Tomeva for Android</title>
-  <meta name="description" content="Privacy Policy for Tomeva for Windows and Tomeva for Android. No user accounts, no tracking, no ads, and no cloud servers controlled by us." />
+  <meta name="description" content="Privacy Policy for Tomeva for Windows and Tomeva for Android. No user accounts, no tracking, no ads, zero camera permission, and no cloud servers controlled by us." />
   <link rel="icon" type="image/svg+xml" href="./images/favicon.svg" />
   <link rel="apple-touch-icon" href="./images/app-icon-512.png" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -57,7 +57,7 @@
       <header class="article-head">
         <p class="section-label">Privacy &amp; Local Ownership</p>
         <h1>Tomeva &amp; Tomeva for Android — Privacy Policy</h1>
-        <p class="article-meta">Effective Date: December 31, 2026 · Developer: eppog</p>
+        <p class="article-meta">Effective Date: January 2, 2027 · Developer: eppog</p>
       </header>
 
       <p class="article-lead">
@@ -76,9 +76,9 @@
       <ul>
         <li>
           <strong>Windows:</strong> Your library details, listening progress, ratings, notes, bookmarks,
-          collections, saved audio waveforms, and settings are stored only on your PC inside
-          <code>%APPDATA%\tomeva\</code>, alongside a small local error log (<code>tomeva.log</code>)
-          with book titles, folder paths, and tokens automatically removed.
+          collections, physical source tags, saved audio waveforms, and settings are stored only on your
+          PC inside <code>%APPDATA%\tomeva\</code>, alongside a small local error log
+          (<code>tomeva.log</code>) with book titles, folder paths, and tokens automatically removed.
         </li>
         <li>
           <strong>Android:</strong> Your library details, listening progress, notes, bookmarks,
@@ -88,12 +88,18 @@
         </li>
       </ul>
 
-      <h2>3. Home Wi-Fi &amp; Optional Online Features</h2>
+      <h2>3. Permissions, Zero-Camera QR Pairing &amp; Optional Online Features</h2>
       <ul>
         <li>
-          <strong>Home Wi-Fi Sync (Windows &harr; Android):</strong> Transfers go directly over your home
-          Wi-Fi network protected by a 6-digit pairing PIN (which you can reset anytime). Nothing passes
-          through external cloud servers.
+          <strong>QR Code Pairing Without Camera Permission (Android):</strong> Scanning your PC&rsquo;s
+          pairing QR code uses Google Play Services&rsquo; built-in system scanner. Tomeva never requests
+          or holds Camera permission—only the scanned local Wi-Fi pairing text is returned to the app.
+        </li>
+        <li>
+          <strong>Home Wi-Fi Sync &amp; Streaming (Windows &harr; Android):</strong> Transfers and
+          &ldquo;Continue from PC&rdquo; streaming go directly over your home Wi-Fi network protected by
+          QR code or 6-digit pairing PIN (which you can reset anytime). Nothing passes through external
+          cloud servers.
         </li>
         <li>
           <strong>Self-Hosted Audiobookshelf Server (Optional):</strong> Connects only to the server
@@ -101,10 +107,10 @@
         </li>
         <li>
           <strong>Online Book Info &amp; Cover Lookup (Optional):</strong> When you run a search,
-          auto-fill missing details, or fetch from a chosen source, Tomeva sends only your book query
-          (title, author, ASIN, or ISBN) to public book catalogs (Audible, LibriVox, Archive.org, Apple
-          Books/iTunes, Storytel, Goodreads, Google Books, Open Library, MusicBrainz, FantLab, and
-          Wikipedia).
+          auto-fill missing details, or fetch from a chosen source (Windows or Android Pro), Tomeva sends
+          only your book query (title, author, ASIN, or ISBN) to public book catalogs (Audible, LibriVox,
+          Archive.org, Apple Books/iTunes, Storytel, Goodreads, Google Books, Open Library, MusicBrainz,
+          FantLab, and Wikipedia).
         </li>
         <li>
           <strong>Manual Check for Updates (Optional, Windows):</strong> Only when you click
@@ -123,9 +129,9 @@
           directly over your home Wi-Fi to the TV or speaker you choose.
         </li>
         <li>
-          <strong>Google Play Store / Play Billing:</strong> If paid versions or in-app purchases are
-          used on Google Play, payments are handled directly by Google Play Billing under Google&rsquo;s
-          Privacy Policy.
+          <strong>Google Play Store / Play Billing (Android):</strong> When the optional one-time
+          <strong>Tomeva Pro</strong> unlock is used on Google Play, payments and purchase restoration
+          are handled directly by Google Play Billing under Google&rsquo;s Privacy Policy.
         </li>
         <li>
           <strong>Optional Bug Reports:</strong> Clicking <em>Report Issue</em> only prepares a draft
@@ -137,7 +143,7 @@
       <p>
         You can clear Tomeva&rsquo;s library data anytime using
         <strong>Settings &rarr; Library &rarr; Reset / Clear Library</strong> (Windows) or
-        <strong>Settings &rarr; Storage &amp; Fresh Start &rarr; Clear Library</strong> (Android)—protected
+        <strong>Settings &rarr; Danger Zone &rarr; Reset / Clear Library</strong> (Android)—protected
         by a 2-step confirmation on both platforms—revoke Android folder access in system settings, or
         uninstall the app. Audio files in your own folders are never deleted automatically.
       </p>
@@ -153,7 +159,7 @@
   <footer class="site-footer">
     <div class="container footer-inner">
       <div class="footer-meta">
-        Created by <strong>eppog</strong> · &copy; 2026 All rights reserved · Tomeva v1.4.0
+        Created by <strong>eppog</strong> · &copy; 2026 All rights reserved · Tomeva v1.4.1
       </div>
       <nav class="footer-links" aria-label="Footer navigation">
         <a href="./index.html">Back to Tomeva Home</a>

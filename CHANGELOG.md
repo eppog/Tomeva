@@ -1,5 +1,24 @@
 # Changelog
 
+## v1.4.1 — Reliable M4B &amp; Single-File Opus Merging, 6-Language TV Cast &amp; Effortless Android Sync
+
+### Tomeva for Windows
+- **Reliable Multi-File M4B Merging &amp; Single-File Chapterized Opus Export:** Export &amp; Convert can now smoothly merge multi-file audiobooks—including `.m4a` tracks and folders with mixed sample rates, channels, or audio formats—into either a single chapterized **`.m4b`** OR a single compact, chapterized **`.opus`** file with cover art embedded. Your original files always stay untouched.
+- **6-Language Cast for TV:** Chromecast and Google TV screens are now fully localised across all 6 languages (**English**, **Português**, **Español**, **Français**, **Deutsch**, and **Italiano**), with public-domain *Moby-Dick* demo preview copy.
+- **Seamless Wi-Fi Pairing &amp; Phone Inventory:**
+  - **Inline QR Code Pairing:** Scan a QR code right from Device Manager to pair with Tomeva for Android in seconds (6-digit PIN pairing remains available too).
+  - **Automatic Reconnection on IP Changes:** Paired phones automatically find your PC again even when your home router assigns a new Wi-Fi address.
+  - **Live Phone Storage &amp; "On Phone" Badges:** See your phone's free storage inside Device Manager, spot books already **On Phone**, and click **Select Missing** to send only what isn't on your phone yet.
+  - **"Continue from PC" Handoff &amp; Faster Multi-Book Transfers:** Hand off whatever you're listening to on Windows straight to your phone for instant Wi-Fi streaming (with remote pause from Android), and enjoy faster multi-book transfers with background Opus preparation.
+  - **Two-Way Sync for Physical Source Media &amp; Origin Catalogs:** Your 8 physical media badges (`Audio CD`, `MP3 CD`, `Cassette Tape`, `Vinyl LP`, `Reel-to-Reel`, `Playaway`, `Radio`, `Digital`) and preferred catalog tags now stay aligned across Windows and Android.
+- **Responsive Chapter Editor Polish:** Improved the chapter table layout at narrower window widths so columns stay crisp without horizontal clipping, and refreshed About copy across all 6 languages.
+
+### Tomeva for Android (Independent App — Free &amp; Optional One-Time Pro)
+- **Warm Literary Redesign:** Editorial book typography, classic woven book-cloth placeholder covers when artwork is missing, calm 2-card empty-library onboarding, Series grouping &amp; drill-down, a **Book Detail Sheet** (browse synopsis &amp; chapters without interrupting playback), swipe-down/up Now Playing gestures, thumb-zone bottom control dock, **Undo Accidental Scrub**, fine `0.05×` speed slider (`0.50×–3.00×`) with remaining-time preview, live **Sleep Timer** countdown (`5m`, `10m`, `+5 min`, End of Chapter), inline bookmark editing, auto-saving Characters/Locations/Notes, 4-card Settings, cover-mosaic Collections with Detail View &amp; searchable Add Books, and theme-matched bottom sheets &amp; dialogs.
+- **Seamless Wi-Fi Sync &amp; Instant Streaming:** Zero-permission QR Code pairing (via Google Play Services — no camera permission requested), automatic PC IP-change reconnection, resumable downloads (auto-resumes dropped transfers for up to 24 hours) with live MB/s &amp; ETA, **Continue from PC** instant 0-second Wi-Fi streaming, **Pack for Trip** quick-queue (Pro — *Next 3 Unfinished*, *Fit in 500 MB*, and live Opus space-savings calculator), and **Smart Finished-Book Offload** to reclaim phone storage while preserving covers, Finished badges, bookmarks, and notes.
+- **15-Catalog Online Metadata &amp; Cover Lookup (Pro):** Full desktop-parity search across all 15 public catalogs with smart relevance ranking, 3-tab mobile layout (**Matches**, **Apply**, **Covers**), auto-collapsing search bar, catalog filter chips, Preferred Catalog picker, 10-region Audnexus &amp; LibriVox chapter import, and a 2-column **Covers** gallery with 1-tap cover apply or mix-and-match pairing.
+- **Physical Source Media Charms &amp; Per-Book Wi-Fi Sync:** All 8 physical media charms, Origin Catalog charm, **Show Cover Charms** toggle, and per-book Wi-Fi Sync controls across Book Detail, Grid/List cards, 3-dot menu, Multi-Select, and Edit Details.
+
 ## v1.4.0 — New Look, Audio Studio, Read-Along &amp; Simpler Chapter Editor
 
 - **Warm, Book-Inspired Redesign:** Cosy Dark mode and warm parchment Light mode, clean readable typography, colour-coded format badges (`M4B`, `MP3`, `OPUS`, `FLAC`), classic book-style covers when artwork is missing, hover-reveal sidebar/panel controls, a wider scroll-free Settings window, and popup windows you can drag anywhere on screen (double-click any title bar to recenter).

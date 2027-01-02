@@ -1,13 +1,13 @@
 # Tomeva Troubleshooting Guide
 
-Quick fixes for common scanning, cover art, waveform, Read-Along, playback, TV casting, Android sync, and Windows setup issues.
+Quick fixes for common scanning, cover art, merging, waveform, Read-Along, playback, TV casting, Android sync, and Windows setup issues.
 
 ---
 
 ## 1. Library, Scanning &amp; Downloads
 
 ### Chapters of one book showed up as separate audiobooks
-- **Why:** Loose `.mp3`, `.wav`, or `.flac` files from different books are sitting together in the same folder without matching Album tags.
+- **Why:** Loose `.mp3`, `.m4a`, `.wav`, or `.flac` files from different books are sitting together in the same folder without matching Album tags.
 - **Fix:** Give each multi-file audiobook its own subfolder (e.g. `Audiobooks/Author/Book Title/01.mp3`, `02.mp3`, …) and click **Rescan**.
 - **Without moving files:** If the split parts appear in **Duplicates**, open **Duplicates** and choose **Merge Tracks** to join them into one audiobook.
 
@@ -31,7 +31,7 @@ Quick fixes for common scanning, cover art, waveform, Read-Along, playback, TV c
 
 ---
 
-## 2. Playback, Audio Studio &amp; Soundwave
+## 2. Playback, Merging, Audio Studio &amp; Soundwave
 
 ### Pressing `Space` doesn't play or pause
 - **Why:** Your cursor is currently inside a text box (Search, Notes, Bookmarks, or the Editor).
@@ -40,6 +40,10 @@ Quick fixes for common scanning, cover art, waveform, Read-Along, playback, TV c
 ### "Audio format could not be decoded or file is unavailable"
 - **Why:** The audio file was moved, renamed, or lives on an external drive that isn't plugged in.
 - **Fix:** Open **Details Panel → Transfer &amp; File → Show in Explorer** to check the file location, reconnect the drive if needed, and click **Rescan**.
+
+### Merging a large multi-file book to `.m4b` or `.opus` takes a little while
+- **Why:** When tracks have different audio sample rates, channel counts, or formats (such as mixed `.mp3` and `.m4a` chapters), Tomeva automatically normalises them so chapter timestamps stay exact and the merged file plays cleanly everywhere.
+- **Tip:** Your original files are never touched during merging, and you can keep listening while the export runs.
 
 ### Soundwave takes a moment on a very long book, or I switched PCs
 - **How it works:** Soundwave shows **`Indexing N%`** while building the local waveform in the background, then switches to **`✓ Cached`** for instant zooming.
@@ -60,7 +64,7 @@ Quick fixes for common scanning, cover art, waveform, Read-Along, playback, TV c
 - In **Details Panel → Subtitles**, click **Load `.srt`** and select **all of your `.srt` files at once** (Shift-click or Ctrl-click). Tomeva loads them together and sorts chapters in natural number order (`Ch 1, Ch 2, …, Ch 10`).
 
 ### Offline subtitle generation isn't installed in the Portable version
-- The standard installer (`Tomeva-Setup-1.4.0.exe`) includes the offline subtitle engine automatically. In the lightweight Portable `.exe`, open **Generate `.srt` from eBook** and click the built-in download button to fetch the engine and speech model locally.
+- The standard installer (`Tomeva-Setup-1.4.1.exe`) includes the offline subtitle engine automatically. In the lightweight Portable `.exe`, open **Generate `.srt` from eBook** and click the built-in download button to fetch the engine and speech model locally.
 
 ---
 
@@ -79,11 +83,15 @@ Quick fixes for common scanning, cover art, waveform, Read-Along, playback, TV c
 2. Allow **Tomeva** through **Windows Defender Firewall** on **Private** networks.
 3. Click the **Refresh** button in **Cast to TV &amp; Speakers** and make sure a DRM-free audiobook is selected.
 
-### My Android phone can't find this PC on Wi-Fi
-1. Confirm both your PC and phone are on the **same home Wi-Fi** (avoid Guest Wi-Fi or networks with device isolation).
+### My Android phone can't find this PC on Wi-Fi (or QR pairing won't connect)
+1. Confirm both your PC and phone are on the **same home Wi-Fi** (avoid Guest Wi-Fi, active phone/PC VPNs, or networks with device isolation).
 2. Check that **Device Manager → Wi-Fi Sync** shows **Ready**.
 3. **Windows Firewall:** Open **Windows Security → Firewall &amp; network protection → Allow an app through firewall** and make sure **Tomeva** is allowed on **Private** networks.
-4. **Manual entry:** Type the **PC Address** (e.g. `192.168.1.50:8765`) and **6-digit Pairing PIN** shown in Device Manager into **Tomeva for Android → Sync**.
+4. **QR Code or Manual PIN:** Click **Show QR Code** in Device Manager and scan it from **Tomeva for Android → Sync → Scan Desktop QR Code**—or type the **PC Address** (e.g. `192.168.1.50:8765`) and **6-digit Pairing PIN** manually.
+5. **Router changed your PC's Wi-Fi address:** Tomeva automatically reconnects after IP changes on the same network; if your phone still shows offline, pull down to refresh in the Android **Sync** tab.
+
+### A large Wi-Fi book transfer paused when I walked away from Wi-Fi
+- Tomeva for Android automatically remembers partial downloads for up to **24 hours** and resumes right where it left off once back on home Wi-Fi—no need to start over from 0%.
 
 ### My phone doesn't show up under USB Devices
 1. Use a **data-capable** USB cable (some charging cables don't carry data).
